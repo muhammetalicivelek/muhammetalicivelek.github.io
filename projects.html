@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projeler — Muhammet Ali Civelek</title>
+  <script>
+    (function () {
+      const t = localStorage.getItem("mac_theme") || "light";
+      const l = localStorage.getItem("mac_lang") || "tr";
+      document.documentElement.setAttribute("data-theme", t);
+      document.documentElement.setAttribute("lang", l);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="site-nav">
+      <div class="nav-inner">
+        <a href="index.html" class="site-brand">Muhammet Ali Civelek</a>
+        <nav class="nav-links">
+          <a href="index.html">
+            <span data-lang="tr">Ana Sayfa</span><span data-lang="en">Home</span>
+          </a>
+          <a href="projects.html" class="active">
+            <span data-lang="tr">Projeler</span><span data-lang="en">Projects</span>
+          </a>
+          <a href="about.html">
+            <span data-lang="tr">Hakkımda</span><span data-lang="en">About</span>
+          </a>
+          <a href="cv/cv_tr.html">CV</a>
+          <a href="https://github.com/muhammetalicivelek" target="_blank" rel="noopener">GitHub &nearr;</a>
+          <span class="nav-controls">
+            <button class="ctrl-btn" id="langToggle" type="button">EN</button>
+            <button class="ctrl-btn" id="themeToggle" type="button">☾</button>
+          </span>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="prose" style="margin-bottom: 36px;">
+        <h1 class="hero-title">
+          <span data-lang="tr">Projeler</span><span data-lang="en">Projects</span>
+        </h1>
+        <p class="hero-sub">
+          <span data-lang="tr">Otonom araçlar, gömülü/cihaz içi yapay zekâ, düşük seviye görüntü işleme, ağ protokolleri ve mobil/web uygulamaları.</span>
+          <span data-lang="en">Autonomous vehicles, embedded/on-device AI, low-level vision, network protocols, and mobile/web software.</span>
+        </p>
+      </section>
+
+      <div class="filter-tabs" role="tablist">
+        <button class="tab-link active" data-filter-btn="all" type="button">
+          <span data-lang="tr">Tümü</span><span data-lang="en">All</span>
+        </button>
+        <button class="tab-link" data-filter-btn="autonomy" type="button">
+          <span data-lang="tr">Otonom &amp; Gömülü</span><span data-lang="en">Autonomy &amp; Embedded</span>
+        </button>
+        <button class="tab-link" data-filter-btn="vision" type="button">
+          <span data-lang="tr">Görüntü İşleme &amp; Edge AI</span><span data-lang="en">Vision &amp; Edge AI</span>
+        </button>
+        <button class="tab-link" data-filter-btn="apps" type="button">
+          <span data-lang="tr">Mobil &amp; Web</span><span data-lang="en">Mobile &amp; Web</span>
+        </button>
+        <button class="tab-link" data-filter-btn="systems" type="button">
+          <span data-lang="tr">Ağ &amp; Güvenlik</span><span data-lang="en">Networking &amp; Security</span>
+        </button>
+      </div>
+
+      <div class="spotlight-list">
+        <!-- 1. Creatiny USV-UAV -->
+        <a href="projects/teknofest-ida.html" class="project-row" data-cat="autonomy vision">
+          <div class="row-top">
+            <h2 class="row-title">
+              <span data-lang="tr">Creatiny İHA–İDA Otonom Hedef Angajman ve Seyrüsefer Sistemi</span>
+              <span data-lang="en">Creatiny UAV–USV Autonomous Target Engagement &amp; Navigation</span>
+              <span class="arrow">&rarr;</span>
+            </h2>
+            <span class="row-meta">TEKNOFEST Finalist · 2025–2026</span>
+          </div>
+          <p class="row-desc" data-lang="tr">
+            Yazılım Birim Sorumlusu olarak yönettiğim; Jetson Orin Nano üzerinde TensorRT ile hızlandırılmış görsel algılama, ZED 2i stereo derinlik, Raspberry Pi 5 üzerinde HSV hedef tespiti ve XOR Checksum / ACK el sıkışmalı özel LoRa telemetri protokolü içeren sistem.
+          </p>
+          <p class="row-desc" data-lang="en">
+            Led as Software Team Lead; integrates TensorRT-quantized YOLO vision on Jetson Orin Nano, ZED 2i stereo depth, Raspberry Pi 5 HSV filtering, and a custom LoRa UART protocol with XOR checksum and ACK handshaking.
+          </p>
+          <div class="tech-line">
+            <span>ROS 2 Humble</span><span>Jetson Orin Nano</span><span>TensorRT</span><span>ZED 2i</span><span>Raspberry Pi 5</span><span>Cube Orange / ArduPilot</span><span>Gazebo VRX</span><span>LoRa E22 UART</span>
+          </div>
+        </a>
+
+        <!-- 2. Swarm UAV -->
+        <a href="projects/suru-iha.html" class="project-row" data-cat="autonomy vision">
+          <div class="row-top">
+            <h2 class="row-title">
+              <span data-lang="tr">Merkeziyetsiz Çoklu-Drone (Sürü İHA) Arama-Kurtarma ve YKİ</span>
+              <span data-lang="en">Decentralized Multi-Drone Swarm Search-and-Rescue &amp; GCS</span>
+              <span class="arrow">&rarr;</span>
+            </h2>
+            <span class="row-meta">TÜBİTAK 2209-A · 2026</span>
+          </div>
+          <p class="row-desc" data-lang="tr">
+            Boustrophedon hücresel alan ayrıştırma ile arama sahasını paylaşan, araç üzerinde hafif derin öğrenme çıkarımı yapıp iğne deliği kamera projeksiyonuyla hedef koordinatlarını Yer Kontrol İstasyonu haritasına aktaran dağıtık sürü mimarisi.
+          </p>
+          <p class="row-desc" data-lang="en">
+            Distributed multi-UAV architecture utilizing Boustrophedon cellular decomposition, onboard lightweight deep learning inference, and pinhole camera projection onto a Ground Control Station map.
+          </p>
+          <div class="tech-line">
+            <span>ROS 2 Jazzy</span><span>Gazebo Harmonic</span><span>PX4</span><span>Micro-XRCE-DDS</span><span>YOLOv8</span><span>OpenCV</span><span>Python</span><span>C++</span>
+          </div>
+        </a>
+
+        <!-- 3. TurkPicQuery -->
+        <a href="projects/turkpicquery.html" class="project-row" data-cat="vision apps">
+          <div class="row-top">
+            <h2 class="row-title">
+              <span data-lang="tr">TurkPicQuery &mdash; Cihaz İçi (On-Device) Türkçe Anlamsal Fotoğraf Arama</span>
+              <span data-lang="en">TurkPicQuery &mdash; On-Device Turkish Semantic Photo Search</span>
+              <span class="arrow">&rarr;</span>
+            </h2>
+            <span class="row-meta">Android &amp; ONNX</span>
+          </div>
+          <p class="row-desc" data-lang="tr">
+            İnternet bağlantısı veya harici çeviri servisi kullanmadan, yerel görsel-metin ONNX modelleri ve hibrit SQLite vektör/FTS4 ters indeksi ile telefon galerisinde Türkçe doğal dil sorgularıyla fotoğraf arayan Android uygulaması.
+          </p>
+          <p class="row-desc" data-lang="en">
+            Offline Android app enabling natural-language Turkish semantic search across device photo galleries using local ONNX encoders, a custom Turkish tokenizer, and hybrid SQLite vector/FTS4 indexing.
+          </p>
+          <div class="tech-line">
+            <span>Kotlin</span><span>Jetpack Compose</span><span>ONNX Runtime</span><span>PyTorch</span><span>SQLite FTS4</span><span>MediaStore</span>
+          </div>
+        </a>
+
+        <!-- 4. Unified Computer Vision & Stereo 3D Project -->
+        <a href="projects/computer-vision.html" class="project-row" id="low-level-vision" data-cat="vision">
+          <div class="row-top">
+            <h2 class="row-title">
+              <span data-lang="tr">Sıfırdan C/C++ Görüntü İşleme Motoru ve Stereo 3B Kamera Kalibrasyonu</span>
+              <span data-lang="en">From-Scratch C/C++ Image Processing Engine &amp; Stereo 3D Calibration</span>
+              <span class="arrow">&rarr;</span>
+            </h2>
+            <span class="row-meta">C, C++17 &amp; OpenCV</span>
+          </div>
+          <p class="row-desc" data-lang="tr">
+            Harici kütüphane kullanılmadan C/C++ ile geliştirilen ikili BMP okuyucu, Canny kenar tespiti, Hough doğru/çember dönüşümü ve Tkinter kontrol paneli ile SVD homografi tabanlı kamera kalibrasyonu, metrik mesafe ölçümü ve stereo 3B üçgenleme (triangülasyon) paketi.
+          </p>
+          <p class="row-desc" data-lang="en">
+            Two-part C/C++ computer vision suite uniting a dependency-free BMP/Canny/Hough processing engine and Tkinter GUI with Hartley-SVD planar camera calibration, metric distance measurement, and 3D stereo triangulation.
+          </p>
+          <div class="tech-line">
+            <span>C</span><span>C++17</span><span>OpenCV</span><span>CMake</span><span>Python (Tkinter)</span><span>Canny &amp; Hough</span><span>SVD Homography</span><span>3B Triangülasyon</span>
+          </div>
+        </a>
+
+        <!-- 6. RecycleApp -->
+        <div class="project-row" data-cat="apps">
+          <div class="row-top">
+            <h2 class="row-title">
+              <span data-lang="tr">RecycleApp &mdash; Konum Tabanlı Atık Yönetimi Mobil Uygulaması</span>
+              <span data-lang="en">RecycleApp &mdash; Location-Based Recycling Mobile Application</span>
+            </h2>
+            <span class="row-meta">Frontend / Mobil</span>
+          </div>
+          <p class="row-desc" data-lang="tr">
+            Yazılım Mühendisliği ekip projesi kapsamında mobil arayüz geliştiricisi olarak görev aldığım; harita üzerinde en yakın geri dönüşüm noktalarını gösteren, bireysel kullanıcı ve belediye yönetim ekranları içeren çok platformlu mobil uygulama.
+          </p>
+          <p class="row-desc" data-lang="en">
+            Cross-platform mobile app built in a Software Engineering team; developed the React Native frontend, Google Maps bin location/status markers, role-based municipality panels, and REST API integration.
+          </p>
+          <div class="tech-line">
+            <span>React Native</span><span>Expo</span><span>Google Maps API</span><span>RESTful API</span><span>Node.js / PostgreSQL</span>
+          </div>
+        </div>
+
+        <!-- 7. Network Programming & AES-128 -->
+        <a href="https://github.com/muhammetalicivelek?tab=repositories" target="_blank" rel="noopener" class="project-row" data-cat="systems">
+          <div class="row-top">
+            <h2 class="row-title">
+              <span data-lang="tr">Ağ Programlama (İteratif DNS, TCP/UDP Soket) &amp; C++ AES-128</span>
+              <span data-lang="en">Network Programming (Iterative DNS, TCP/UDP Sockets) &amp; C++ AES-128</span>
+              <span class="arrow">&nearr;</span>
+            </h2>
+            <span class="row-meta">GitHub</span>
+          </div>
+          <p class="row-desc" data-lang="tr">
+            Kök sunucudan yetkili sunucuya adım adım sorgu yapan TTL önbellekli iteratif DNS çözümleyici, TCP/UDP istemci-sunucu soket mesajlaşma uygulaması, uygulama katmanı protokol çalışmaları ve sıfırdan C++ ile yazılmış AES-128 blok şifreleme kütüphanesi.
+          </p>
+          <p class="row-desc" data-lang="en">
+            Iterative DNS resolver querying from root to authoritative servers with TTL caching, TCP/UDP client-server socket messaging, application-layer protocol implementations, and a from-scratch C++ AES-128 cipher.
+          </p>
+          <div class="tech-line">
+            <span>Python</span><span>C++</span><span>TCP / UDP Sockets</span><span>DNS</span><span>HTTP/HTTPS</span><span>SMTP / POP3 / IMAP</span><span>AES-128</span>
+          </div>
+        </a>
+
+        <!-- 8. Teknis Bilisim -->
+        <div class="project-row" data-cat="apps">
+          <div class="row-top">
+            <h2 class="row-title">
+              <span data-lang="tr">Teknis Bilişim &mdash; Kurumsal Web Sitesi Prototipi</span>
+              <span data-lang="en">Teknis Bilişim &mdash; Corporate Web Interface Prototype</span>
+            </h2>
+            <span class="row-meta">Web UI</span>
+          </div>
+          <p class="row-desc" data-lang="tr">
+            Etkileşimli hizmet ekosistemi konsolu, dinamik partner şeridi ve teklif talep akışı içeren modern koyu temalı kurumsal web arayüz çalışması.
+          </p>
+          <p class="row-desc" data-lang="en">
+            Modern dark-mode corporate web interface featuring an interactive service ecosystem console, partner showcase, and quote request workflow.
+          </p>
+          <div class="tech-line">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive UI</span>
+          </div>
+        </div>
+
+        <!-- 9. Combat UAV -->
+        <div class="project-row" data-cat="autonomy vision">
+          <div class="row-top">
+            <h2 class="row-title">
+              <span data-lang="tr">TEKNOFEST Savaşan İHA Otonom Görev Yazılımı</span>
+              <span data-lang="en">TEKNOFEST Combat UAV Autonomous Mission Software</span>
+            </h2>
+            <span class="row-meta">KTÜ AI/Uzay · 2024</span>
+          </div>
+          <p class="row-desc" data-lang="tr">
+            KTÜ Yapay Zekâ ve Uzay Kulübü takımında yazılım üyesi olarak otonom uçuş kontrolü, görüntü işleme tabanlı hedef tespiti/kilitlenme ve yarışma sunucusu haberleşmesi üzerine çalışıldı.
+          </p>
+          <p class="row-desc" data-lang="en">
+            Worked as a Software Member on the KTU AI &amp; Space Club team developing vision-based aerial target lock-on, autonomous flight routines, and server telemetry exchange.
+          </p>
+          <div class="tech-line">
+            <span>Python</span><span>OpenCV</span><span>Otonom Uçuş</span><span>Yer Kontrol İstasyonu</span>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <span>Muhammet Ali Civelek · KTÜ Bilgisayar Mühendisliği</span>
+      <div class="footer-links">
+        <a href="https://github.com/muhammetalicivelek" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:muhammetalicivelek61@gmail.com"><span data-lang="tr">E-Posta</span><span data-lang="en">Email</span></a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/site.js"></script>
+</body>
+</html>

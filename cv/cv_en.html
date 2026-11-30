@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammet_Ali_Civelek_Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="cv.css?v=2" />
+</head>
+<body>
+  <div class="screen-bar">
+    <div class="bar-left">
+      <a href="../index.html" class="bar-link">&larr; Back to Portfolio</a>
+      <a href="cv_tr.html" class="bar-link">Türkçe CV</a>
+      <a href="cv_en.html" class="bar-link active">English Resume</a>
+    </div>
+    <div class="bar-right">
+      <button class="print-btn" type="button" onclick="window.print()">Download as PDF / Print</button>
+    </div>
+  </div>
+
+  <main class="a4-page">
+    <div>
+      <!-- Header -->
+      <header class="cv-top">
+        <div class="header-main">
+          <div>
+            <h1 class="cv-name">Muhammet Ali Civelek</h1>
+            <p class="cv-headline">Senior Computer Engineering Student &nbsp;·&nbsp; Autonomous Systems, Edge AI &amp; Software Engineering</p>
+          </div>
+        </div>
+        <div class="cv-links">
+          <span>Trabzon, Türkiye (Open to Relocation)</span>
+          <span>·</span>
+          <a href="mailto:muhammetalicivelek61@gmail.com">muhammetalicivelek61@gmail.com</a>
+          <span>·</span>
+          <a href="mailto:425447@ogr.ktu.edu.tr">425447@ogr.ktu.edu.tr</a>
+          <span>·</span>
+          <a href="https://github.com/muhammetalicivelek">github.com/muhammetalicivelek</a>
+          <span>·</span>
+          <a href="https://muhammetalicivelek.github.io">muhammetalicivelek.github.io</a>
+        </div>
+      </header>
+
+      <!-- Executive Summary -->
+      <p class="cv-summary">
+        4th-year Computer Engineering student building autonomous aerial/surface systems, embedded &amp; on-device AI (<strong>TensorRT, ONNX</strong>), and computer vision pipelines. Principal Investigator of a <strong>TÜBİTAK 2209-A</strong> research grant and Software Team Lead of a <strong>2026 TEKNOFEST Unmanned Surface Vehicle Finalist</strong> team.
+      </p>
+
+      <!-- Experience & Leadership -->
+      <section class="cv-sec">
+        <h2 class="sec-title">Experience &amp; Technical Leadership</h2>
+
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">Software Team Lead <span class="item-org">&mdash; Creatiny Unmanned Surface Vehicle Team (TEKNOFEST Finalist)</span></span>
+            <span class="item-date">2025 – 2026</span>
+          </div>
+          <p class="item-stack">ROS 2 Humble · Jetson Orin Nano · TensorRT · ZED 2i · Raspberry Pi 5 · Cube Orange · Gazebo VRX · LoRa UART</p>
+          <ul class="bullets">
+            <li>Promoted from Software Member (2025) to Software Team Lead (2026), guiding the team's software architecture to the <strong>TEKNOFEST Finals</strong>.</li>
+            <li>Deployed <strong>FP16/INT8 quantized YOLO</strong> models on Jetson Orin Nano with ZED 2i stereo depth for real-time buoy detection and autonomous marine navigation.</li>
+            <li>Built Raspberry Pi 5 color-filtering perception and a custom <strong>XOR Checksum / ACK handshaking</strong> LoRa E22 protocol for cooperative UAV–USV engagement.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">Software Team Member <span class="item-org">&mdash; KTU AI &amp; Space Club (Combat UAV Team)</span></span>
+            <span class="item-date">2024</span>
+          </div>
+          <ul class="bullets">
+            <li>Developed Python and OpenCV aerial target detection, visual lock-on, autonomous pursuit, and Ground Control Station telemetry modules for TEKNOFEST.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Selected Projects -->
+      <section class="cv-sec">
+        <h2 class="sec-title">Selected Engineering Projects</h2>
+
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">Decentralized Swarm UAV Search-and-Rescue &amp; GCS <span class="item-org">&mdash; TÜBİTAK 2209-A Lead &amp; Senior Capstone</span></span>
+            <span class="item-date">2026</span>
+          </div>
+          <p class="item-stack">Python · C++ · ROS 2 Jazzy · PX4 · Gazebo Harmonic · Micro-XRCE-DDS · YOLOv8 · OpenCV</p>
+          <ul class="bullets">
+            <li>Built a decentralized dual-UAV simulation with Boustrophedon area partitioning, cutting search completion time by <strong>45%</strong> over single-UAV runs.</li>
+            <li>Combined onboard YOLOv8 inference and pinhole camera projection for <strong>&lt;1 m</strong> target localization, reducing network bandwidth by <strong>90%</strong> via compact DDS packets.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">TurkPicQuery &mdash; On-Device Turkish Semantic Photo Search</span>
+            <span class="item-date">2026</span>
+          </div>
+          <p class="item-stack">Kotlin · Jetpack Compose · ONNX Runtime · PyTorch · SQLite (Vector &amp; FTS4)</p>
+          <ul class="bullets">
+            <li>Engineered an offline Android app enabling natural-language Turkish semantic search across local photo galleries without cloud APIs or external translators.</li>
+            <li>Designed aligned ONNX vision/text encoders, a custom Turkish stemmer/tokenizer, and a background hybrid SQLite vector + FTS4 indexing engine.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">From-Scratch C/C++ Image Processing Engine &amp; Stereo 3D Camera Calibration</span>
+            <span class="item-date">2025</span>
+          </div>
+          <p class="item-stack">C · C++17 · OpenCV · CMake · Python (Tkinter) · SVD &amp; Multi-View Geometry</p>
+          <ul class="bullets">
+            <li>Built a dependency-free C/C++ 24-bit BMP parser, Canny edge detector (Gaussian, Sobel, NMS, hysteresis), Hough line/circle transforms, and a Python Tkinter control panel.</li>
+            <li>Implemented Hartley-SVD planar camera calibration, single-view metric distance measurement, and stereo 3D triangulation in C++17 and OpenCV.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">RecycleApp &mdash; Location-Based Recycling Mobile Application <span class="item-org">(Frontend Developer)</span></span>
+            <span class="item-date">2025</span>
+          </div>
+          <p class="item-stack">React Native · Expo · Google Maps API · RESTful API (Node.js &amp; PostgreSQL)</p>
+          <ul class="bullets">
+            <li>Built cross-platform mobile UI, Google Maps bin location/status markers, and municipality management screens within a 4-person software engineering team.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">Network Programming &amp; Symmetric Cryptography Implementations</span>
+            <span class="item-date">GitHub</span>
+          </div>
+          <p class="item-stack">Python · C++ · TCP/UDP Sockets · DNS · AES-128</p>
+          <ul class="bullets">
+            <li>Developed a root-to-authoritative iterative DNS resolver with TTL caching, a multi-client TCP socket chat app, and a from-scratch C++ AES-128 block cipher.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Technical Skills -->
+      <section class="cv-sec">
+        <h2 class="sec-title">Technical Skills</h2>
+        <div class="skill-table">
+          <div class="skill-row">
+            <span class="skill-cat">Programming Languages</span>
+            <span class="skill-val">C, C++, Python, Kotlin, JavaScript, SQL, HTML5, CSS3</span>
+          </div>
+          <div class="skill-row">
+            <span class="skill-cat">Robotics &amp; Embedded</span>
+            <span class="skill-val">ROS 2 (Humble, Jazzy), PX4, ArduPilot, Gazebo (VRX, Harmonic), Jetson Orin Nano, Raspberry Pi 5, Cube Orange, ZED 2i</span>
+          </div>
+          <div class="skill-row">
+            <span class="skill-cat">AI &amp; Computer Vision</span>
+            <span class="skill-val">NVIDIA TensorRT (FP16/INT8), ONNX Runtime, YOLO (v8/v11), OpenCV, PyTorch, Stereo Calibration, Pinhole Projection</span>
+          </div>
+          <div class="skill-row">
+            <span class="skill-cat">Networking, Mobile &amp; Tools</span>
+            <span class="skill-val">TCP/UDP Sockets, DNS, HTTP/HTTPS, SMTP/POP3/IMAP, DDS, LoRa UART · Jetpack Compose, React Native · Linux (Ubuntu), Git</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education & Languages -->
+      <section class="cv-sec">
+        <h2 class="sec-title">Education &amp; Languages</h2>
+        <div class="edu-row">
+          <span class="item-title">Karadeniz Technical University (KTU) <span class="item-org">&mdash; B.Sc. in Computer Engineering (Senior / 4th Year)</span></span>
+          <span class="item-date">Trabzon · Expected 2027</span>
+        </div>
+        <p class="edu-sub"><strong>Languages:</strong> Turkish (Native), English (Intermediate / B1 &mdash; Technical Documentation &amp; Reading)</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

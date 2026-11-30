@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammet_Ali_Civelek_CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="cv.css?v=2" />
+</head>
+<body>
+  <div class="screen-bar">
+    <div class="bar-left">
+      <a href="../index.html" class="bar-link">&larr; Portfolyoya Dön</a>
+      <a href="cv_tr.html" class="bar-link active">Türkçe CV</a>
+      <a href="cv_en.html" class="bar-link">English Resume</a>
+    </div>
+    <div class="bar-right">
+      <button class="print-btn" type="button" onclick="window.print()">PDF Olarak İndir / Yazdır</button>
+    </div>
+  </div>
+
+  <main class="a4-page">
+    <div>
+      <!-- Üst Başlık -->
+      <header class="cv-top">
+        <div class="header-main">
+          <div>
+            <h1 class="cv-name">Muhammet Ali Civelek</h1>
+            <p class="cv-headline">Bilgisayar Mühendisi Adayı &nbsp;·&nbsp; Otonom Sistemler, Uçta Yapay Zekâ (Edge AI) &amp; Yazılım</p>
+          </div>
+        </div>
+        <div class="cv-links">
+          <span>Trabzon, Türkiye (Tüm Şehirlere Uygun)</span>
+          <span>·</span>
+          <a href="mailto:muhammetalicivelek61@gmail.com">muhammetalicivelek61@gmail.com</a>
+          <span>·</span>
+          <a href="mailto:425447@ogr.ktu.edu.tr">425447@ogr.ktu.edu.tr</a>
+          <span>·</span>
+          <a href="https://github.com/muhammetalicivelek">github.com/muhammetalicivelek</a>
+          <span>·</span>
+          <a href="https://muhammetalicivelek.github.io">muhammetalicivelek.github.io</a>
+        </div>
+      </header>
+
+      <!-- Kısa Profil Özeti -->
+      <p class="cv-summary">
+        Otonom hava/deniz sistemleri, gömülü ve cihaz içi yapay zekâ (<strong>TensorRT, ONNX</strong>) ile bilgisayarlı görü alanlarında çalışan Bilgisayar Mühendisliği 4. sınıf öğrencisi. <strong>TÜBİTAK 2209-A</strong> araştırma projesi yürütücüsü ve <strong>2026 TEKNOFEST İnsansız Deniz Aracı Finalisti</strong> takımın yazılım birim sorumlusu.
+      </p>
+
+      <!-- Deneyim & Liderlik -->
+      <section class="cv-sec">
+        <h2 class="sec-title">Deneyim ve Teknik Liderlik</h2>
+
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">Yazılım Birim Sorumlusu <span class="item-org">&mdash; Creatiny İnsansız Deniz Aracı Takımı (TEKNOFEST Finalisti)</span></span>
+            <span class="item-date">2025 – 2026</span>
+          </div>
+          <p class="item-stack">ROS 2 Humble · Jetson Orin Nano · TensorRT · ZED 2i · Raspberry Pi 5 · Cube Orange · Gazebo VRX · LoRa UART</p>
+          <ul class="bullets">
+            <li>2025'te yazılım üyesi olarak katıldığı takımda 2026 sezonunda yazılım ekibine liderlik ederek takımı <strong>TEKNOFEST Finali</strong>'ne taşıdı.</li>
+            <li>Jetson Orin Nano üzerinde <strong>FP16/INT8 kuantize YOLO</strong> modelleri ve ZED 2i stereo kamerayla gerçek zamanlı şamandıra/engel algılama ve otonom seyrüsefer hattını kurdu.</li>
+            <li>İHA–İDA müşterek görevi için Raspberry Pi 5 üzerinde hızlı renk tespiti ve LoRa E22 üzerinden <strong>XOR Checksum / ACK el sıkışmalı</strong> özel telemetri protokolü geliştirdi.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">Yazılım Ekibi Üyesi <span class="item-org">&mdash; KTÜ Yapay Zekâ ve Uzay Kulübü (Savaşan İHA Takımı)</span></span>
+            <span class="item-date">2024</span>
+          </div>
+          <ul class="bullets">
+            <li>TEKNOFEST Savaşan İHA yarışması için Python ve OpenCV tabanlı hava hedefi tespiti, görsel kilitlenme, otonom takip ve Yer Kontrol İstasyonu entegrasyonunda görev aldı.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Seçilmiş Projeler -->
+      <section class="cv-sec">
+        <h2 class="sec-title">Seçilmiş Mühendislik Projeleri</h2>
+
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">Merkeziyetsiz Sürü İHA Arama-Kurtarma ve YKİ <span class="item-org">&mdash; TÜBİTAK 2209-A Yürütücüsü &amp; Bitirme Projesi</span></span>
+            <span class="item-date">2026</span>
+          </div>
+          <p class="item-stack">Python · C++ · ROS 2 Jazzy · PX4 · Gazebo Harmonic · Micro-XRCE-DDS · YOLOv8 · OpenCV</p>
+          <ul class="bullets">
+            <li>Afet sahasını Boustrophedon algoritmasıyla paylaşan merkeziyetsiz çift İHA simülasyonu geliştirerek arama süresini tek İHA'ya kıyasla <strong>%45 kısalttı</strong>.</li>
+            <li>Araç üzerinde YOLOv8 çıkarımı ve iğne deliği kamera projeksiyonuyla kazazedeleri <strong>&lt;1 m hatayla</strong> konumlandırıp video yerine hafif DDS paketi göndererek ağ yükünü <strong>%90 azalttı</strong>.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">TurkPicQuery &mdash; Cihaz İçi (On-Device) Türkçe Anlamsal Galeri Arama</span>
+            <span class="item-date">2026</span>
+          </div>
+          <p class="item-stack">Kotlin · Jetpack Compose · ONNX Runtime · PyTorch · SQLite (Vektör &amp; FTS4)</p>
+          <ul class="bullets">
+            <li>İnternet bağlantısı veya harici çeviri servisi olmadan telefon galerisinde doğal dil Türkçe sorgularla anlamsal fotoğraf arayan Android uygulaması geliştirdi.</li>
+            <li>Ortak uzayda hizalanmış ONNX görsel/metin kodlayıcılarını, özel Türkçe ek soyucu (tokenizer) katmanını ve arka plan hibrit SQLite indeksleme motorunu tasarladı.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">Sıfırdan C/C++ Görüntü İşleme Motoru ve Stereo 3B Kamera Kalibrasyonu</span>
+            <span class="item-date">2025</span>
+          </div>
+          <p class="item-stack">C · C++17 · OpenCV · CMake · Python (Tkinter) · SVD &amp; Çoklu Bakış Geometrisi</p>
+          <ul class="bullets">
+            <li>Harici kütüphane kullanmadan C/C++ ile 24-bit BMP okuyucu, Canny kenar tespiti (Gaussian, Sobel, NMS, Histerezis), Hough doğru/çember dönüşümleri ve Tkinter arayüzü geliştirdi.</li>
+            <li>C++17 ve OpenCV ile Hartley-SVD tabanlı düzlemsel kamera kalibrasyonu, tek bakış metrik mesafe ölçümü ve çift kamera 3B stereo üçgenleme (triangülasyon) modülünü gerçekledi.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">RecycleApp &mdash; Konum Tabanlı Atık Yönetimi Mobil Uygulaması <span class="item-org">(Frontend Geliştirici)</span></span>
+            <span class="item-date">2025</span>
+          </div>
+          <p class="item-stack">React Native · Expo · Google Maps API · RESTful API (Node.js &amp; PostgreSQL)</p>
+          <ul class="bullets">
+            <li>4 kişilik yazılım mühendisliği ekibinde çok platformlu mobil arayüzü, Google Maps üzerinde geri dönüşüm noktası haritalamasını ve belediye yönetim ekranlarını geliştirdi.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">Ağ Programlama &amp; Simetrik Kriptografi Uygulamaları</span>
+            <span class="item-date">GitHub</span>
+          </div>
+          <p class="item-stack">Python · C++ · TCP/UDP Sockets · DNS · AES-128</p>
+          <ul class="bullets">
+            <li>Kök sunucudan sorgu yapan TTL önbellekli iteratif DNS çözümleyici, eşzamanlı istemci-sunucu soket sohbet uygulaması ve sıfırdan C++ AES-128 blok şifreleme gerçekledi.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Teknik Yetkinlikler -->
+      <section class="cv-sec">
+        <h2 class="sec-title">Teknik Yetkinlikler</h2>
+        <div class="skill-table">
+          <div class="skill-row">
+            <span class="skill-cat">Programlama Dilleri</span>
+            <span class="skill-val">C, C++, Python, Kotlin, JavaScript, SQL, HTML5, CSS3</span>
+          </div>
+          <div class="skill-row">
+            <span class="skill-cat">Robotik &amp; Gömülü Donanım</span>
+            <span class="skill-val">ROS 2 (Humble, Jazzy), PX4, ArduPilot, Gazebo (VRX, Harmonic), Jetson Orin Nano, Raspberry Pi 5, Cube Orange, ZED 2i</span>
+          </div>
+          <div class="skill-row">
+            <span class="skill-cat">Yapay Zekâ &amp; Bilgisayarlı Görü</span>
+            <span class="skill-val">NVIDIA TensorRT (FP16/INT8), ONNX Runtime, YOLO (v8/v11), OpenCV, PyTorch, Stereo Kalibrasyon, Pinhole Projeksiyon</span>
+          </div>
+          <div class="skill-row">
+            <span class="skill-cat">Ağ, Mobil &amp; Araçlar</span>
+            <span class="skill-val">TCP/UDP Soket, DNS, HTTP/HTTPS, SMTP/POP3/IMAP, DDS, LoRa UART · Jetpack Compose, React Native · Linux (Ubuntu), Git</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Eğitim & Yabancı Dil -->
+      <section class="cv-sec">
+        <h2 class="sec-title">Eğitim ve Yabancı Dil</h2>
+        <div class="edu-row">
+          <span class="item-title">Karadeniz Teknik Üniversitesi (KTÜ) <span class="item-org">&mdash; Bilgisayar Mühendisliği Lisans (4. Sınıf)</span></span>
+          <span class="item-date">Trabzon · Beklenen Mezuniyet: 2027</span>
+        </div>
+        <p class="edu-sub"><strong>Yabancı Dil:</strong> İngilizce &mdash; Orta Seviye (B1, Teknik Dokümantasyon Okuma ve Yazma)</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

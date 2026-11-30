@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sürü İHA Arama-Kurtarma Sistemi — Muhammet Ali Civelek</title>
+  <script>
+    (function () {
+      const t = localStorage.getItem("mac_theme") || "light";
+      const l = localStorage.getItem("mac_lang") || "tr";
+      document.documentElement.setAttribute("data-theme", t);
+      document.documentElement.setAttribute("lang", l);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="site-nav">
+      <div class="nav-inner">
+        <a href="../index.html" class="site-brand">Muhammet Ali Civelek</a>
+        <nav class="nav-links">
+          <a href="../index.html">
+            <span data-lang="tr">Ana Sayfa</span><span data-lang="en">Home</span>
+          </a>
+          <a href="../projects.html" class="active">
+            <span data-lang="tr">Projeler</span><span data-lang="en">Projects</span>
+          </a>
+          <a href="../about.html">
+            <span data-lang="tr">Hakkımda</span><span data-lang="en">About</span>
+          </a>
+          <a href="https://github.com/muhammetalicivelek" target="_blank" rel="noopener">GitHub &nearr;</a>
+          <span class="nav-controls">
+            <button class="ctrl-btn" id="langToggle" type="button">EN</button>
+            <button class="ctrl-btn" id="themeToggle" type="button">☾</button>
+          </span>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <a href="../projects.html" class="back-link">
+        &larr; <span data-lang="tr">Tüm Projelere Dön</span><span data-lang="en">Back to Projects</span>
+      </a>
+
+      <header class="case-header">
+        <span class="case-kicker">TÜBİTAK 2209-A &amp; <span data-lang="tr">Lisans Bitirme Projesi</span><span data-lang="en">Senior Capstone</span></span>
+        <h1 class="case-h1">
+          <span data-lang="tr">Merkeziyetsiz Sürü İHA Arama-Kurtarma Simülasyonu ve Uçta Hedef Konumlandırma</span>
+          <span data-lang="en">Decentralized Swarm UAV Search-and-Rescue &amp; Onboard Target Localization</span>
+        </h1>
+        <p class="case-lead" data-lang="tr">
+          Afet bölgelerinde birden fazla İHA'nın merkezi bir sunucuya bağımlı kalmadan arama sahasını paylaşmasını, araç üzerinde gerçek zamanlı insan tespiti yapmasını ve kazazede konumlarını harita üzerinde işaretlemesini sağlayan yazılım mimarisi.
+        </p>
+        <p class="case-lead" data-lang="en">
+          A multi-UAV software architecture enabling cooperative area coverage, onboard deep learning victim detection, and geodetic map localization without relying on centralized video streaming.
+        </p>
+
+        <div class="case-meta-strip">
+          <div>
+            <span class="meta-label"><span data-lang="tr">Rol</span><span data-lang="en">Role</span></span>
+            <span><span data-lang="tr">Proje Yürütücüsü</span><span data-lang="en">Principal Investigator</span></span>
+          </div>
+          <div>
+            <span class="meta-label"><span data-lang="tr">Kurum</span><span data-lang="en">Institution</span></span>
+            <span>Karadeniz Teknik Üniversitesi</span>
+          </div>
+          <div>
+            <span class="meta-label"><span data-lang="tr">Yıl</span><span data-lang="en">Year</span></span>
+            <span>2026</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Auto-reveals if assets/images/swarm-uav.jpg is added -->
+      <div class="case-photo-slot" data-auto-photo>
+        <img src="../assets/images/swarm-uav.jpg" alt="Sürü İHA Simülasyonu" />
+      </div>
+
+      <div class="diagram-frame">
+        <div class="diagram-caption">
+          <span data-lang="tr">Sistem Veri Akışı</span><span data-lang="en">System Data Pipeline</span>
+        </div>
+        <div class="flow-steps">
+          <span class="flow-node">Gazebo Harmonic</span>
+          <span class="flow-sep">&rarr;</span>
+          <span class="flow-node">PX4 Autopilot</span>
+          <span class="flow-sep">&harr;</span>
+          <span class="flow-node">Micro-XRCE-DDS</span>
+          <span class="flow-sep">&harr;</span>
+          <span class="flow-node">ROS 2 Jazzy</span>
+          <span class="flow-sep">&rarr;</span>
+          <span class="flow-node">YOLOv8 &amp; OpenCV</span>
+          <span class="flow-sep">&rarr;</span>
+          <span class="flow-node"><span data-lang="tr">Yer Kontrol İstasyonu</span><span data-lang="en">Ground Control Station</span></span>
+        </div>
+      </div>
+
+      <article class="case-body">
+        <h2><span data-lang="tr">Problem ve Yaklaşım</span><span data-lang="en">Problem &amp; Approach</span></h2>
+        <p data-lang="tr">
+          Afet sonrası arama-kurtarma operasyonlarında tek bir İHA ile geniş alanları taramak kritik zaman kaybına yol açarken, birden fazla İHA'dan yer istasyonuna sürekli yüksek çözünürlüklü video aktarmak haberleşme altyapısını hızla tıkamaktadır.
+        </p>
+        <p data-lang="en">
+          In post-disaster search-and-rescue, scanning wide areas with a single drone wastes critical time, while streaming raw video from multiple drones simultaneously overwhelms wireless communication links.
+        </p>
+        <p data-lang="tr">
+          Bu projede görüntü işlemeyi yer istasyonu yerine doğrudan İHA'ların kendi üzerinde (Edge AI) koşturarak ve yalnızca hedef tespit edildiğinde hafif konum paketleri göndererek hem arama süresini kısaltan hem de ağ yükünü ortadan kaldıran merkeziyetsiz bir mimari kurguladım.
+        </p>
+        <p data-lang="en">
+          To solve both bottlenecks, this architecture executes computer vision directly onboard each UAV (Edge AI) and transmits lightweight coordinate packets only upon detection, enabling decentralized cooperative search.
+        </p>
+
+        <h2><span data-lang="tr">Kullanılan Teknolojiler ve Mimari Katmanlar</span><span data-lang="en">Technologies &amp; Architectural Layers</span></h2>
+        <ul data-lang="tr">
+          <li><strong>ROS 2 Jazzy &amp; Micro-XRCE-DDS:</strong> Her İHA'nın ayrı ad alanlarında bağımsız çalışmasını ve PX4 uçuş kontrolcüsü ile düşük gecikmeli, dağıtık DDS haberleşmesi kurmasını sağlar.</li>
+          <li><strong>PX4 Autopilot &amp; Gazebo Harmonic:</strong> Çoklu İHA fizik simülasyonu ve Offboard kontrol modu üzerinden otonom hız/rota komutlarının yürütülmesi için kullanıldı.</li>
+          <li><strong>Boustrophedon Rota Planlama (Python):</strong> Arama bölgesini İHA'lar arasında alt sektörlere ayırarak kör nokta bırakmadan sistematik tarama rotası üretir.</li>
+          <li><strong>YOLOv8, PyTorch &amp; OpenCV:</strong> Kamera akışını gereksiz bellek kopyalaması yapmadan araç üzerinde işleyerek gerçek zamanlı kazazede tespiti gerçekleştirir.</li>
+          <li><strong>Kamera Geometrisi &amp; Jeodezik Dönüşüm:</strong> Tespit edilen hedefin görüntüdeki piksel konumunu; aracın anlık irtifa, yönelim (kuaterniyon/pusula) ve iğne deliği kamera modeli verileriyle birleştirerek dünya üzerindeki gerçek Enlem/Boylam (WGS84) koordinatına dönüştürür ve Yer Kontrol İstasyonu haritasında işaretler.</li>
+        </ul>
+
+        <ul data-lang="en">
+          <li><strong>ROS 2 Jazzy &amp; Micro-XRCE-DDS:</strong> Isolates each UAV in independent namespaces and bridges flight telemetry with PX4 over low-latency distributed DDS topics.</li>
+          <li><strong>PX4 Autopilot &amp; Gazebo Harmonic:</strong> Provides multi-vehicle physics simulation and Offboard velocity/trajectory execution.</li>
+          <li><strong>Boustrophedon Path Planning (Python):</strong> Partitions the search zone across drones and generates systematic sweep trajectories without blind spots.</li>
+          <li><strong>YOLOv8, PyTorch &amp; OpenCV:</strong> Processes onboard camera frames via zero-copy pipelines for real-time human detection.</li>
+          <li><strong>Camera Geometry &amp; Geodetic Projection:</strong> Combines pixel coordinates with instantaneous vehicle altitude, quaternion attitude, and pinhole camera intrinsics to project global WGS84 coordinates onto the Ground Control Station map.</li>
+        </ul>
+
+        <div class="section" style="margin-top: 40px; padding-top: 24px;">
+          <div class="sec-header" style="margin-bottom: 12px;">
+            <span class="sec-label"><span data-lang="tr">Teknoloji Özeti</span><span data-lang="en">Tech Stack</span></span>
+          </div>
+          <div class="tech-line">
+            <span>Python</span><span>C++</span><span>ROS 2 Jazzy</span><span>PX4 Autopilot</span><span>Gazebo Harmonic</span><span>Micro-XRCE-DDS</span><span>YOLOv8</span><span>PyTorch</span><span>OpenCV</span><span>Ubuntu Linux</span>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <a href="teknofest-ida.html" class="text-link">
+        <span data-lang="tr">Sonraki Proje: Otonom İnsansız Deniz Aracı &rarr;</span>
+        <span data-lang="en">Next Project: Autonomous Unmanned Surface Vehicle &rarr;</span>
+      </a>
+      <div class="footer-links">
+        <a href="https://github.com/muhammetalicivelek" target="_blank" rel="noopener">GitHub</a>
+        <a href="../projects.html"><span data-lang="tr">Projeler</span><span data-lang="en">Projects</span></a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="../js/site.js"></script>
+</body>
+</html>
