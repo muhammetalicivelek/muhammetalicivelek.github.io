@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>x86-64 Assembly & C++ AES-128 — Muhammet Ali Civelek</title>
+  <script>
+    (function () {
+      const t = localStorage.getItem("mac_theme") || "light";
+      const l = localStorage.getItem("mac_lang") || "tr";
+      document.documentElement.setAttribute("data-theme", t);
+      document.documentElement.setAttribute("lang", l);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="site-nav">
+      <div class="nav-inner">
+        <a href="../index.html" class="site-brand">Muhammet Ali Civelek</a>
+        <nav class="nav-links">
+          <a href="../index.html">
+            <span data-lang="tr">Ana Sayfa</span><span data-lang="en">Home</span>
+          </a>
+          <a href="../projects.html" class="active">
+            <span data-lang="tr">Projeler</span><span data-lang="en">Projects</span>
+          </a>
+          <a href="../about.html">
+            <span data-lang="tr">Hakkımda</span><span data-lang="en">About</span>
+          </a>
+          <a href="../cv/cv_tr.html">CV</a>
+          <a href="https://github.com/muhammetalicivelek" target="_blank" rel="noopener">GitHub &nearr;</a>
+          <span class="nav-controls">
+            <button class="ctrl-btn" id="langToggle" type="button">EN</button>
+            <button class="ctrl-btn" id="themeToggle" type="button">☾</button>
+          </span>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <a href="../projects.html" class="back-link">
+        &larr; <span data-lang="tr">Projelere Dön</span><span data-lang="en">Back to Projects</span>
+      </a>
+
+      <header class="case-header">
+        <span class="case-kicker"><span data-lang="tr">Mikroişlemciler Dersi Projesi</span><span data-lang="en">Microprocessors Course Project</span></span>
+        <h1 class="case-h1">
+          <span data-lang="tr">x86-64 Assembly &amp; C++ ile AES-128 Şifreleme</span>
+          <span data-lang="en">AES-128 Encryption in x86-64 Assembly &amp; C++</span>
+        </h1>
+        <p class="case-lead" data-lang="tr">
+          AES-128 blok şifreleme algoritmasının temel dönüşüm adımlarını x86-64 NASM Assembly düzeyinde yazarak saf C++ sürümüyle çalışma hızı açısından karşılaştırdığım proje.
+        </p>
+        <p class="case-lead" data-lang="en">
+          A hybrid encryption project implementing core AES-128 round transformations in x86-64 NASM Assembly and benchmarking execution speed against a pure C++ version.
+        </p>
+
+        <div class="case-meta-strip">
+          <div>
+            <span class="meta-label"><span data-lang="tr">Diller</span><span data-lang="en">Languages</span></span>
+            <span>x86-64 NASM Assembly, C++17</span>
+          </div>
+          <div>
+            <span class="meta-label"><span data-lang="tr">Alan</span><span data-lang="en">Domain</span></span>
+            <span><span data-lang="tr">Mikroişlemciler &amp; Kriptografi</span><span data-lang="en">Microprocessors &amp; Crypto</span></span>
+          </div>
+          <div>
+            <span class="meta-label"><span data-lang="tr">Derleme</span><span data-lang="en">Build</span></span>
+            <span>NASM, G++, Makefile</span>
+          </div>
+        </div>
+      </header>
+
+      <div class="case-photo-slot" data-auto-photo>
+        <div class="case-gallery">
+          <figure class="case-figure">
+            <img src="../assets/images/aes128-1.jpg" alt="AES-128 Performans Testi" />
+            <figcaption class="case-figcaption">
+              <span data-lang="tr">Assembly ve Saf C++ hız karşılaştırması</span><span data-lang="en">Assembly vs. Pure C++ speed comparison</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <article class="case-body">
+        <h2><span data-lang="tr">Projenin Amacı</span><span data-lang="en">Goal of the Project</span></h2>
+        <p data-lang="tr">
+          Mikroişlemciler dersi kapsamında işlemci yazmaçlarını (register) ve bellek erişimini doğrudan kullanarak hesaplama yoğun bir algoritmanın nasıl hızlandırılabileceğini gözlemlemek için AES-128 algoritmasının iki ayrı sürümünü (yalnızca C++ ve C++ + Assembly hibrit) geliştirdim.
+        </p>
+        <p data-lang="en">
+          Built for my Microprocessors course to explore how direct register manipulation in Assembly accelerates compute-heavy loops compared to unoptimized high-level C++ code.
+        </p>
+
+        <h2><span data-lang="tr">Neler Yapıldı?</span><span data-lang="en">Implementation Details</span></h2>
+        <ul data-lang="tr">
+          <li><strong>x86-64 Assembly Rutinleri:</strong> Şifreleme ve şifre çözme döngülerinin en çok tekrar eden <code>SubBytes</code>, <code>InvSubBytes</code>, <code>MixColumns</code>, <code>InvMixColumns</code> ve <code>AddRoundKey</code> adımları <code>.s</code> dosyaları olarak NASM Assembly ile yazıldı.</li>
+          <li><strong>C++17 Entegrasyonu ve Doğrulama:</strong> Anahtar genişletme (Key Expansion), dosya okuma/yazma ve standart AES doğrulama vektör testleri C++ tarafında kurgulandı.</li>
+          <li><strong>Performans Ölçümü (Benchmark):</strong> Farklı boyutlardaki (`1 KB` – `10 MB`) veriler üzerinde saf C++ sürümü ile Assembly destekli sürümün şifreleme/çözme süreleri karşılaştırılıp raporlandı.</li>
+        </ul>
+
+        <ul data-lang="en">
+          <li><strong>x86-64 Assembly Routines:</strong> Implemented <code>SubBytes</code>, <code>InvSubBytes</code>, <code>MixColumns</code>, <code>InvMixColumns</code>, and <code>AddRoundKey</code> transformations directly in NASM Assembly.</li>
+          <li><strong>C++17 Driver &amp; Test Vectors:</strong> Handled key expansion, file I/O, and standard AES-128 test vector verification in C++.</li>
+          <li><strong>Performance Benchmarking:</strong> Measured encryption and decryption runtimes across file sizes from 1 KB to 10 MB between the pure C++ build and the Assembly-linked build.</li>
+        </ul>
+
+        <div class="section" style="margin-top: 40px; padding-top: 24px;">
+          <div class="sec-header" style="margin-bottom: 12px;">
+            <span class="sec-label"><span data-lang="tr">Kullanılan Teknolojiler</span><span data-lang="en">Technologies</span></span>
+          </div>
+          <div class="tech-line">
+            <span>x86-64 Assembly</span><span>NASM</span><span>C++17</span><span>Makefile</span><span>AES-128</span><span>Linux</span>
+          </div>
+          <div class="quick-links" style="margin-top: 20px;">
+            <a href="https://github.com/muhammetalicivelek/aes128-x86-assembly" target="_blank" rel="noopener" class="text-link">
+              <span data-lang="tr">GitHub'da Kaynak Kodu İncele &nearr;</span><span data-lang="en">View Source Code on GitHub &nearr;</span>
+            </a>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <a href="recycleapp.html" class="text-link">
+        &larr; <span data-lang="tr">Önceki: RecycleApp</span><span data-lang="en">Prev: RecycleApp</span>
+      </a>
+      <a href="encrypted-chat.html" class="text-link">
+        <span data-lang="tr">Sonraki: Şifreli Mesajlaşma Uygulaması &rarr;</span><span data-lang="en">Next: Encrypted Chat App &rarr;</span>
+      </a>
+    </footer>
+  </div>
+
+  <script src="../js/site.js"></script>
+</body>
+</html>

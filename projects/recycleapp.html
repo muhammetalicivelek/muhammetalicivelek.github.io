@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RecycleApp — Muhammet Ali Civelek</title>
+  <script>
+    (function () {
+      const t = localStorage.getItem("mac_theme") || "light";
+      const l = localStorage.getItem("mac_lang") || "tr";
+      document.documentElement.setAttribute("data-theme", t);
+      document.documentElement.setAttribute("lang", l);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="site-nav">
+      <div class="nav-inner">
+        <a href="../index.html" class="site-brand">Muhammet Ali Civelek</a>
+        <nav class="nav-links">
+          <a href="../index.html">
+            <span data-lang="tr">Ana Sayfa</span><span data-lang="en">Home</span>
+          </a>
+          <a href="../projects.html" class="active">
+            <span data-lang="tr">Projeler</span><span data-lang="en">Projects</span>
+          </a>
+          <a href="../about.html">
+            <span data-lang="tr">Hakkımda</span><span data-lang="en">About</span>
+          </a>
+          <a href="../cv/cv_tr.html">CV</a>
+          <a href="https://github.com/muhammetalicivelek" target="_blank" rel="noopener">GitHub &nearr;</a>
+          <span class="nav-controls">
+            <button class="ctrl-btn" id="langToggle" type="button">EN</button>
+            <button class="ctrl-btn" id="themeToggle" type="button">☾</button>
+          </span>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <a href="../projects.html" class="back-link">
+        &larr; <span data-lang="tr">Projelere Dön</span><span data-lang="en">Back to Projects</span>
+      </a>
+
+      <header class="case-header">
+        <span class="case-kicker"><span data-lang="tr">Yazılım Mühendisliği Ekip Projesi</span><span data-lang="en">Software Engineering Team Project</span></span>
+        <h1 class="case-h1">
+          <span data-lang="tr">RecycleApp &mdash; Konum Tabanlı Geri Dönüşüm Mobil Uygulaması</span>
+          <span data-lang="en">RecycleApp &mdash; Location-Based Recycling Mobile Application</span>
+        </h1>
+        <p class="case-lead" data-lang="tr">
+          Kullanıcıların konumlarına en yakın geri dönüşüm noktalarını harita üzerinden bulmasını, yeni kutu bildiriminde bulunmasını ve belediye görevlilerinin bu noktaları yönetmesini sağlayan mobil uygulama.
+        </p>
+        <p class="case-lead" data-lang="en">
+          A cross-platform mobile application helping users locate nearby recycling bins on a map, submit new bin locations, and enabling municipality staff to review and manage points.
+        </p>
+
+        <div class="case-meta-strip">
+          <div>
+            <span class="meta-label"><span data-lang="tr">Rol</span><span data-lang="en">Role</span></span>
+            <span><span data-lang="tr">Frontend / Mobil Geliştirici</span><span data-lang="en">Frontend / Mobile Developer</span></span>
+          </div>
+          <div>
+            <span class="meta-label"><span data-lang="tr">Çerçeve</span><span data-lang="en">Framework</span></span>
+            <span>React Native &amp; Expo</span>
+          </div>
+          <div>
+            <span class="meta-label"><span data-lang="tr">Ekip</span><span data-lang="en">Team</span></span>
+            <span>4 <span data-lang="tr">Kişilik Ekip</span><span data-lang="en">Members</span></span>
+          </div>
+        </div>
+      </header>
+
+      <div class="case-photo-slot" data-auto-photo>
+        <div class="case-gallery">
+          <figure class="case-figure">
+            <img src="../assets/images/recycleapp-1.jpg" alt="RecycleApp Harita Ekranı" />
+            <figcaption class="case-figcaption">
+              <span data-lang="tr">Harita üzerinde geri dönüşüm noktaları</span><span data-lang="en">Recycling points displayed on the map</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <article class="case-body">
+        <h2><span data-lang="tr">Projenin Konusu ve Rolüm</span><span data-lang="en">Project Scope &amp; My Role</span></h2>
+        <p data-lang="tr">
+          Yazılım Mühendisliği dersi kapsamında 4 kişilik bir ekip olarak gereksinim analizi, mimari tasarım ve geliştirme adımlarını uygulayarak <strong>RecycleApp</strong> projesini hazırladık. Ekip içinde uygulamanın tüm <strong>mobil arayüz (frontend) geliştirme ve harita entegrasyonu</strong> tarafını üstlendim.
+        </p>
+        <p data-lang="en">
+          Developed in a 4-person team for our Software Engineering course, covering requirements analysis, layered architecture design, and implementation. Within the team, I was responsible for the <strong>React Native mobile frontend and map integration</strong>.
+        </p>
+
+        <h2><span data-lang="tr">Geliştirdiğim Ekranlar ve Özellikler</span><span data-lang="en">Implemented Features &amp; Screens</span></h2>
+        <ul data-lang="tr">
+          <li><strong>React Native &amp; Expo Arayüzü:</strong> Hem Android hem iOS cihazlarda çalışan kullanıcı giriş/kayıt, profil, atık ayrıştırma bilgilendirme ve karbon ayak izi hesaplama ekranları.</li>
+          <li><strong>Google Maps Entegrasyonu:</strong> Kullanıcının konumuna yakın geri dönüşüm kutularının haritada gösterilmesi ve kutuların onay durumuna göre (onaylı / onay bekliyor) farklı işaretçilerle (marker) ayrılması.</li>
+          <li><strong>Rol Tabanlı Belediye Paneli &amp; API Bağlantısı:</strong> Bireysel kullanıcılar ile belediye yetkilileri için ayrı ekran akışları ve arka uçtaki Node.js / PostgreSQL REST API servisleriyle veri alışverişi.</li>
+        </ul>
+
+        <ul data-lang="en">
+          <li><strong>React Native &amp; Expo UI:</strong> Built authentication, user profile, waste sorting guide, and carbon footprint calculator screens running across Android and iOS.</li>
+          <li><strong>Google Maps Integration:</strong> Rendered nearby recycling points with status-coded markers (approved vs. pending review) and interactive bin submission on the map.</li>
+          <li><strong>Role-Based Views &amp; REST API Integration:</strong> Created separate navigation flows for citizens and municipality staff connected to the team's Node.js / PostgreSQL backend.</li>
+        </ul>
+
+        <div class="section" style="margin-top: 40px; padding-top: 24px;">
+          <div class="sec-header" style="margin-bottom: 12px;">
+            <span class="sec-label"><span data-lang="tr">Kullanılan Teknolojiler</span><span data-lang="en">Technologies</span></span>
+          </div>
+          <div class="tech-line">
+            <span>React Native</span><span>Expo</span><span>JavaScript</span><span>Google Maps API</span><span>REST API</span><span>Node.js / PostgreSQL</span>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <a href="computer-vision.html" class="text-link">
+        &larr; <span data-lang="tr">Önceki: C/C++ Görüntü İşleme</span><span data-lang="en">Prev: C/C++ Computer Vision</span>
+      </a>
+      <a href="aes128-assembly.html" class="text-link">
+        <span data-lang="tr">Sonraki: x86-64 Assembly AES-128 &rarr;</span><span data-lang="en">Next: x86-64 Assembly AES-128 &rarr;</span>
+      </a>
+    </footer>
+  </div>
+
+  <script src="../js/site.js"></script>
+</body>
+</html>

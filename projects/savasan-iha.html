@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TEKNOFEST Savaşan İHA — Muhammet Ali Civelek</title>
+  <script>
+    (function () {
+      const t = localStorage.getItem("mac_theme") || "light";
+      const l = localStorage.getItem("mac_lang") || "tr";
+      document.documentElement.setAttribute("data-theme", t);
+      document.documentElement.setAttribute("lang", l);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="site-nav">
+      <div class="nav-inner">
+        <a href="../index.html" class="site-brand">Muhammet Ali Civelek</a>
+        <nav class="nav-links">
+          <a href="../index.html">
+            <span data-lang="tr">Ana Sayfa</span><span data-lang="en">Home</span>
+          </a>
+          <a href="../projects.html" class="active">
+            <span data-lang="tr">Projeler</span><span data-lang="en">Projects</span>
+          </a>
+          <a href="../about.html">
+            <span data-lang="tr">Hakkımda</span><span data-lang="en">About</span>
+          </a>
+          <a href="../cv/cv_tr.html">CV</a>
+          <a href="https://github.com/muhammetalicivelek" target="_blank" rel="noopener">GitHub &nearr;</a>
+          <span class="nav-controls">
+            <button class="ctrl-btn" id="langToggle" type="button">EN</button>
+            <button class="ctrl-btn" id="themeToggle" type="button">☾</button>
+          </span>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <a href="../projects.html" class="back-link">
+        &larr; <span data-lang="tr">Projelere Dön</span><span data-lang="en">Back to Projects</span>
+      </a>
+
+      <header class="case-header">
+        <span class="case-kicker">TEKNOFEST 2024 · <span data-lang="tr">KTÜ Yapay Zekâ ve Uzay Kulübü</span><span data-lang="en">KTU AI &amp; Space Club</span></span>
+        <h1 class="case-h1">
+          <span data-lang="tr">TEKNOFEST Savaşan İHA Takım Çalışması</span>
+          <span data-lang="en">TEKNOFEST Combat UAV Team Software</span>
+        </h1>
+        <p class="case-lead" data-lang="tr">
+          İnsansız hava araçları ve gerçek zamanlı görüntü işleme alanındaki ilk takım deneyimim olan Savaşan İHA yarışma yazılımı çalışması.
+        </p>
+        <p class="case-lead" data-lang="en">
+          My first competition team experience in unmanned aerial systems, focusing on real-time target tracking and autonomous flight software.
+        </p>
+
+        <div class="case-meta-strip">
+          <div>
+            <span class="meta-label"><span data-lang="tr">Rol</span><span data-lang="en">Role</span></span>
+            <span><span data-lang="tr">Yazılım Ekibi Üyesi</span><span data-lang="en">Software Team Member</span></span>
+          </div>
+          <div>
+            <span class="meta-label"><span data-lang="tr">Kulüp</span><span data-lang="en">Club</span></span>
+            <span>KTÜ Yapay Zekâ ve Uzay</span>
+          </div>
+          <div>
+            <span class="meta-label"><span data-lang="tr">Yıl</span><span data-lang="en">Year</span></span>
+            <span>2024</span>
+          </div>
+        </div>
+      </header>
+
+      <div class="case-photo-slot" data-auto-photo>
+        <div class="case-gallery">
+          <figure class="case-figure">
+            <img src="../assets/images/savasan-iha-1.jpg" alt="Savaşan İHA Çalışması" />
+            <figcaption class="case-figcaption">
+              <span data-lang="tr">Savaşan İHA yazılım ve test süreci</span><span data-lang="en">Combat UAV software and testing</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <article class="case-body">
+        <h2><span data-lang="tr">Süreç ve Katkılarım</span><span data-lang="en">Overview &amp; Contributions</span></h2>
+        <p data-lang="tr">
+          2024 yılında <strong>KTÜ Yapay Zekâ ve Uzay Kulübü</strong> bünyesindeki Savaşan İHA takımında yazılım üyesi olarak yer aldım. Tasarım raporları ve görev videosu aşamaları boyunca ekip arkadaşlarımla birlikte aşağıdaki başlıklar üzerinde çalıştık:
+        </p>
+        <p data-lang="en">
+          As a software member of the <strong>KTU AI &amp; Space Club</strong> Combat UAV team in 2024, I collaborated with teammates across design and flight-proof stages on the following modules:
+        </p>
+
+        <ul data-lang="tr">
+          <li><strong>Görsel Hedef Tespiti ve Kilitlenme:</strong> Kamera görüntüsündeki rakip İHA'nın tespit edilmesi ve ekran merkezindeki kilitlenme dörtgeni içinde tutulması için görüntü işleme çalışmaları,</li>
+          <li><strong>Otonom Takip ve Uçuş Rutinleri:</strong> Tespit edilen hedefe yönelme ve otonom görev kontrol adımları,</li>
+          <li><strong>Sunucu ve Yer Kontrol İstasyonu Haberleşmesi:</strong> Yarışma sunucusuyla telemetri alışverişi ve yer istasyonu arayüzü bağlantıları.</li>
+        </ul>
+
+        <ul data-lang="en">
+          <li><strong>Visual Target Detection &amp; Lock-On:</strong> Camera-based detection and tracking to keep target UAVs centered within the lock-on frame,</li>
+          <li><strong>Autonomous Pursuit Routines:</strong> Flight control logic steering the aircraft toward detected targets,</li>
+          <li><strong>Server &amp; Ground Station Telemetry:</strong> Communication links between the vehicle, ground control station, and competition server.</li>
+        </ul>
+
+        <div class="section" style="margin-top: 40px; padding-top: 24px;">
+          <div class="sec-header" style="margin-bottom: 12px;">
+            <span class="sec-label"><span data-lang="tr">Kullanılan Teknolojiler</span><span data-lang="en">Technologies</span></span>
+          </div>
+          <div class="tech-line">
+            <span>Python</span><span>OpenCV</span><span>Otonom Uçuş</span><span>Telemetri</span><span>Yer Kontrol İstasyonu</span>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <a href="teknis-bilisim.html" class="text-link">
+        &larr; <span data-lang="tr">Önceki: Teknis Bilişim Web Arayüzü</span><span data-lang="en">Prev: Teknis Bilişim Web UI</span>
+      </a>
+      <div class="footer-links">
+        <a href="../projects.html"><span data-lang="tr">Tüm Projeler</span><span data-lang="en">All Projects</span></a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="../js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ağ Programlama Projeleri — Muhammet Ali Civelek</title>
+  <script>
+    (function () {
+      const t = localStorage.getItem("mac_theme") || "light";
+      const l = localStorage.getItem("mac_lang") || "tr";
+      document.documentElement.setAttribute("data-theme", t);
+      document.documentElement.setAttribute("lang", l);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="site-nav">
+      <div class="nav-inner">
+        <a href="../index.html" class="site-brand">Muhammet Ali Civelek</a>
+        <nav class="nav-links">
+          <a href="../index.html">
+            <span data-lang="tr">Ana Sayfa</span><span data-lang="en">Home</span>
+          </a>
+          <a href="../projects.html" class="active">
+            <span data-lang="tr">Projeler</span><span data-lang="en">Projects</span>
+          </a>
+          <a href="../about.html">
+            <span data-lang="tr">Hakkımda</span><span data-lang="en">About</span>
+          </a>
+          <a href="../cv/cv_tr.html">CV</a>
+          <a href="https://github.com/muhammetalicivelek" target="_blank" rel="noopener">GitHub &nearr;</a>
+          <span class="nav-controls">
+            <button class="ctrl-btn" id="langToggle" type="button">EN</button>
+            <button class="ctrl-btn" id="themeToggle" type="button">☾</button>
+          </span>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <a href="../projects.html" class="back-link">
+        &larr; <span data-lang="tr">Projelere Dön</span><span data-lang="en">Back to Projects</span>
+      </a>
+
+      <header class="case-header">
+        <span class="case-kicker"><span data-lang="tr">Ağ Programlama Dersi Çalışmaları</span><span data-lang="en">Network Programming Coursework</span></span>
+        <h1 class="case-h1">
+          <span data-lang="tr">Çok Oyunculu TCP Sayı Tahmin Oyunu &amp; İteratif DNS Çözümleyici</span>
+          <span data-lang="en">Multiplayer TCP Number Guessing Game &amp; Iterative DNS Resolver</span>
+        </h1>
+        <p class="case-lead" data-lang="tr">
+          TCP/UDP soket programlama, çoklu iş parçacığı (multithreading) yönetimi ve uygulama katmanı protokol mantığını uygulamak amacıyla geliştirdiğim iki ağ projesi.
+        </p>
+        <p class="case-lead" data-lang="en">
+          Two Python networking projects exploring multithreaded TCP client-server synchronization and UDP iterative DNS resolution.
+        </p>
+
+        <div class="case-meta-strip">
+          <div>
+            <span class="meta-label"><span data-lang="tr">Dil</span><span data-lang="en">Language</span></span>
+            <span>Python</span>
+          </div>
+          <div>
+            <span class="meta-label"><span data-lang="tr">Protokoller</span><span data-lang="en">Protocols</span></span>
+            <span>TCP, UDP, DNS, JSON</span>
+          </div>
+          <div>
+            <span class="meta-label"><span data-lang="tr">Konular</span><span data-lang="en">Topics</span></span>
+            <span>Sockets &amp; Multithreading</span>
+          </div>
+        </div>
+      </header>
+
+      <div class="case-photo-slot" data-auto-photo>
+        <div class="case-gallery">
+          <figure class="case-figure">
+            <img src="../assets/images/network-1.jpg" alt="Çok Oyunculu Sayı Tahmin Oyunu" />
+            <figcaption class="case-figcaption">
+              <span data-lang="tr">Çok oyunculu terminal oyun ekranı</span><span data-lang="en">Multiplayer terminal game interface</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <article class="case-body">
+        <h2><span data-lang="tr">1. Proje: Çok Oyunculu Sayı Tahmin Oyunu (TCP İstemci–Sunucu)</span><span data-lang="en">Part 1: Multiplayer Bulls &amp; Cows Game (TCP Client–Server)</span></h2>
+        <p data-lang="tr">
+          Birden fazla oyuncunun aynı anda sunucuya bağlanarak yarıştığı istemci-sunucu tabanlı 4 basamaklı sayı tahmin (<em>Bulls &amp; Cows</em>) oyunu:
+        </p>
+        <p data-lang="en">
+          A real-time multiplayer 4-digit number guessing (<em>Bulls &amp; Cows</em>) game where multiple clients connect concurrently to a central TCP server:
+        </p>
+        <ul data-lang="tr">
+          <li><strong>Eşzamanlı Lobi ve Tur Yönetimi:</strong> Sunucu her istemciyi ayrı bir iş parçacığında (<code>threading</code>) dinler; odaya ilk giren oyuncuya yönetici (Host) yetkisi verir ve turlar arası puan tablosunu tüm oyunculara yayınlar.</li>
+          <li><strong>Özel JSON Paket Yapısı &amp; Çift Sütunlu Arayüz:</strong> Oyuncular kendi tahmin geçmişlerini sol sütunda görürken, rakiplerin kalan haklarını ve ilerleyişini anlık olarak sağ sütundan takip edebilir.</li>
+        </ul>
+        <ul data-lang="en">
+          <li><strong>Concurrent Lobby &amp; Round Sync:</strong> Multithreaded TCP server managing player lobbies, host controls, and live scoreboards across rounds.</li>
+          <li><strong>JSON Packet Protocol &amp; Split Terminal UI:</strong> Displays the player's own guess feedback alongside live rival progress in a two-column terminal view.</li>
+        </ul>
+
+        <h2><span data-lang="tr">2. Proje: Önbellekli İteratif DNS Çözümleyici (UDP)</span><span data-lang="en">Part 2: Cached Iterative DNS Resolver (UDP)</span></h2>
+        <p data-lang="tr">
+          İşletim sisteminin hazır DNS servisini kullanmadan, bir alan adının IP adresini doğrudan Kök (Root) DNS sunucusundan başlayarak adım adım bulan çözümleyici:
+        </p>
+        <p data-lang="en">
+          Resolves domain names to IP addresses by querying the DNS hierarchy step-by-step from a Root server without relying on recursive OS resolvers:
+        </p>
+        <ul data-lang="tr">
+          <li>Kök sunucu (<code>a.root-servers.net</code>) &rarr; TLD sunucusu &rarr; Yetkili (Authoritative) isim sunucusu zincirini UDP sorgularıyla takip eder ve <code>CNAME</code> yönlendirmelerini çözer.</li>
+          <li>Çözümlenen kayıtları kendi yaşam süresi (<code>TTL</code>) boyunca bellekte önbelleğe (cache) alarak tekrar eden sorgularda ağ trafiğini önler.</li>
+        </ul>
+        <ul data-lang="en">
+          <li>Walks the <code>Root &rarr; TLD &rarr; Authoritative NS</code> chain over UDP packets and follows <code>CNAME</code> aliases.</li>
+          <li>Caches resolved records in memory according to their <code>TTL</code> values and checks local <code>hosts</code> entries first.</li>
+        </ul>
+
+        <div class="section" style="margin-top: 40px; padding-top: 24px;">
+          <div class="sec-header" style="margin-bottom: 12px;">
+            <span class="sec-label"><span data-lang="tr">Kullanılan Teknolojiler</span><span data-lang="en">Technologies</span></span>
+          </div>
+          <div class="tech-line">
+            <span>Python</span><span>TCP Sockets</span><span>UDP</span><span>Multithreading</span><span>DNS</span><span>Client-Server</span>
+          </div>
+          <div class="quick-links" style="margin-top: 20px;">
+            <a href="https://github.com/muhammetalicivelek/network-programming" target="_blank" rel="noopener" class="text-link">
+              <span data-lang="tr">GitHub'da Kaynak Kodu İncele &nearr;</span><span data-lang="en">View Source Code on GitHub &nearr;</span>
+            </a>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <a href="encrypted-chat.html" class="text-link">
+        &larr; <span data-lang="tr">Önceki: Şifreli Mesajlaşma</span><span data-lang="en">Prev: Encrypted Chat</span>
+      </a>
+      <a href="teknis-bilisim.html" class="text-link">
+        <span data-lang="tr">Sonraki: Teknis Bilişim Web Arayüzü &rarr;</span><span data-lang="en">Next: Teknis Bilişim Web UI &rarr;</span>
+      </a>
+    </footer>
+  </div>
+
+  <script src="../js/site.js"></script>
+</body>
+</html>

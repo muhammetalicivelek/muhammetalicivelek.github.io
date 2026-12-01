@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Şifreli Mesajlaşma Uygulaması — Muhammet Ali Civelek</title>
+  <script>
+    (function () {
+      const t = localStorage.getItem("mac_theme") || "light";
+      const l = localStorage.getItem("mac_lang") || "tr";
+      document.documentElement.setAttribute("data-theme", t);
+      document.documentElement.setAttribute("lang", l);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="site-nav">
+      <div class="nav-inner">
+        <a href="../index.html" class="site-brand">Muhammet Ali Civelek</a>
+        <nav class="nav-links">
+          <a href="../index.html">
+            <span data-lang="tr">Ana Sayfa</span><span data-lang="en">Home</span>
+          </a>
+          <a href="../projects.html" class="active">
+            <span data-lang="tr">Projeler</span><span data-lang="en">Projects</span>
+          </a>
+          <a href="../about.html">
+            <span data-lang="tr">Hakkımda</span><span data-lang="en">About</span>
+          </a>
+          <a href="../cv/cv_tr.html">CV</a>
+          <a href="https://github.com/muhammetalicivelek" target="_blank" rel="noopener">GitHub &nearr;</a>
+          <span class="nav-controls">
+            <button class="ctrl-btn" id="langToggle" type="button">EN</button>
+            <button class="ctrl-btn" id="themeToggle" type="button">☾</button>
+          </span>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <a href="../projects.html" class="back-link">
+        &larr; <span data-lang="tr">Projelere Dön</span><span data-lang="en">Back to Projects</span>
+      </a>
+
+      <header class="case-header">
+        <span class="case-kicker"><span data-lang="tr">Bilgi Güvenliği Dersi Projesi</span><span data-lang="en">Information Security Course Project</span></span>
+        <h1 class="case-h1">
+          <span data-lang="tr">Şifreli ve Steganografi Destekli Mesajlaşma Uygulaması</span>
+          <span data-lang="en">Encrypted &amp; Steganography Chat Application</span>
+        </h1>
+        <p class="case-lead" data-lang="tr">
+          Kullanıcılar arasındaki mesajların gönderilmeden önce şifrelenip karşı tarafta çözüldüğü ve resim dosyalarının içine gizli metin gömebilen masaüstü sohbet uygulaması.
+        </p>
+        <p class="case-lead" data-lang="en">
+          A desktop client-server chat application where messages are encrypted prior to transmission, decrypted on the receiving client, and optionally hidden inside image pixels.
+        </p>
+
+        <div class="case-meta-strip">
+          <div>
+            <span class="meta-label"><span data-lang="tr">Dil</span><span data-lang="en">Language</span></span>
+            <span>Python</span>
+          </div>
+          <div>
+            <span class="meta-label"><span data-lang="tr">Güvenlik</span><span data-lang="en">Security</span></span>
+            <span>DES &amp; LSB Steganografi</span>
+          </div>
+          <div>
+            <span class="meta-label"><span data-lang="tr">Mimari</span><span data-lang="en">Architecture</span></span>
+            <span>TCP Client–Server &amp; GUI</span>
+          </div>
+        </div>
+      </header>
+
+      <div class="case-photo-slot" data-auto-photo>
+        <div class="case-gallery">
+          <figure class="case-figure">
+            <img src="../assets/images/chatapp-1.jpg" alt="Şifreli Sohbet Arayüzü" />
+            <figcaption class="case-figcaption">
+              <span data-lang="tr">Şifreli mesajlaşma arayüzü</span><span data-lang="en">Encrypted chat interface</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <article class="case-body">
+        <h2><span data-lang="tr">Nasıl Çalışıyor?</span><span data-lang="en">How It Works</span></h2>
+        <p data-lang="tr">
+          Bilgi Güvenliği dersi kapsamında ağ üzerinden açık metin (plaintext) göndermek yerine, mesajların yalnızca doğru anahtara sahip alıcı tarafından okunabilmesini sağlayan bir istemci-sunucu sohbet uygulaması geliştirdik. Sunucu mesajların içeriğini açık halde görmeden şifreli paketleri ilgili kullanıcıya (veya kullanıcı çevrimdışıysa mesaj kuyruğuna) iletir.
+        </p>
+        <p data-lang="en">
+          Developed for Information Security coursework to demonstrate secure messaging over TCP sockets. Messages are encrypted on the sender's client before leaving the device, relayed as ciphertext by the server (including offline message queuing), and decrypted on the recipient's client.
+        </p>
+
+        <h2><span data-lang="tr">Temel Özellikler</span><span data-lang="en">Key Features</span></h2>
+        <ul data-lang="tr">
+          <li><strong>DES Mesaj Şifreleme ve Çözme:</strong> İstemci tarafında girilen metinler ortak anahtar ve blok dolgusu (padding) kullanılarak DES algoritmasıyla şifrelenir; karşı istemcide aynı anahtarla çözülerek ekranda gösterilir.</li>
+          <li><strong>Görüntü İçine Veri Gizleme (Steganografi):</strong> Metin mesajlarını ikili (binary) bitlere ayırıp <code>.png</code> görüntülerinin piksel değerlerine gömen ve görüntüden tekrar metin çıkarabilen modül eklendi.</li>
+          <li><strong>Masaüstü Arayüzü ve Çevrimdışı Mesaj Desteği:</strong> Kullanıcı girişi, anlık sohbet ekranı ve o sırada bağlı olmayan kullanıcılara şifreli mesaj bırakma yapısı kuruldu.</li>
+        </ul>
+
+        <ul data-lang="en">
+          <li><strong>DES Encryption &amp; Decryption:</strong> Pads and encrypts outgoing messages with a shared key on the client side and decrypts incoming hex payloads on the receiver.</li>
+          <li><strong>Image Steganography:</strong> Embeds secret binary text bits into <code>.png</code> pixel channels and extracts hidden messages back on demand.</li>
+          <li><strong>Desktop GUI &amp; Offline Queue:</strong> Includes user authentication, graphical chat windows, and server-side storage of encrypted messages for offline recipients.</li>
+        </ul>
+
+        <div class="section" style="margin-top: 40px; padding-top: 24px;">
+          <div class="sec-header" style="margin-bottom: 12px;">
+            <span class="sec-label"><span data-lang="tr">Kullanılan Teknolojiler</span><span data-lang="en">Technologies</span></span>
+          </div>
+          <div class="tech-line">
+            <span>Python</span><span>TCP Sockets</span><span>DES Encryption</span><span>Steganography</span><span>Pillow</span><span>Tkinter GUI</span>
+          </div>
+          <div class="quick-links" style="margin-top: 20px;">
+            <a href="https://github.com/muhammetalicivelek/encrypted-stego-chat" target="_blank" rel="noopener" class="text-link">
+              <span data-lang="tr">GitHub'da Kaynak Kodu İncele &nearr;</span><span data-lang="en">View Source Code on GitHub &nearr;</span>
+            </a>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <a href="aes128-assembly.html" class="text-link">
+        &larr; <span data-lang="tr">Önceki: x86-64 Assembly AES-128</span><span data-lang="en">Prev: x86-64 Assembly AES-128</span>
+      </a>
+      <a href="network-programming.html" class="text-link">
+        <span data-lang="tr">Sonraki: Ağ Programlama Projeleri &rarr;</span><span data-lang="en">Next: Network Programming &rarr;</span>
+      </a>
+    </footer>
+  </div>
+
+  <script src="../js/site.js"></script>
+</body>
+</html>

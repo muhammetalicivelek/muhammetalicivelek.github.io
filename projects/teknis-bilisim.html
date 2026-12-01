@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teknis Bilişim Web Arayüzü — Muhammet Ali Civelek</title>
+  <script>
+    (function () {
+      const t = localStorage.getItem("mac_theme") || "light";
+      const l = localStorage.getItem("mac_lang") || "tr";
+      document.documentElement.setAttribute("data-theme", t);
+      document.documentElement.setAttribute("lang", l);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="site-nav">
+      <div class="nav-inner">
+        <a href="../index.html" class="site-brand">Muhammet Ali Civelek</a>
+        <nav class="nav-links">
+          <a href="../index.html">
+            <span data-lang="tr">Ana Sayfa</span><span data-lang="en">Home</span>
+          </a>
+          <a href="../projects.html" class="active">
+            <span data-lang="tr">Projeler</span><span data-lang="en">Projects</span>
+          </a>
+          <a href="../about.html">
+            <span data-lang="tr">Hakkımda</span><span data-lang="en">About</span>
+          </a>
+          <a href="../cv/cv_tr.html">CV</a>
+          <a href="https://github.com/muhammetalicivelek" target="_blank" rel="noopener">GitHub &nearr;</a>
+          <span class="nav-controls">
+            <button class="ctrl-btn" id="langToggle" type="button">EN</button>
+            <button class="ctrl-btn" id="themeToggle" type="button">☾</button>
+          </span>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <a href="../projects.html" class="back-link">
+        &larr; <span data-lang="tr">Projelere Dön</span><span data-lang="en">Back to Projects</span>
+      </a>
+
+      <header class="case-header">
+        <span class="case-kicker"><span data-lang="tr">Web Arayüz Çalışması</span><span data-lang="en">Web Frontend Prototype</span></span>
+        <h1 class="case-h1">
+          <span data-lang="tr">Teknis Bilişim &mdash; Kurumsal Web Sitesi Arayüzü</span>
+          <span data-lang="en">Teknis Bilişim &mdash; Corporate Website Frontend</span>
+        </h1>
+        <p class="case-lead" data-lang="tr">
+          Bilişim ve teknik servis alanında faaliyet gösteren kurumsal bir firma için hazırladığım modern ve mobil uyumlu web sitesi ön yüz prototipi.
+        </p>
+        <p class="case-lead" data-lang="en">
+          A responsive corporate website frontend prototype built for an IT services and technical solutions company.
+        </p>
+
+        <div class="case-meta-strip">
+          <div>
+            <span class="meta-label"><span data-lang="tr">Alan</span><span data-lang="en">Category</span></span>
+            <span>Frontend Web</span>
+          </div>
+          <div>
+            <span class="meta-label"><span data-lang="tr">Teknolojiler</span><span data-lang="en">Stack</span></span>
+            <span>HTML5, CSS3, JavaScript</span>
+          </div>
+          <div>
+            <span class="meta-label"><span data-lang="tr">Tasarım</span><span data-lang="en">Layout</span></span>
+            <span>Responsive / Dark UI</span>
+          </div>
+        </div>
+      </header>
+
+      <div class="case-photo-slot" data-auto-photo>
+        <div class="case-gallery">
+          <figure class="case-figure">
+            <img src="../assets/images/teknis-1.jpg" alt="Teknis Bilişim Ana Sayfa" />
+            <figcaption class="case-figcaption">
+              <span data-lang="tr">Kurumsal ana sayfa görünümü</span><span data-lang="en">Corporate homepage view</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <article class="case-body">
+        <h2><span data-lang="tr">Çalışma Kapsamı</span><span data-lang="en">Overview</span></h2>
+        <p data-lang="tr">
+          Firmanın sunduğu hizmet başlıklarını, iş ortaklarını ve iletişim/teklif alma adımlarını tek bir sade akışta toplamak üzere saf HTML, CSS ve JavaScript kullanarak hızlı açılan bir web arayüzü geliştirdim.
+        </p>
+        <p data-lang="en">
+          Built with clean HTML, CSS, and vanilla JavaScript to present the company's service areas, partner references, and quote request form in a fast, responsive layout.
+        </p>
+
+        <ul>
+          <li data-lang="tr">Hizmet kategorileri arasında hızlı geçiş sağlayan sekme yapısı,</li>
+          <li data-lang="tr">Masaüstü ve mobil ekran boyutlarına uyumlu (responsive) sayfa düzeni,</li>
+          <li data-lang="tr">Kurumsal iletişim ve teklif talep formu bölümü.</li>
+          <li data-lang="en">Interactive tabs showcasing the company's core technical services,</li>
+          <li data-lang="en">Responsive layout adapting cleanly across desktop and mobile screens,</li>
+          <li data-lang="en">Contact and service quote request section.</li>
+        </ul>
+
+        <div class="section" style="margin-top: 40px; padding-top: 24px;">
+          <div class="sec-header" style="margin-bottom: 12px;">
+            <span class="sec-label"><span data-lang="tr">Kullanılan Teknolojiler</span><span data-lang="en">Technologies</span></span>
+          </div>
+          <div class="tech-line">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive Design</span>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <a href="network-programming.html" class="text-link">
+        &larr; <span data-lang="tr">Önceki: Ağ Programlama Projeleri</span><span data-lang="en">Prev: Network Programming</span>
+      </a>
+      <a href="savasan-iha.html" class="text-link">
+        <span data-lang="tr">Sonraki: TEKNOFEST Savaşan İHA &rarr;</span><span data-lang="en">Next: TEKNOFEST Combat UAV &rarr;</span>
+      </a>
+    </footer>
+  </div>
+
+  <script src="../js/site.js"></script>
+</body>
+</html>
