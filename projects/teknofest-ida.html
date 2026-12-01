@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Creatiny İHA–İDA Otonom Sistemi — Muhammet Ali Civelek</title>
+  <title>Creatiny İDA Yazılımı — Muhammet Ali Civelek</title>
   <script>
     (function () {
       const t = localStorage.getItem("mac_theme") || "light";
@@ -32,6 +32,7 @@
           <a href="../about.html">
             <span data-lang="tr">Hakkımda</span><span data-lang="en">About</span>
           </a>
+          <a href="../cv/cv_tr.html">CV</a>
           <a href="https://github.com/muhammetalicivelek" target="_blank" rel="noopener">GitHub &nearr;</a>
           <span class="nav-controls">
             <button class="ctrl-btn" id="langToggle" type="button">EN</button>
@@ -43,20 +44,20 @@
 
     <main>
       <a href="../projects.html" class="back-link">
-        &larr; <span data-lang="tr">Tüm Projelere Dön</span><span data-lang="en">Back to Projects</span>
+        &larr; <span data-lang="tr">Projelere Dön</span><span data-lang="en">Back to Projects</span>
       </a>
 
       <header class="case-header">
         <span class="case-kicker">2026 TEKNOFEST <span data-lang="tr">Finalisti · Creatiny İDA Takımı</span><span data-lang="en">Finalist · Creatiny USV Team</span></span>
         <h1 class="case-h1">
-          <span data-lang="tr">İHA–İDA Otonom Hedef Angajman, Algılama ve Seyrüsefer Sistemi</span>
-          <span data-lang="en">Cooperative UAV–USV Autonomous Target Engagement &amp; Navigation Stack</span>
+          <span data-lang="tr">Creatiny İnsansız Deniz Aracı (İDA) Yazılımı</span>
+          <span data-lang="en">Creatiny Unmanned Surface Vehicle (USV) Software</span>
         </h1>
         <p class="case-lead" data-lang="tr">
-          İnsansız Deniz Aracı (İDA) ve İHA arasında gömülü yapay zekâ, stereo derinlik algılama, özel kablosuz telemetri protokolü ve otonom seyrüsefer bileşenlerini birleştiren saha yazılımı.
+          Su üstü yarışma parkurlarında görsel algılama, engelden kaçınma, otonom rota takibi ve İHA–İDA arası kablosuz haberleşme görevlerini yürüten takım projesi.
         </p>
         <p class="case-lead" data-lang="en">
-          Field-tested maritime autonomy architecture uniting embedded TensorRT vision, stereo depth perception, custom LoRa telemetry, and autonomous navigation across UAV and USV platforms.
+          Team software stack handling visual perception, obstacle avoidance, waypoint navigation, and wireless UAV–USV communication on open-water courses.
         </p>
 
         <div class="case-meta-strip">
@@ -65,8 +66,8 @@
             <span><span data-lang="tr">Yazılım Birim Sorumlusu</span><span data-lang="en">Software Team Lead</span></span>
           </div>
           <div>
-            <span class="meta-label"><span data-lang="tr">Takım &amp; Yarışma</span><span data-lang="en">Team &amp; Competition</span></span>
-            <span>Creatiny İDA · TEKNOFEST</span>
+            <span class="meta-label"><span data-lang="tr">Takım</span><span data-lang="en">Team</span></span>
+            <span>Creatiny İDA · KTÜ</span>
           </div>
           <div>
             <span class="meta-label"><span data-lang="tr">Dönem</span><span data-lang="en">Timeline</span></span>
@@ -75,57 +76,52 @@
         </div>
       </header>
 
+      <!-- Seçenek A: Görseller eklendiğinde otomatik açılan, tıklayınca büyüyen galeri -->
       <div class="case-photo-slot" data-auto-photo>
-        <img src="../assets/images/ida-2026.jpg" alt="Creatiny İnsansız Deniz Aracı" />
-      </div>
-
-      <div class="diagram-frame">
-        <div class="diagram-caption">
-          <span data-lang="tr">Donanım ve Yazılım Mimarisi</span><span data-lang="en">Hardware &amp; Software Pipeline</span>
-        </div>
-        <div class="flow-steps">
-          <span class="flow-node">ZED 2i Stereo</span>
-          <span class="flow-sep">&rarr;</span>
-          <span class="flow-node">Jetson Orin Nano (TensorRT)</span>
-          <span class="flow-sep">&harr;</span>
-          <span class="flow-node">ROS 2 Humble</span>
-          <span class="flow-sep">&harr;</span>
-          <span class="flow-node">Cube Orange (ArduPilot)</span>
-          <span class="flow-sep">&harr;</span>
-          <span class="flow-node">RPi 5 &amp; LoRa E22</span>
+        <div class="case-gallery">
+          <figure class="case-figure">
+            <img src="../assets/images/ida-1.jpg" alt="Creatiny İDA Saha Testi" />
+            <figcaption class="case-figcaption">
+              <span data-lang="tr">Creatiny İDA açık su test sürüşü</span><span data-lang="en">Creatiny USV open-water test</span>
+            </figcaption>
+          </figure>
+          <figure class="case-figure">
+            <img src="../assets/images/ida-2.jpg" alt="İDA Algılama ve Görev Ekranı" />
+            <figcaption class="case-figcaption">
+              <span data-lang="tr">Şamandıra algılama ve görev takibi</span><span data-lang="en">Buoy detection and mission monitoring</span>
+            </figcaption>
+          </figure>
         </div>
       </div>
 
       <article class="case-body">
-        <h2><span data-lang="tr">Takım Süreci ve Sorumluluğum</span><span data-lang="en">Team Journey &amp; Leadership</span></h2>
+        <h2><span data-lang="tr">Proje Süreci</span><span data-lang="en">Overview</span></h2>
         <p data-lang="tr">
-          2025 yılında Yazılım Ekibi Üyesi olarak katıldığım <strong>Creatiny İnsansız Deniz Aracı</strong> takımında, 2026 sezonunda <strong>Yazılım Birim Sorumlusu</strong> olarak görev aldım. Simülasyondan gerçek gömülü donanımlara ve su üstü saha testlerine uzanan tüm yazılım entegrasyonuna liderlik ederek <strong>2026 TEKNOFEST Finalisti</strong> olarak yarıştık.
+          2025 yılında Yazılım Ekibi Üyesi olarak katıldığım <strong>Creatiny İnsansız Deniz Aracı</strong> takımında, 2026 sezonunda <strong>Yazılım Birim Sorumlusu</strong> olarak görev aldım. Simülasyon testlerinden donanım kurulumuna ve su üstü denemelerine kadar yazılım sürecini ekip arkadaşlarımla birlikte yürüterek <strong>2026 TEKNOFEST Finalisti</strong> olduk.
         </p>
         <p data-lang="en">
-          After joining the <strong>Creatiny Unmanned Surface Vehicle</strong> team as a Software Member in 2025, I became <strong>Software Team Lead</strong> in 2026, overseeing simulation, embedded hardware deployment, and open-water integration to compete as a <strong>2026 TEKNOFEST Finalist</strong>.
+          After joining the <strong>Creatiny USV</strong> team as a software member in 2025, I took on the <strong>Software Team Lead</strong> role in 2026. Together with our team, we carried the software from simulation to embedded hardware and open-water testing, competing as a <strong>2026 TEKNOFEST Finalist</strong>.
         </p>
 
-        <h2><span data-lang="tr">Kullanılan Teknolojiler ve Geliştirilen Katmanlar</span><span data-lang="en">Technologies &amp; Engineered Subsystems</span></h2>
+        <h2><span data-lang="tr">Neler Yaptık ve Hangi Teknolojileri Kullandık?</span><span data-lang="en">What We Built &amp; Technologies Used</span></h2>
         <ul data-lang="tr">
-          <li><strong>Gömülü Yapay Zekâ &amp; Stereo Algılama (Jetson Orin Nano, ZED 2i, TensorRT):</strong> Su üstü şamandıra ve hedeflerin gerçek zamanlı tespiti için YOLO modelleri TensorRT üzerinde kuantize edilerek hızlandırıldı; Stereolabs ZED 2i kamera ile derinlik ve konum bilgisi çıkarıldı.</li>
-          <li><strong>Hafif Görsel İşleme &amp; İHA–İDA Görev Hattı (Raspberry Pi 5, OpenCV):</strong> İHA ve İDA arasındaki müşterek görev senaryosu için Raspberry Pi 5 üzerinde HSV renk filtreleme tabanlı hızlı hedef tespiti koşturuldu.</li>
-          <li><strong>Özel Haberleşme Protokolü (LoRa E22 UART):</strong> İHA ve İDA arasında paket kaybına ve gürültüye dayanıklı veri aktarımı sağlamak amacıyla hata denetimli (XOR Checksum) ve onay mekanizmalı (ACK el sıkışmalı) özel bir seri telemetri protokolü tasarlandı.</li>
-          <li><strong>Simülasyon ve Otonom Kontrol (ROS 2 Humble, Gazebo VRX, ArduPilot / Cube Orange):</strong> Saha testleri öncesinde su üstü dinamikleri Gazebo VRX ortamında doğrulandı; rota planlama ve engelden kaçınma kararları Cube Orange otopilot kartıyla entegre edildi.</li>
+          <li><strong>Kamera ve Derinlik Algılama (Jetson Orin Nano, ZED 2i, TensorRT):</strong> Parkurdaki şamandıraları ve hedefleri gerçek zamanlı tespit etmek için YOLO modellerini TensorRT ile hızlandırdık; ZED 2i stereo kamerayla nesnelerin mesafesini çıkardık.</li>
+          <li><strong>İHA–İDA Görevi ve Haberleşme (Raspberry Pi 5, LoRa E22):</strong> İHA ve deniz aracının ortak görev aşaması için Raspberry Pi 5 üzerinde renk filtreleme ile hedef tespiti yaptık ve iki araç arasında veri kaybını önlemek için hata kontrolü (checksum ve onay paketi) içeren sade bir LoRa haberleşme yapısı kurduk.</li>
+          <li><strong>Simülasyon ve Otonom Kontrol (ROS 2 Humble, Gazebo VRX, Cube Orange):</strong> Sahaya çıkmadan önce görev senaryolarını Gazebo VRX ortamında test ettik; rota takibi ve engelden kaçınma komutlarını ArduPilot çalışan Cube Orange kartına bağladık.</li>
         </ul>
 
         <ul data-lang="en">
-          <li><strong>Embedded Vision &amp; Stereo Depth (Jetson Orin Nano, ZED 2i, TensorRT):</strong> Accelerated YOLO object detection models via TensorRT quantization on Jetson Orin Nano, paired with Stereolabs ZED 2i stereo depth perception.</li>
-          <li><strong>Cooperative UAV–USV Vision Pipeline (Raspberry Pi 5, OpenCV):</strong> Deployed lightweight HSV color-filtering detection on Raspberry Pi 5 to support cooperative aerial-surface target engagement.</li>
-          <li><strong>Custom Wireless Telemetry Protocol (LoRa E22 UART):</strong> Designed a reliable custom packet protocol featuring XOR checksum validation and ACK handshaking between the UAV and USV over LoRa UART links.</li>
-          <li><strong>Simulation &amp; Autopilot Control (ROS 2 Humble, Gazebo VRX, ArduPilot / Cube Orange):</strong> Validated marine navigation and obstacle avoidance in Gazebo VRX before deploying onto Cube Orange hardware.</li>
+          <li><strong>Vision &amp; Depth Perception (Jetson Orin Nano, ZED 2i, TensorRT):</strong> Ran TensorRT-optimized YOLO models on Jetson Orin Nano for real-time buoy detection alongside ZED 2i stereo distance estimation.</li>
+          <li><strong>UAV–USV Task &amp; LoRa Link (Raspberry Pi 5, LoRa E22):</strong> Used color filtering on Raspberry Pi 5 for fast target detection and built a custom LoRa serial packet structure with checksum and acknowledgment checks between vehicles.</li>
+          <li><strong>Simulation &amp; Control (ROS 2 Humble, Gazebo VRX, Cube Orange):</strong> Tested navigation logic in Gazebo VRX before integrating waypoint tracking and obstacle avoidance with the Cube Orange (ArduPilot) flight controller.</li>
         </ul>
 
         <div class="section" style="margin-top: 40px; padding-top: 24px;">
           <div class="sec-header" style="margin-bottom: 12px;">
-            <span class="sec-label"><span data-lang="tr">Teknoloji Özeti</span><span data-lang="en">Tech Stack</span></span>
+            <span class="sec-label"><span data-lang="tr">Kullanılan Teknolojiler</span><span data-lang="en">Technologies</span></span>
           </div>
           <div class="tech-line">
-            <span>ROS 2 Humble</span><span>Jetson Orin Nano</span><span>TensorRT</span><span>ZED 2i</span><span>Raspberry Pi 5</span><span>Cube Orange / ArduPilot</span><span>Gazebo VRX</span><span>YOLO</span><span>LoRa E22 UART</span><span>Python</span><span>C++</span>
+            <span>ROS 2 Humble</span><span>Jetson Orin Nano</span><span>TensorRT</span><span>ZED 2i</span><span>Raspberry Pi 5</span><span>Cube Orange / ArduPilot</span><span>Gazebo VRX</span><span>YOLO</span><span>OpenCV</span><span>LoRa UART</span><span>Python</span><span>C++</span>
           </div>
         </div>
       </article>
@@ -133,11 +129,11 @@
 
     <footer class="site-footer">
       <a href="suru-iha.html" class="text-link">
-        &larr; <span data-lang="tr">Önceki: Sürü İHA Sistemi</span><span data-lang="en">Prev: Swarm UAV System</span>
+        <span data-lang="tr">Sonraki: Çoklu İHA Arama-Kurtarma &rarr;</span><span data-lang="en">Next: Multi-UAV Search &amp; Rescue &rarr;</span>
       </a>
-      <a href="turkpicquery.html" class="text-link">
-        <span data-lang="tr">Sonraki: TurkPicQuery (On-Device AI) &rarr;</span><span data-lang="en">Next: TurkPicQuery (On-Device AI) &rarr;</span>
-      </a>
+      <div class="footer-links">
+        <a href="../projects.html"><span data-lang="tr">Tüm Projeler</span><span data-lang="en">All Projects</span></a>
+      </div>
     </footer>
   </div>
 

@@ -518,10 +518,56 @@ a {
   display: block;
 }
 
-.case-photo-slot img {
+.case-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.case-figure {
+  margin: 0;
+}
+
+.case-figure img {
   width: 100%;
   height: auto;
   display: block;
+  border: 1px solid var(--line);
+  cursor: zoom-in;
+  transition: opacity 0.18s ease;
+}
+
+.case-figure img:hover {
+  opacity: 0.92;
+}
+
+.case-figcaption {
+  font-size: 0.8rem;
+  color: var(--subtle);
+  margin-top: 8px;
+}
+
+/* Click-to-zoom Lightbox */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(12, 12, 11, 0.88);
+  z-index: 999;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  cursor: zoom-out;
+}
+
+.lightbox.open {
+  display: flex;
+}
+
+.lightbox img {
+  max-width: 94vw;
+  max-height: 90vh;
+  object-fit: contain;
 }
 
 .case-body h2 {

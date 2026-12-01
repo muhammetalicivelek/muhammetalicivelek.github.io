@@ -48,8 +48,8 @@
           <span data-lang="tr">Projeler</span><span data-lang="en">Projects</span>
         </h1>
         <p class="hero-sub">
-          <span data-lang="tr">Otonom araçlar, gömülü/cihaz içi yapay zekâ, düşük seviye görüntü işleme, ağ protokolleri ve mobil/web uygulamaları.</span>
-          <span data-lang="en">Autonomous vehicles, embedded/on-device AI, low-level vision, network protocols, and mobile/web software.</span>
+          <span data-lang="tr">Üniversite takımlarında, derslerde ve bireysel olarak geliştirdiğim çalışmalar.</span>
+          <span data-lang="en">Projects I've built across student teams, coursework, and personal study.</span>
         </p>
       </section>
 
@@ -58,10 +58,10 @@
           <span data-lang="tr">Tümü</span><span data-lang="en">All</span>
         </button>
         <button class="tab-link" data-filter-btn="autonomy" type="button">
-          <span data-lang="tr">Otonom &amp; Gömülü</span><span data-lang="en">Autonomy &amp; Embedded</span>
+          <span data-lang="tr">Otonom Araçlar</span><span data-lang="en">Autonomous Vehicles</span>
         </button>
         <button class="tab-link" data-filter-btn="vision" type="button">
-          <span data-lang="tr">Görüntü İşleme &amp; Edge AI</span><span data-lang="en">Vision &amp; Edge AI</span>
+          <span data-lang="tr">Görüntü İşleme &amp; AI</span><span data-lang="en">Vision &amp; AI</span>
         </button>
         <button class="tab-link" data-filter-btn="apps" type="button">
           <span data-lang="tr">Mobil &amp; Web</span><span data-lang="en">Mobile &amp; Web</span>
@@ -72,24 +72,24 @@
       </div>
 
       <div class="spotlight-list">
-        <!-- 1. Creatiny USV-UAV -->
+        <!-- 1. Creatiny USV -->
         <a href="projects/teknofest-ida.html" class="project-row" data-cat="autonomy vision">
           <div class="row-top">
             <h2 class="row-title">
-              <span data-lang="tr">Creatiny İHA–İDA Otonom Hedef Angajman ve Seyrüsefer Sistemi</span>
-              <span data-lang="en">Creatiny UAV–USV Autonomous Target Engagement &amp; Navigation</span>
+              <span data-lang="tr">Creatiny İnsansız Deniz Aracı (İDA) Yazılımı</span>
+              <span data-lang="en">Creatiny Unmanned Surface Vehicle (USV) Software</span>
               <span class="arrow">&rarr;</span>
             </h2>
             <span class="row-meta">TEKNOFEST Finalist · 2025–2026</span>
           </div>
           <p class="row-desc" data-lang="tr">
-            Yazılım Birim Sorumlusu olarak yönettiğim; Jetson Orin Nano üzerinde TensorRT ile hızlandırılmış görsel algılama, ZED 2i stereo derinlik, Raspberry Pi 5 üzerinde HSV hedef tespiti ve XOR Checksum / ACK el sıkışmalı özel LoRa telemetri protokolü içeren sistem.
+            Yazılım Birim Sorumlusu olarak görev aldığım; kamera ile şamandıra/engel algılama, otonom seyrüsefer ve İHA–İDA arası kablosuz haberleşme görevlerini yürüten sistem.
           </p>
           <p class="row-desc" data-lang="en">
-            Led as Software Team Lead; integrates TensorRT-quantized YOLO vision on Jetson Orin Nano, ZED 2i stereo depth, Raspberry Pi 5 HSV filtering, and a custom LoRa UART protocol with XOR checksum and ACK handshaking.
+            Led as Software Team Lead; handles buoy/obstacle perception, autonomous waypoint navigation, and wireless UAV–USV communication.
           </p>
           <div class="tech-line">
-            <span>ROS 2 Humble</span><span>Jetson Orin Nano</span><span>TensorRT</span><span>ZED 2i</span><span>Raspberry Pi 5</span><span>Cube Orange / ArduPilot</span><span>Gazebo VRX</span><span>LoRa E22 UART</span>
+            <span>ROS 2</span><span>Jetson Orin Nano</span><span>TensorRT</span><span>ZED 2i</span><span>Raspberry Pi 5</span><span>Cube Orange</span><span>Gazebo VRX</span><span>LoRa</span>
           </div>
         </a>
 
@@ -97,20 +97,20 @@
         <a href="projects/suru-iha.html" class="project-row" data-cat="autonomy vision">
           <div class="row-top">
             <h2 class="row-title">
-              <span data-lang="tr">Merkeziyetsiz Çoklu-Drone (Sürü İHA) Arama-Kurtarma ve YKİ</span>
-              <span data-lang="en">Decentralized Multi-Drone Swarm Search-and-Rescue &amp; GCS</span>
+              <span data-lang="tr">Çoklu İHA Arama-Kurtarma Simülasyonu</span>
+              <span data-lang="en">Multi-UAV Search-and-Rescue Simulation</span>
               <span class="arrow">&rarr;</span>
             </h2>
             <span class="row-meta">TÜBİTAK 2209-A · 2026</span>
           </div>
           <p class="row-desc" data-lang="tr">
-            Boustrophedon hücresel alan ayrıştırma ile arama sahasını paylaşan, araç üzerinde hafif derin öğrenme çıkarımı yapıp iğne deliği kamera projeksiyonuyla hedef koordinatlarını Yer Kontrol İstasyonu haritasına aktaran dağıtık sürü mimarisi.
+            Afet sahasını iki İHA arasında bölüştürerek tarayan, araç üzerinde insan tespiti yapıp hedef konumunu Yer Kontrol İstasyonu haritasına aktaran bitirme projesi.
           </p>
           <p class="row-desc" data-lang="en">
-            Distributed multi-UAV architecture utilizing Boustrophedon cellular decomposition, onboard lightweight deep learning inference, and pinhole camera projection onto a Ground Control Station map.
+            Senior capstone simulation splitting a disaster search zone across two drones, detecting humans onboard, and mapping coordinates on a Ground Control Station.
           </p>
           <div class="tech-line">
-            <span>ROS 2 Jazzy</span><span>Gazebo Harmonic</span><span>PX4</span><span>Micro-XRCE-DDS</span><span>YOLOv8</span><span>OpenCV</span><span>Python</span><span>C++</span>
+            <span>ROS 2</span><span>Gazebo</span><span>PX4</span><span>DDS</span><span>YOLOv8</span><span>OpenCV</span><span>Python</span><span>C++</span>
           </div>
         </a>
 
@@ -118,119 +118,119 @@
         <a href="projects/turkpicquery.html" class="project-row" data-cat="vision apps">
           <div class="row-top">
             <h2 class="row-title">
-              <span data-lang="tr">TurkPicQuery &mdash; Cihaz İçi (On-Device) Türkçe Anlamsal Fotoğraf Arama</span>
-              <span data-lang="en">TurkPicQuery &mdash; On-Device Turkish Semantic Photo Search</span>
+              <span data-lang="tr">TurkPicQuery &mdash; Türkçe Fotoğraf Arama Uygulaması</span>
+              <span data-lang="en">TurkPicQuery &mdash; Offline Turkish Photo Search App</span>
               <span class="arrow">&rarr;</span>
             </h2>
-            <span class="row-meta">Android &amp; ONNX</span>
+            <span class="row-meta">Android</span>
           </div>
           <p class="row-desc" data-lang="tr">
-            İnternet bağlantısı veya harici çeviri servisi kullanmadan, yerel görsel-metin ONNX modelleri ve hibrit SQLite vektör/FTS4 ters indeksi ile telefon galerisinde Türkçe doğal dil sorgularıyla fotoğraf arayan Android uygulaması.
+            İnternet bağlantısı gerekmeden, cihaz üzerinde çalışan görsel-metin modelleriyle telefon galerisinde Türkçe arama yapmayı sağlayan Android uygulaması.
           </p>
           <p class="row-desc" data-lang="en">
-            Offline Android app enabling natural-language Turkish semantic search across device photo galleries using local ONNX encoders, a custom Turkish tokenizer, and hybrid SQLite vector/FTS4 indexing.
+            Android application for searching local photo galleries with natural Turkish queries completely offline using on-device ONNX models.
           </p>
           <div class="tech-line">
-            <span>Kotlin</span><span>Jetpack Compose</span><span>ONNX Runtime</span><span>PyTorch</span><span>SQLite FTS4</span><span>MediaStore</span>
+            <span>Kotlin</span><span>Jetpack Compose</span><span>ONNX Runtime</span><span>PyTorch</span><span>SQLite</span>
           </div>
         </a>
 
-        <!-- 4. Unified Computer Vision & Stereo 3D Project -->
+        <!-- 4. Computer Vision -->
         <a href="projects/computer-vision.html" class="project-row" id="low-level-vision" data-cat="vision">
           <div class="row-top">
             <h2 class="row-title">
-              <span data-lang="tr">Sıfırdan C/C++ Görüntü İşleme Motoru ve Stereo 3B Kamera Kalibrasyonu</span>
-              <span data-lang="en">From-Scratch C/C++ Image Processing Engine &amp; Stereo 3D Calibration</span>
+              <span data-lang="tr">C/C++ Görüntü İşleme ve Kamera Kalibrasyonu</span>
+              <span data-lang="en">C/C++ Image Processing &amp; Camera Calibration</span>
               <span class="arrow">&rarr;</span>
             </h2>
-            <span class="row-meta">C, C++17 &amp; OpenCV</span>
+            <span class="row-meta">C &amp; C++</span>
           </div>
           <p class="row-desc" data-lang="tr">
-            Harici kütüphane kullanılmadan C/C++ ile geliştirilen ikili BMP okuyucu, Canny kenar tespiti, Hough doğru/çember dönüşümü ve Tkinter kontrol paneli ile SVD homografi tabanlı kamera kalibrasyonu, metrik mesafe ölçümü ve stereo 3B üçgenleme (triangülasyon) paketi.
+            Harici kütüphane kullanmadan yazılmış kenar ve doğru/çember tespit motoru (Tkinter arayüzlü) ile dama tahtası üzerinden kamera kalibrasyonu ve stereo mesafe ölçüm çalışması.
           </p>
           <p class="row-desc" data-lang="en">
-            Two-part C/C++ computer vision suite uniting a dependency-free BMP/Canny/Hough processing engine and Tkinter GUI with Hartley-SVD planar camera calibration, metric distance measurement, and 3D stereo triangulation.
+            Library-free Canny edge and Hough line/circle detector with a Tkinter UI, paired with chessboard camera calibration and stereo distance measurement.
           </p>
           <div class="tech-line">
-            <span>C</span><span>C++17</span><span>OpenCV</span><span>CMake</span><span>Python (Tkinter)</span><span>Canny &amp; Hough</span><span>SVD Homography</span><span>3B Triangülasyon</span>
+            <span>C</span><span>C++</span><span>OpenCV</span><span>CMake</span><span>Python (Tkinter)</span>
           </div>
         </a>
 
-        <!-- 6. RecycleApp -->
+        <!-- 5. RecycleApp -->
         <div class="project-row" data-cat="apps">
           <div class="row-top">
             <h2 class="row-title">
-              <span data-lang="tr">RecycleApp &mdash; Konum Tabanlı Atık Yönetimi Mobil Uygulaması</span>
-              <span data-lang="en">RecycleApp &mdash; Location-Based Recycling Mobile Application</span>
+              <span data-lang="tr">RecycleApp &mdash; Geri Dönüşüm Mobil Uygulaması</span>
+              <span data-lang="en">RecycleApp &mdash; Recycling Mobile App</span>
             </h2>
-            <span class="row-meta">Frontend / Mobil</span>
+            <span class="row-meta">React Native</span>
           </div>
           <p class="row-desc" data-lang="tr">
-            Yazılım Mühendisliği ekip projesi kapsamında mobil arayüz geliştiricisi olarak görev aldığım; harita üzerinde en yakın geri dönüşüm noktalarını gösteren, bireysel kullanıcı ve belediye yönetim ekranları içeren çok platformlu mobil uygulama.
+            Yazılım Mühendisliği dersi ekip projesinde mobil arayüzünü geliştirdiğim; en yakın geri dönüşüm noktalarını haritada gösteren ve belediye yönetim ekranları içeren uygulama.
           </p>
           <p class="row-desc" data-lang="en">
-            Cross-platform mobile app built in a Software Engineering team; developed the React Native frontend, Google Maps bin location/status markers, role-based municipality panels, and REST API integration.
+            Built the mobile UI for a team project showing nearby recycling bins on Google Maps along with user and municipality screens.
           </p>
           <div class="tech-line">
-            <span>React Native</span><span>Expo</span><span>Google Maps API</span><span>RESTful API</span><span>Node.js / PostgreSQL</span>
+            <span>React Native</span><span>Expo</span><span>Google Maps API</span><span>REST API</span>
           </div>
         </div>
 
-        <!-- 7. Network Programming & AES-128 -->
+        <!-- 6. Network Programming & AES-128 -->
         <a href="https://github.com/muhammetalicivelek?tab=repositories" target="_blank" rel="noopener" class="project-row" data-cat="systems">
           <div class="row-top">
             <h2 class="row-title">
-              <span data-lang="tr">Ağ Programlama (İteratif DNS, TCP/UDP Soket) &amp; C++ AES-128</span>
-              <span data-lang="en">Network Programming (Iterative DNS, TCP/UDP Sockets) &amp; C++ AES-128</span>
+              <span data-lang="tr">Ağ Programlama Çalışmaları &amp; C++ AES-128</span>
+              <span data-lang="en">Network Programming &amp; C++ AES-128</span>
               <span class="arrow">&nearr;</span>
             </h2>
             <span class="row-meta">GitHub</span>
           </div>
           <p class="row-desc" data-lang="tr">
-            Kök sunucudan yetkili sunucuya adım adım sorgu yapan TTL önbellekli iteratif DNS çözümleyici, TCP/UDP istemci-sunucu soket mesajlaşma uygulaması, uygulama katmanı protokol çalışmaları ve sıfırdan C++ ile yazılmış AES-128 blok şifreleme kütüphanesi.
+            Kök sunucudan sorgu yapan iteratif DNS çözümleyici, TCP/UDP soket tabanlı istemci-sunucu sohbet uygulaması ve C++ ile yazılmış AES-128 şifreleme projesi.
           </p>
           <p class="row-desc" data-lang="en">
-            Iterative DNS resolver querying from root to authoritative servers with TTL caching, TCP/UDP client-server socket messaging, application-layer protocol implementations, and a from-scratch C++ AES-128 cipher.
+            Iterative DNS resolver with caching, TCP/UDP client-server socket chat application, and a C++ AES-128 encryption implementation.
           </p>
           <div class="tech-line">
-            <span>Python</span><span>C++</span><span>TCP / UDP Sockets</span><span>DNS</span><span>HTTP/HTTPS</span><span>SMTP / POP3 / IMAP</span><span>AES-128</span>
+            <span>Python</span><span>C++</span><span>TCP / UDP Sockets</span><span>DNS</span><span>AES-128</span>
           </div>
         </a>
 
-        <!-- 8. Teknis Bilisim -->
+        <!-- 7. Teknis Bilisim -->
         <div class="project-row" data-cat="apps">
           <div class="row-top">
             <h2 class="row-title">
-              <span data-lang="tr">Teknis Bilişim &mdash; Kurumsal Web Sitesi Prototipi</span>
-              <span data-lang="en">Teknis Bilişim &mdash; Corporate Web Interface Prototype</span>
+              <span data-lang="tr">Teknis Bilişim &mdash; Web Arayüzü Çalışması</span>
+              <span data-lang="en">Teknis Bilişim &mdash; Corporate Website Prototype</span>
             </h2>
-            <span class="row-meta">Web UI</span>
+            <span class="row-meta">Web</span>
           </div>
           <p class="row-desc" data-lang="tr">
-            Etkileşimli hizmet ekosistemi konsolu, dinamik partner şeridi ve teklif talep akışı içeren modern koyu temalı kurumsal web arayüz çalışması.
+            Kurumsal bir firma için hazırladığım modern web sitesi arayüz prototipi.
           </p>
           <p class="row-desc" data-lang="en">
-            Modern dark-mode corporate web interface featuring an interactive service ecosystem console, partner showcase, and quote request workflow.
+            Clean corporate website frontend prototype designed for an IT services company.
           </p>
           <div class="tech-line">
-            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive UI</span>
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
           </div>
         </div>
 
-        <!-- 9. Combat UAV -->
+        <!-- 8. Combat UAV -->
         <div class="project-row" data-cat="autonomy vision">
           <div class="row-top">
             <h2 class="row-title">
-              <span data-lang="tr">TEKNOFEST Savaşan İHA Otonom Görev Yazılımı</span>
-              <span data-lang="en">TEKNOFEST Combat UAV Autonomous Mission Software</span>
+              <span data-lang="tr">TEKNOFEST Savaşan İHA Takım Çalışması</span>
+              <span data-lang="en">TEKNOFEST Combat UAV Team Software</span>
             </h2>
-            <span class="row-meta">KTÜ AI/Uzay · 2024</span>
+            <span class="row-meta">2024</span>
           </div>
           <p class="row-desc" data-lang="tr">
-            KTÜ Yapay Zekâ ve Uzay Kulübü takımında yazılım üyesi olarak otonom uçuş kontrolü, görüntü işleme tabanlı hedef tespiti/kilitlenme ve yarışma sunucusu haberleşmesi üzerine çalışıldı.
+            KTÜ Yapay Zekâ ve Uzay Kulübü bünyesinde görüntü işleme ile hedef takibi, otonom uçuş ve yer istasyonu haberleşmesi üzerine yürüttüğümüz takım çalışması.
           </p>
           <p class="row-desc" data-lang="en">
-            Worked as a Software Member on the KTU AI &amp; Space Club team developing vision-based aerial target lock-on, autonomous flight routines, and server telemetry exchange.
+            Team work at KTU AI &amp; Space Club focusing on visual target tracking, autonomous flight, and ground station communication.
           </p>
           <div class="tech-line">
             <span>Python</span><span>OpenCV</span><span>Otonom Uçuş</span><span>Yer Kontrol İstasyonu</span>

@@ -32,6 +32,7 @@
           <a href="../about.html">
             <span data-lang="tr">Hakkımda</span><span data-lang="en">About</span>
           </a>
+          <a href="../cv/cv_tr.html">CV</a>
           <a href="https://github.com/muhammetalicivelek" target="_blank" rel="noopener">GitHub &nearr;</a>
           <span class="nav-controls">
             <button class="ctrl-btn" id="langToggle" type="button">EN</button>
@@ -43,20 +44,20 @@
 
     <main>
       <a href="../projects.html" class="back-link">
-        &larr; <span data-lang="tr">Tüm Projelere Dön</span><span data-lang="en">Back to Projects</span>
+        &larr; <span data-lang="tr">Projelere Dön</span><span data-lang="en">Back to Projects</span>
       </a>
 
       <header class="case-header">
-        <span class="case-kicker"><span data-lang="tr">Cihaz İçi (On-Device) Çok Modlu Yapay Zekâ &amp; Mobil</span><span data-lang="en">On-Device Multimodal AI &amp; Android</span></span>
+        <span class="case-kicker"><span data-lang="tr">Mobil Programlama Projesi · Android</span><span data-lang="en">Mobile Programming Project · Android</span></span>
         <h1 class="case-h1">
-          <span data-lang="tr">TurkPicQuery &mdash; İnternetsiz Türkçe Anlamsal Fotoğraf Arama Uygulaması</span>
-          <span data-lang="en">TurkPicQuery &mdash; Offline Turkish Semantic Gallery Search for Android</span>
+          <span data-lang="tr">TurkPicQuery &mdash; İnternetsiz Türkçe Fotoğraf Arama Uygulaması</span>
+          <span data-lang="en">TurkPicQuery &mdash; Offline Turkish Photo Search App</span>
         </h1>
         <p class="case-lead" data-lang="tr">
-          Bulut sunucularına veya harici çeviri servislerine ihtiyaç duymadan, kullanıcının telefon galerisindeki fotoğrafları doğal dil Türkçe ifadelerle doğrudan cihaz üzerinde aramasını sağlayan Android uygulaması.
+          Fotoğrafları buluta yüklemeden veya internet bağlantısına ihtiyaç duymadan, telefon galerisinde doğrudan Türkçe kelimeler ve ifadelerle arama yapmayı sağlayan Android uygulaması.
         </p>
         <p class="case-lead" data-lang="en">
-          An offline Android application enabling natural-language Turkish semantic search across local photo galleries without cloud APIs or external translation services.
+          An Android application that lets users search their phone's photo gallery using Turkish words and phrases completely offline on the device.
         </p>
 
         <div class="case-meta-strip">
@@ -65,65 +66,62 @@
             <span>Android (Kotlin &amp; Compose)</span>
           </div>
           <div>
-            <span class="meta-label"><span data-lang="tr">Yapay Zekâ Çıkarımı</span><span data-lang="en">AI Runtime</span></span>
-            <span>PyTorch &rarr; ONNX Runtime</span>
+            <span class="meta-label"><span data-lang="tr">Model Çıkarımı</span><span data-lang="en">Model Runtime</span></span>
+            <span>PyTorch &amp; ONNX Runtime</span>
           </div>
           <div>
-            <span class="meta-label"><span data-lang="tr">Veri Yapısı</span><span data-lang="en">Indexing</span></span>
-            <span>SQLite Vector + FTS4</span>
+            <span class="meta-label"><span data-lang="tr">Veritabanı</span><span data-lang="en">Database</span></span>
+            <span>SQLite</span>
           </div>
         </div>
       </header>
 
+      <!-- Seçenek A: Görseller eklendiğinde otomatik açılan galeri -->
       <div class="case-photo-slot" data-auto-photo>
-        <img src="../assets/images/turkpicquery.jpg" alt="TurkPicQuery Ekran Görüntüsü" />
-      </div>
-
-      <div class="diagram-frame">
-        <div class="diagram-caption">
-          <span data-lang="tr">Çevrimdışı İndeksleme ve Arama Hattı</span><span data-lang="en">Offline Indexing &amp; Retrieval Pipeline</span>
-        </div>
-        <div class="flow-steps">
-          <span class="flow-node">MediaStore</span>
-          <span class="flow-sep">&rarr;</span>
-          <span class="flow-node">ONNX Vision Encoder</span>
-          <span class="flow-sep">&rarr;</span>
-          <span class="flow-node">SQLite Vector &amp; FTS4</span>
-          <span class="flow-sep">&larr;</span>
-          <span class="flow-node">TurkishTokenizer &amp; Text Encoder</span>
+        <div class="case-gallery">
+          <figure class="case-figure">
+            <img src="../assets/images/turkpicquery-1.jpg" alt="TurkPicQuery Arama Ekranı" />
+            <figcaption class="case-figcaption">
+              <span data-lang="tr">Türkçe sorgu ile galeri arama ekranı</span><span data-lang="en">Gallery search screen with Turkish queries</span>
+            </figcaption>
+          </figure>
+          <figure class="case-figure">
+            <img src="../assets/images/turkpicquery-2.jpg" alt="TurkPicQuery İndeksleme" />
+            <figcaption class="case-figcaption">
+              <span data-lang="tr">Cihaz içi indeksleme ve sonuç görünümü</span><span data-lang="en">On-device indexing and results view</span>
+            </figcaption>
+          </figure>
         </div>
       </div>
 
       <article class="case-body">
-        <h2><span data-lang="tr">Problem ve Mimari Yaklaşım</span><span data-lang="en">Problem &amp; Architectural Approach</span></h2>
+        <h2><span data-lang="tr">Ne İşe Yarıyor?</span><span data-lang="en">What It Does</span></h2>
         <p data-lang="tr">
-          Kişisel fotoğraf galerilerini buluta yüklemek gizlilik riski doğururken, çoğu çok modlu görsel-metin modeli yalnızca İngilizce sorgularda yüksek doğruluk vermektedir. <strong>TurkPicQuery</strong>, tüm indeksleme ve arama sürecini telefonun kendi işlemcisi üzerinde çevrimdışı (on-device) çalıştırarak hem gizliliği korur hem de doğrudan Türkçe sorguları anlar.
+          Telefon galerilerinde eski bir fotoğrafı bulmak zor olabiliyor; bulut tabanlı servisler ise fotoğrafları sunucuya yüklemeyi gerektiriyor. <strong>TurkPicQuery</strong>, fotoğrafları önceden telefonun kendi içinde analiz edip kaydediyor ve <em>"deniz kenarında gün batımı"</em> veya <em>"masadaki dizüstü bilgisayar"</em> gibi Türkçe aramalarla eşleşen fotoğrafları saniyeler içinde listeliyor.
         </p>
         <p data-lang="en">
-          Uploading personal photo libraries to cloud servers raises privacy concerns, while most vision-language models struggle with native Turkish queries. <strong>TurkPicQuery</strong> runs its entire indexing and retrieval pipeline locally on the device.
+          Finding specific photos in large phone galleries is tedious, while cloud services require uploading personal photos externally. <strong>TurkPicQuery</strong> analyzes photos locally on the phone ahead of time and returns matching images for natural Turkish queries offline.
         </p>
 
-        <h2><span data-lang="tr">Kullanılan Teknolojiler ve Bileşenler</span><span data-lang="en">Technologies &amp; Core Components</span></h2>
+        <h2><span data-lang="tr">Kullandığım Teknolojiler</span><span data-lang="en">Technologies Used</span></h2>
         <ul data-lang="tr">
-          <li><strong>PyTorch &amp; ONNX Runtime Android:</strong> Görsel ve Türkçe metin kodlayıcıları ortak bir vektör uzayında hizalanarak mobil cihazda düşük gecikmeyle çalışacak şekilde ONNX formatına aktarıldı.</li>
-          <li><strong>Cihaz İçi Türkçe Tokenizer:</strong> Türkçe karakter normalizasyonu, ek soyma (stemming) ve alt-kelime (WordPiece) dönüşümünü harici kütüphane olmadan Kotlin üzerinde yürüten metin işleme katmanı yazıldı.</li>
-          <li><strong>Hibrit SQLite Vektör &amp; FTS4 Ters İndeks:</strong> Arka plan indeksleme servisiyle fotoğrafların hem görsel gömme (embedding) vektörleri hem de Türkçe kavram etiketleri yerel veritabanında saklanarak anlık hibrit arama sağlandı.</li>
-          <li><strong>Kotlin &amp; Jetpack Compose (Material 3):</strong> Doğal dil arama ekranı, arka plan galeri tarama yönetimi ve model başarım karşılaştırma arayüzü modern Android mimarisiyle geliştirildi.</li>
+          <li><strong>PyTorch &amp; ONNX Runtime:</strong> Görsel ve Türkçe metin modellerini telefonda hızlı çalışacak şekilde ONNX formatına dönüştürerek Android uygulamasına entegre ettim.</li>
+          <li><strong>Türkçe Metin İşleme &amp; SQLite:</strong> Türkçe ekleri temizleyen basit bir metin işleyici (tokenizer) yazdım; fotoğrafların vektör karşılıklarını ve Türkçe etiketlerini SQLite veritabanında indeksledim.</li>
+          <li><strong>Kotlin &amp; Jetpack Compose:</strong> Arama ekranını, arka plan galeri tarama yapısını ve sonuç listesini Jetpack Compose ile geliştirdim.</li>
         </ul>
 
         <ul data-lang="en">
-          <li><strong>PyTorch &amp; ONNX Runtime Android:</strong> Vision and Turkish text encoders aligned in a shared embedding space and exported to ONNX for efficient local mobile inference.</li>
-          <li><strong>Custom Turkish Tokenizer:</strong> Native Kotlin text preprocessor handling Turkish character normalization, suffix stemming, and WordPiece tokenization offline.</li>
-          <li><strong>Hybrid SQLite Vector &amp; FTS4 Inverted Index:</strong> Pre-computes visual embeddings alongside a Turkish concept inverted index in the background for instant hybrid retrieval.</li>
-          <li><strong>Kotlin &amp; Jetpack Compose (Material 3):</strong> Modern reactive UI featuring semantic search, background MediaStore indexing, and on-device retrieval evaluation views.</li>
+          <li><strong>PyTorch &amp; ONNX Runtime:</strong> Exported lightweight image and Turkish text encoders to ONNX format to run directly inside the Android app.</li>
+          <li><strong>Turkish Text Processing &amp; SQLite:</strong> Wrote a custom Kotlin tokenizer for Turkish suffixes and stored image vectors alongside searchable tags in SQLite.</li>
+          <li><strong>Kotlin &amp; Jetpack Compose:</strong> Built the search interface, background MediaStore scanner, and result views with Jetpack Compose.</li>
         </ul>
 
         <div class="section" style="margin-top: 40px; padding-top: 24px;">
           <div class="sec-header" style="margin-bottom: 12px;">
-            <span class="sec-label"><span data-lang="tr">Teknoloji Özeti</span><span data-lang="en">Tech Stack</span></span>
+            <span class="sec-label"><span data-lang="tr">Kullanılan Teknolojiler</span><span data-lang="en">Technologies</span></span>
           </div>
           <div class="tech-line">
-            <span>Kotlin</span><span>Jetpack Compose</span><span>ONNX Runtime</span><span>PyTorch</span><span>SQLite FTS4</span><span>MediaStore</span><span>Android Studio</span>
+            <span>Kotlin</span><span>Jetpack Compose</span><span>ONNX Runtime</span><span>PyTorch</span><span>SQLite</span><span>MediaStore</span><span>Android Studio</span>
           </div>
           <div class="quick-links" style="margin-top: 20px;">
             <a href="https://github.com/muhammetalicivelek/TurkPicQuery" target="_blank" rel="noopener" class="text-link">
@@ -135,14 +133,12 @@
     </main>
 
     <footer class="site-footer">
-      <a href="teknofest-ida.html" class="text-link">
-        &larr; <span data-lang="tr">Önceki Proje: Creatiny İHA–İDA Sistemi</span>
-        <span data-lang="en">Previous Project: Creatiny UAV–USV System</span>
+      <a href="suru-iha.html" class="text-link">
+        &larr; <span data-lang="tr">Önceki: Çoklu İHA Simülasyonu</span><span data-lang="en">Prev: Multi-UAV Simulation</span>
       </a>
-      <div class="footer-links">
-        <a href="https://github.com/muhammetalicivelek" target="_blank" rel="noopener">GitHub</a>
-        <a href="../projects.html"><span data-lang="tr">Projeler</span><span data-lang="en">Projects</span></a>
-      </div>
+      <a href="computer-vision.html" class="text-link">
+        <span data-lang="tr">Sonraki: C/C++ Görüntü İşleme &rarr;</span><span data-lang="en">Next: C/C++ Computer Vision &rarr;</span>
+      </a>
     </footer>
   </div>
 

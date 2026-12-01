@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Görüntü İşleme ve Stereo 3B Kütüphaneleri — Muhammet Ali Civelek</title>
+  <title>C/C++ Görüntü İşleme ve Kamera Kalibrasyonu — Muhammet Ali Civelek</title>
   <script>
     (function () {
       const t = localStorage.getItem("mac_theme") || "light";
@@ -44,105 +44,99 @@
 
     <main>
       <a href="../projects.html" class="back-link">
-        &larr; <span data-lang="tr">Tüm Projelere Dön</span><span data-lang="en">Back to Projects</span>
+        &larr; <span data-lang="tr">Projelere Dön</span><span data-lang="en">Back to Projects</span>
       </a>
 
       <header class="case-header">
-        <span class="case-kicker"><span data-lang="tr">Düşük Seviye Görüntü İşleme &amp; Çoklu Bakış Geometrisi</span><span data-lang="en">Low-Level Image Processing &amp; Multi-View Geometry</span></span>
+        <span class="case-kicker"><span data-lang="tr">Görüntü İşleme Çalışmaları · C &amp; C++</span><span data-lang="en">Image Processing Coursework · C &amp; C++</span></span>
         <h1 class="case-h1">
-          <span data-lang="tr">Sıfırdan C/C++ Görüntü İşleme Motoru ve Stereo 3B Kamera Kalibrasyonu</span>
-          <span data-lang="en">From-Scratch C/C++ Image Processing Engine &amp; Stereo 3D Calibration</span>
+          <span data-lang="tr">C/C++ Görüntü İşleme Motoru ve Kamera Kalibrasyonu</span>
+          <span data-lang="en">C/C++ Image Processing Engine &amp; Camera Calibration</span>
         </h1>
         <p class="case-lead" data-lang="tr">
-          Temel bilgisayarlı görü algoritmalarını hazır fonksiyonlara bağımlı kalmadan matematiksel ve ikili (binary) düzeyde gerçekleyen iki bütünleşik C/C++ mühendislik çalışması.
+          Görüntü işleme algoritmalarının arka planda nasıl çalıştığını öğrenmek ve uygulamak amacıyla C/C++ ile geliştirdiğim iki tamamlayıcı proje.
         </p>
         <p class="case-lead" data-lang="en">
-          A two-part C/C++ computer vision suite implementing classical edge/shape extraction without external libraries alongside SVD-based planar camera calibration and 3D stereo triangulation.
+          Two hands-on C/C++ projects built to understand and implement core image processing and camera geometry algorithms under the hood.
         </p>
 
         <div class="case-meta-strip">
           <div>
-            <span class="meta-label"><span data-lang="tr">Çekirdek Diller</span><span data-lang="en">Core Languages</span></span>
-            <span>C, C++17, Python (Tkinter)</span>
+            <span class="meta-label"><span data-lang="tr">Diller</span><span data-lang="en">Languages</span></span>
+            <span>C, C++, Python (Tkinter)</span>
           </div>
           <div>
-            <span class="meta-label"><span data-lang="tr">Matematiksel Temel</span><span data-lang="en">Foundations</span></span>
-            <span>Konvolüsyon, Hough, SVD &amp; DLT</span>
+            <span class="meta-label"><span data-lang="tr">Konular</span><span data-lang="en">Topics</span></span>
+            <span>Canny, Hough, Kamera Kalibrasyonu</span>
           </div>
           <div>
-            <span class="meta-label"><span data-lang="tr">Derleme</span><span data-lang="en">Build Tools</span></span>
-            <span>GCC / CMake / OpenCV</span>
+            <span class="meta-label"><span data-lang="tr">Araçlar</span><span data-lang="en">Tools</span></span>
+            <span>GCC, CMake, OpenCV</span>
           </div>
         </div>
       </header>
 
-      <div class="diagram-frame">
-        <div class="diagram-caption">
-          <span data-lang="tr">Modül 1 &amp; Modül 2 İşlem Akışı</span><span data-lang="en">Module 1 &amp; Module 2 Pipelines</span>
-        </div>
-        <div class="flow-steps">
-          <span class="flow-node">24-Bit BMP</span>
-          <span class="flow-sep">&rarr;</span>
-          <span class="flow-node">Gaussian &amp; Sobel</span>
-          <span class="flow-sep">&rarr;</span>
-          <span class="flow-node">Canny (NMS + Hysteresis)</span>
-          <span class="flow-sep">&rarr;</span>
-          <span class="flow-node">Hough &amp; Bresenham</span>
-          <span class="flow-sep">&rarr;</span>
-          <span class="flow-node">Tkinter Panel</span>
-        </div>
-        <div class="flow-steps" style="margin-top: 10px;">
-          <span class="flow-node">Chessboard</span>
-          <span class="flow-sep">&rarr;</span>
-          <span class="flow-node">Hartley DLT + SVD</span>
-          <span class="flow-sep">&rarr;</span>
-          <span class="flow-node">3&times;4 Projeksiyon (P1, P2)</span>
-          <span class="flow-sep">&rarr;</span>
-          <span class="flow-node">Metrik Mesafe &amp; 3B Triangülasyon</span>
+      <!-- Seçenek A: Görseller eklendiğinde otomatik açılan galeri -->
+      <div class="case-photo-slot" data-auto-photo>
+        <div class="case-gallery">
+          <figure class="case-figure">
+            <img src="../assets/images/vision-1.jpg" alt="Canny ve Hough Tkinter Paneli" />
+            <figcaption class="case-figcaption">
+              <span data-lang="tr">Adım adım kenar ve şekil tespiti arayüzü</span><span data-lang="en">Step-by-step edge and shape detection UI</span>
+            </figcaption>
+          </figure>
+          <figure class="case-figure">
+            <img src="../assets/images/vision-2.jpg" alt="Dama Tahtası Kamera Kalibrasyonu" />
+            <figcaption class="case-figcaption">
+              <span data-lang="tr">Dama tahtası köşe tespiti ve mesafe ölçümü</span><span data-lang="en">Chessboard corner detection and distance measurement</span>
+            </figcaption>
+          </figure>
         </div>
       </div>
 
       <article class="case-body">
-        <h2><span data-lang="tr">1. Modül: Harici Kütüphanesiz C/C++ Görüntü İşleme Motoru ve Arayüzü</span><span data-lang="en">Module 1: Dependency-Free C/C++ Vision Engine &amp; Control GUI</span></h2>
+        <h2><span data-lang="tr">1. Çalışma: Hazır Kütüphane Kullanmadan Kenar ve Şekil Tespiti</span><span data-lang="en">Part 1: Library-Free Edge &amp; Shape Detection</span></h2>
         <p data-lang="tr">
-          İlk modülde OpenCV dahil hiçbir görüntü işleme kütüphanesi kullanılmadan ham piksel belleği üzerinde çalışan uçtan uca bir kenar ve geometrik şekil tespit motoru yazıldı; ara katman çıktılarının incelenebilmesi için Python <code>Tkinter</code> tabanlı görsel bir kontrol paneli eklendi.
+          İlk çalışmada OpenCV gibi hazır bir kütüphane kullanmadan doğrudan piksel verisi üzerinde çalışan bir görüntü işleme hattı yazdım ve tüm ara çıktıları tek ekranda görmek için basit bir Python <code>Tkinter</code> kontrol paneli ekledim:
         </p>
         <p data-lang="en">
-          The first module implements a complete edge and geometric primitive detection pipeline operating directly on raw heap-allocated pixel buffers without external vision libraries, paired with a Python <code>Tkinter</code> inspection dashboard.
+          In the first part, I wrote an image processing pipeline directly on raw pixel arrays without external vision libraries, along with a Python <code>Tkinter</code> viewer to inspect intermediate steps:
         </p>
         <ul data-lang="tr">
-          <li><strong>İkili BMP Okuyucu/Yazıcı &amp; Matris Yönetimi:</strong> Bellek hizalamalı (padding) 24-bit sıkıştırılmamış BMP dosya yapısı ve dinamik çok kanallı kayan noktalı matris yapısı.</li>
-          <li><strong>Canny Kenar Tespiti Hattı:</strong> Gri seviye dönüşümü, dinamik çekirdekli Gaussian yumuşatma, Sobel gradyan büyüklük/yönelim hesabı, yerel maksimum olmayanların bastırılması (NMS) ve çift eşikli histerezis takibi.</li>
-          <li><strong>Hough Doğru/Çember Dönüşümü ve Bresenham Çizimi:</strong> Kutupsal oylama uzayında doğru tespiti, gradyan yönü destekli çember merkezi oylaması ve kenar maskeli Bresenham çizim katmanı.</li>
+          <li>24-bit sıkıştırılmamış <code>.bmp</code> dosyalarını ikili (binary) düzeyde okuma, yazma ve gri seviyeye çevirme,</li>
+          <li>Gaussian bulanıklaştırma, Sobel filtreleriyle kenar yönü/şiddeti bulma ve Canny kenar inceltme + eşikleme adımları,</li>
+          <li>Hough dönüşümü ile resimdeki doğruları ve çemberleri (örneğin madeni paraları) tespit edip Bresenham çizim algoritmasıyla işaretleme.</li>
         </ul>
         <ul data-lang="en">
-          <li><strong>Binary BMP I/O &amp; Matrix Memory:</strong> Packed 24-bit BMP header parser handling 4-byte row padding and contiguous float matrix buffers.</li>
-          <li><strong>Complete Canny Edge Detector:</strong> Luminance conversion, dynamic Gaussian convolution, Sobel gradients, screen-space Non-Maximum Suppression, and iterative hysteresis thresholding.</li>
-          <li><strong>Hough Transforms &amp; Bresenham Rendering:</strong> Polar line voting with wrap-around suppression, gradient-directed circle center voting, and edge-masked Bresenham line/circle rasterization.</li>
+          <li>Binary reading/writing of 24-bit uncompressed <code>.bmp</code> images and grayscale conversion,</li>
+          <li>Gaussian smoothing, Sobel gradient calculation, and Canny edge thinning + thresholding,</li>
+          <li>Hough Line and Circle detection rendered back onto the image via Bresenham drawing algorithms.</li>
         </ul>
 
-        <h2><span data-lang="tr">2. Modül: SVD Tabanlı Kamera Kalibrasyonu ve Stereo 3B Triangülasyon</span><span data-lang="en">Module 2: SVD Camera Calibration &amp; Stereo 3D Triangulation</span></h2>
+        <h2><span data-lang="tr">2. Çalışma: Kamera Kalibrasyonu ve Mesafe Ölçümü</span><span data-lang="en">Part 2: Camera Calibration &amp; Distance Measurement</span></h2>
         <p data-lang="tr">
-          İkinci modülde <strong>C++17</strong> ve <strong>OpenCV</strong> kullanılarak düzlemsel dama tahtası referans noktalarından kamera projeksiyon matrislerini çıkaran, görüntü üzerinden gerçek dünya metrik mesafe ölçen ve çift (stereo) kamerayla uzaydaki noktaların 3B koordinatlarını hesaplayan sistem geliştirildi.
+          İkinci çalışmada <strong>C++</strong> ve <strong>OpenCV</strong> kullanarak dama tahtası görüntülerinden kameranın projeksiyon matrisini hesaplayan ve görüntü üzerinden gerçek dünya ölçümü yapan bir araç geliştirdim:
         </p>
         <p data-lang="en">
-          The second module uses <strong>C++17</strong> and <strong>OpenCV</strong> to estimate camera projection matrices from planar calibration targets, measure real-world metric distances from single views, and reconstruct 3D coordinates from stereo pairs.
+          In the second part, I used <strong>C++</strong> and <strong>OpenCV</strong> to compute camera projection matrices from chessboard images for metric world measurements:
         </p>
         <ul data-lang="tr">
-          <li><strong>Hartley Normalizasyonlu DLT &amp; SVD Kalibrasyonu:</strong> Tasarım matrisinin sayısal kararlılığını artırmak için izotropik nokta normalizasyonu ve Tekil Değer Ayrışımı (SVD) ile düzlemsel homografi ve tam 3&times;4 projeksiyon matrisi hesabı.</li>
-          <li><strong>Tek Kamera Metrik Ölçüm ve Stereo Üçgenleme:</strong> Seçilen piksellerin düzlem kısıtıyla gerçek dünya milimetrik uzaklığa dönüştürülmesi ve iki farklı kamera bakış açısından SVD tabanlı doğrusal üçgenleme ile 3B konum kestirimi.</li>
+          <li>Dama tahtası iç köşelerinin tespiti ve SVD matris çözümüyle kamera kalibrasyonu,</li>
+          <li>Görüntü üzerinde fareyle seçilen iki nokta arasındaki gerçek mesafeyi milimetre cinsinden hesaplama,</li>
+          <li>İki farklı kamera görüntüsünden (stereo) üçgenleme yöntemiyle hedefin 3 boyutlu konumunu bulma.</li>
         </ul>
         <ul data-lang="en">
-          <li><strong>Hartley-Normalized DLT &amp; SVD Calibration:</strong> Isotropic point normalization and Singular Value Decomposition recovering planar homography and full 3&times;4 projection matrices.</li>
-          <li><strong>Metric Planar Measurement &amp; Stereo Triangulation:</strong> Single-view pixel-to-millimeter mapping alongside SVD linear stereo triangulation across calibrated camera pairs.</li>
+          <li>Chessboard corner detection and SVD-based planar camera calibration,</li>
+          <li>Measuring real-world millimeter distance between two mouse-selected points on an image,</li>
+          <li>Estimating 3D point coordinates from two stereo camera views via triangulation.</li>
         </ul>
 
         <div class="section" style="margin-top: 40px; padding-top: 24px;">
           <div class="sec-header" style="margin-bottom: 12px;">
-            <span class="sec-label"><span data-lang="tr">Teknoloji Özeti</span><span data-lang="en">Tech Stack</span></span>
+            <span class="sec-label"><span data-lang="tr">Kullanılan Teknolojiler</span><span data-lang="en">Technologies</span></span>
           </div>
           <div class="tech-line">
-            <span>C</span><span>C++17</span><span>OpenCV</span><span>CMake</span><span>Python (Tkinter)</span><span>Canny &amp; Hough</span><span>SVD &amp; Homography</span><span>3B Stereo Triangülasyon</span>
+            <span>C</span><span>C++</span><span>OpenCV</span><span>CMake</span><span>Python (Tkinter)</span><span>Canny &amp; Hough</span><span>SVD</span><span>Stereo 3B</span>
           </div>
           <div class="quick-links" style="margin-top: 20px;">
             <a href="https://github.com/muhammetalicivelek/cpp-computer-vision" target="_blank" rel="noopener" class="text-link">
@@ -155,12 +149,11 @@
 
     <footer class="site-footer">
       <a href="turkpicquery.html" class="text-link">
-        &larr; <span data-lang="tr">Önceki: TurkPicQuery (On-Device AI)</span>
-        <span data-lang="en">Prev: TurkPicQuery (On-Device AI)</span>
+        &larr; <span data-lang="tr">Önceki: TurkPicQuery</span><span data-lang="en">Prev: TurkPicQuery</span>
       </a>
       <div class="footer-links">
         <a href="https://github.com/muhammetalicivelek" target="_blank" rel="noopener">GitHub</a>
-        <a href="../projects.html"><span data-lang="tr">Projeler</span><span data-lang="en">Projects</span></a>
+        <a href="../projects.html"><span data-lang="tr">Tüm Projeler</span><span data-lang="en">All Projects</span></a>
       </div>
     </footer>
   </div>

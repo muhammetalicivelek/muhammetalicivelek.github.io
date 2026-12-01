@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sürü İHA Arama-Kurtarma Sistemi — Muhammet Ali Civelek</title>
+  <title>Çoklu İHA Arama-Kurtarma Simülasyonu — Muhammet Ali Civelek</title>
   <script>
     (function () {
       const t = localStorage.getItem("mac_theme") || "light";
@@ -32,6 +32,7 @@
           <a href="../about.html">
             <span data-lang="tr">Hakkımda</span><span data-lang="en">About</span>
           </a>
+          <a href="../cv/cv_tr.html">CV</a>
           <a href="https://github.com/muhammetalicivelek" target="_blank" rel="noopener">GitHub &nearr;</a>
           <span class="nav-controls">
             <button class="ctrl-btn" id="langToggle" type="button">EN</button>
@@ -43,29 +44,29 @@
 
     <main>
       <a href="../projects.html" class="back-link">
-        &larr; <span data-lang="tr">Tüm Projelere Dön</span><span data-lang="en">Back to Projects</span>
+        &larr; <span data-lang="tr">Projelere Dön</span><span data-lang="en">Back to Projects</span>
       </a>
 
       <header class="case-header">
         <span class="case-kicker">TÜBİTAK 2209-A &amp; <span data-lang="tr">Lisans Bitirme Projesi</span><span data-lang="en">Senior Capstone</span></span>
         <h1 class="case-h1">
-          <span data-lang="tr">Merkeziyetsiz Sürü İHA Arama-Kurtarma Simülasyonu ve Uçta Hedef Konumlandırma</span>
-          <span data-lang="en">Decentralized Swarm UAV Search-and-Rescue &amp; Onboard Target Localization</span>
+          <span data-lang="tr">Çoklu İHA Arama-Kurtarma Simülasyonu ve Hedef Konumlandırma</span>
+          <span data-lang="en">Multi-UAV Search-and-Rescue Simulation &amp; Target Localization</span>
         </h1>
         <p class="case-lead" data-lang="tr">
-          Afet bölgelerinde birden fazla İHA'nın merkezi bir sunucuya bağımlı kalmadan arama sahasını paylaşmasını, araç üzerinde gerçek zamanlı insan tespiti yapmasını ve kazazede konumlarını harita üzerinde işaretlemesini sağlayan yazılım mimarisi.
+          Afet bölgelerinde birden fazla İHA'nın arama alanını paylaşarak taramasını, kamera görüntüsünden insan tespiti yapmasını ve bulunan konumları harita üzerinde işaretlemesini sağlayan simülasyon projesi.
         </p>
         <p class="case-lead" data-lang="en">
-          A multi-UAV software architecture enabling cooperative area coverage, onboard deep learning victim detection, and geodetic map localization without relying on centralized video streaming.
+          A simulation project where multiple drones divide a search area, detect victims from onboard camera feeds, and mark their locations on a ground station map.
         </p>
 
         <div class="case-meta-strip">
           <div>
             <span class="meta-label"><span data-lang="tr">Rol</span><span data-lang="en">Role</span></span>
-            <span><span data-lang="tr">Proje Yürütücüsü</span><span data-lang="en">Principal Investigator</span></span>
+            <span><span data-lang="tr">Proje Yürütücüsü</span><span data-lang="en">Project Lead</span></span>
           </div>
           <div>
-            <span class="meta-label"><span data-lang="tr">Kurum</span><span data-lang="en">Institution</span></span>
+            <span class="meta-label"><span data-lang="tr">Kurum</span><span data-lang="en">University</span></span>
             <span>Karadeniz Teknik Üniversitesi</span>
           </div>
           <div>
@@ -75,68 +76,52 @@
         </div>
       </header>
 
-      <!-- Auto-reveals if assets/images/swarm-uav.jpg is added -->
+      <!-- Seçenek A: Görseller eklendiğinde otomatik açılan galeri -->
       <div class="case-photo-slot" data-auto-photo>
-        <img src="../assets/images/swarm-uav.jpg" alt="Sürü İHA Simülasyonu" />
-      </div>
-
-      <div class="diagram-frame">
-        <div class="diagram-caption">
-          <span data-lang="tr">Sistem Veri Akışı</span><span data-lang="en">System Data Pipeline</span>
-        </div>
-        <div class="flow-steps">
-          <span class="flow-node">Gazebo Harmonic</span>
-          <span class="flow-sep">&rarr;</span>
-          <span class="flow-node">PX4 Autopilot</span>
-          <span class="flow-sep">&harr;</span>
-          <span class="flow-node">Micro-XRCE-DDS</span>
-          <span class="flow-sep">&harr;</span>
-          <span class="flow-node">ROS 2 Jazzy</span>
-          <span class="flow-sep">&rarr;</span>
-          <span class="flow-node">YOLOv8 &amp; OpenCV</span>
-          <span class="flow-sep">&rarr;</span>
-          <span class="flow-node"><span data-lang="tr">Yer Kontrol İstasyonu</span><span data-lang="en">Ground Control Station</span></span>
+        <div class="case-gallery">
+          <figure class="case-figure">
+            <img src="../assets/images/swarm-1.jpg" alt="Gazebo Çoklu İHA Simülasyonu" />
+            <figcaption class="case-figcaption">
+              <span data-lang="tr">Gazebo ortamında iki İHA ile alan taraması</span><span data-lang="en">Dual-UAV area scanning in Gazebo</span>
+            </figcaption>
+          </figure>
+          <figure class="case-figure">
+            <img src="../assets/images/swarm-2.jpg" alt="Yer Kontrol İstasyonu Haritası" />
+            <figcaption class="case-figcaption">
+              <span data-lang="tr">Tespit edilen hedeflerin YKİ haritasında gösterimi</span><span data-lang="en">Detected targets plotted on the GCS map</span>
+            </figcaption>
+          </figure>
         </div>
       </div>
 
       <article class="case-body">
-        <h2><span data-lang="tr">Problem ve Yaklaşım</span><span data-lang="en">Problem &amp; Approach</span></h2>
+        <h2><span data-lang="tr">Projenin Amacı</span><span data-lang="en">Goal of the Project</span></h2>
         <p data-lang="tr">
-          Afet sonrası arama-kurtarma operasyonlarında tek bir İHA ile geniş alanları taramak kritik zaman kaybına yol açarken, birden fazla İHA'dan yer istasyonuna sürekli yüksek çözünürlüklü video aktarmak haberleşme altyapısını hızla tıkamaktadır.
+          Arama-kurtarma çalışmalarında tek bir drone ile geniş alanları taramak uzun sürerken, birden fazla drone'dan yer istasyonuna sürekli video yayını yapmak bağlantıyı zorlamaktadır. Bu projede görüntü işlemeyi doğrudan araç tarafında çalıştırıp, yer istasyonuna sürekli video yerine sadece tespit edilen hedefin koordinat bilgisini gönderen bir yapı kurguladım.
         </p>
         <p data-lang="en">
-          In post-disaster search-and-rescue, scanning wide areas with a single drone wastes critical time, while streaming raw video from multiple drones simultaneously overwhelms wireless communication links.
-        </p>
-        <p data-lang="tr">
-          Bu projede görüntü işlemeyi yer istasyonu yerine doğrudan İHA'ların kendi üzerinde (Edge AI) koşturarak ve yalnızca hedef tespit edildiğinde hafif konum paketleri göndererek hem arama süresini kısaltan hem de ağ yükünü ortadan kaldıran merkeziyetsiz bir mimari kurguladım.
-        </p>
-        <p data-lang="en">
-          To solve both bottlenecks, this architecture executes computer vision directly onboard each UAV (Edge AI) and transmits lightweight coordinate packets only upon detection, enabling decentralized cooperative search.
+          Scanning wide disaster zones with a single drone takes too long, while streaming continuous video from multiple drones strains wireless links. This project runs object detection onboard each simulated drone and sends only compact coordinate messages when a person is spotted.
         </p>
 
-        <h2><span data-lang="tr">Kullanılan Teknolojiler ve Mimari Katmanlar</span><span data-lang="en">Technologies &amp; Architectural Layers</span></h2>
+        <h2><span data-lang="tr">Sistem Yapısı ve Kullanılan Teknolojiler</span><span data-lang="en">How It Works &amp; Technologies</span></h2>
         <ul data-lang="tr">
-          <li><strong>ROS 2 Jazzy &amp; Micro-XRCE-DDS:</strong> Her İHA'nın ayrı ad alanlarında bağımsız çalışmasını ve PX4 uçuş kontrolcüsü ile düşük gecikmeli, dağıtık DDS haberleşmesi kurmasını sağlar.</li>
-          <li><strong>PX4 Autopilot &amp; Gazebo Harmonic:</strong> Çoklu İHA fizik simülasyonu ve Offboard kontrol modu üzerinden otonom hız/rota komutlarının yürütülmesi için kullanıldı.</li>
-          <li><strong>Boustrophedon Rota Planlama (Python):</strong> Arama bölgesini İHA'lar arasında alt sektörlere ayırarak kör nokta bırakmadan sistematik tarama rotası üretir.</li>
-          <li><strong>YOLOv8, PyTorch &amp; OpenCV:</strong> Kamera akışını gereksiz bellek kopyalaması yapmadan araç üzerinde işleyerek gerçek zamanlı kazazede tespiti gerçekleştirir.</li>
-          <li><strong>Kamera Geometrisi &amp; Jeodezik Dönüşüm:</strong> Tespit edilen hedefin görüntüdeki piksel konumunu; aracın anlık irtifa, yönelim (kuaterniyon/pusula) ve iğne deliği kamera modeli verileriyle birleştirerek dünya üzerindeki gerçek Enlem/Boylam (WGS84) koordinatına dönüştürür ve Yer Kontrol İstasyonu haritasında işaretler.</li>
+          <li><strong>Simülasyon ve Uçuş Kontrolü (ROS 2 Jazzy, Gazebo Harmonic, PX4):</strong> Her İHA kendi ad alanında bağımsız çalışır ve DDS köprüsü üzerinden PX4 otopilotuyla haberleşir.</li>
+          <li><strong>Alan Paylaşımı ve Tarama (Python &amp; C++):</strong> Belirlenen arama sahası İHA'lar arasında alt bölgelere ayrılır ve her araç kendi bölgesini paralel şeritler (Boustrophedon düzeni) halinde otonom olarak tarar.</li>
+          <li><strong>İnsan Tespiti ve Harita Konumlandırma (YOLOv8, OpenCV):</strong> Kamera görüntüleri YOLOv8 modeliyle işlenir; bir kişi tespit edildiğinde aracın o anki irtifası, yönü ve kamera açısı kullanılarak hedefin harita koordinatı hesaplanır ve Yer Kontrol İstasyonu arayüzünde işaretlenir.</li>
         </ul>
 
         <ul data-lang="en">
-          <li><strong>ROS 2 Jazzy &amp; Micro-XRCE-DDS:</strong> Isolates each UAV in independent namespaces and bridges flight telemetry with PX4 over low-latency distributed DDS topics.</li>
-          <li><strong>PX4 Autopilot &amp; Gazebo Harmonic:</strong> Provides multi-vehicle physics simulation and Offboard velocity/trajectory execution.</li>
-          <li><strong>Boustrophedon Path Planning (Python):</strong> Partitions the search zone across drones and generates systematic sweep trajectories without blind spots.</li>
-          <li><strong>YOLOv8, PyTorch &amp; OpenCV:</strong> Processes onboard camera frames via zero-copy pipelines for real-time human detection.</li>
-          <li><strong>Camera Geometry &amp; Geodetic Projection:</strong> Combines pixel coordinates with instantaneous vehicle altitude, quaternion attitude, and pinhole camera intrinsics to project global WGS84 coordinates onto the Ground Control Station map.</li>
+          <li><strong>Simulation &amp; Flight Control (ROS 2 Jazzy, Gazebo Harmonic, PX4):</strong> Each drone runs in its own ROS 2 namespace and communicates with PX4 SITL via Micro-XRCE-DDS.</li>
+          <li><strong>Area Splitting &amp; Scanning (Python &amp; C++):</strong> The search zone is divided into sub-sectors so each drone sweeps its assigned area in parallel lanes.</li>
+          <li><strong>Detection &amp; Map Localization (YOLOv8, OpenCV):</strong> Camera frames are processed with YOLOv8; upon detection, vehicle altitude, heading, and camera geometry are used to estimate map coordinates on the Ground Control Station.</li>
         </ul>
 
         <div class="section" style="margin-top: 40px; padding-top: 24px;">
           <div class="sec-header" style="margin-bottom: 12px;">
-            <span class="sec-label"><span data-lang="tr">Teknoloji Özeti</span><span data-lang="en">Tech Stack</span></span>
+            <span class="sec-label"><span data-lang="tr">Kullanılan Teknolojiler</span><span data-lang="en">Technologies</span></span>
           </div>
           <div class="tech-line">
-            <span>Python</span><span>C++</span><span>ROS 2 Jazzy</span><span>PX4 Autopilot</span><span>Gazebo Harmonic</span><span>Micro-XRCE-DDS</span><span>YOLOv8</span><span>PyTorch</span><span>OpenCV</span><span>Ubuntu Linux</span>
+            <span>Python</span><span>C++</span><span>ROS 2 Jazzy</span><span>PX4 Autopilot</span><span>Gazebo Harmonic</span><span>Micro-XRCE-DDS</span><span>YOLOv8</span><span>PyTorch</span><span>OpenCV</span><span>Linux</span>
           </div>
         </div>
       </article>
@@ -144,13 +129,11 @@
 
     <footer class="site-footer">
       <a href="teknofest-ida.html" class="text-link">
-        <span data-lang="tr">Sonraki Proje: Otonom İnsansız Deniz Aracı &rarr;</span>
-        <span data-lang="en">Next Project: Autonomous Unmanned Surface Vehicle &rarr;</span>
+        &larr; <span data-lang="tr">Önceki: Creatiny İDA</span><span data-lang="en">Prev: Creatiny USV</span>
       </a>
-      <div class="footer-links">
-        <a href="https://github.com/muhammetalicivelek" target="_blank" rel="noopener">GitHub</a>
-        <a href="../projects.html"><span data-lang="tr">Projeler</span><span data-lang="en">Projects</span></a>
-      </div>
+      <a href="turkpicquery.html" class="text-link">
+        <span data-lang="tr">Sonraki: TurkPicQuery &rarr;</span><span data-lang="en">Next: TurkPicQuery &rarr;</span>
+      </a>
     </footer>
   </div>
 

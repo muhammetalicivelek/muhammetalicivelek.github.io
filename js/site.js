@@ -53,14 +53,39 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Automatically reveal project images if present
+  // Automatically reveal project images if present & attach lightbox
+  const lightbox = document.createElement("div");
+  lightbox.className = "lightbox";
+  const lbImg = document.createElement("img");
+  lightbox.appendChild(lbImg);
+  lightbox.addEventListener("click", () => lightbox.classList.remove("open"));
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") lightbox.classList.remove("open");
+  });
+  document.body.appendChild(lightbox);
+
   document.querySelectorAll("[data-auto-photo]").forEach((slot) => {
-    const img = slot.querySelector("img");
-    if (!img) return;
-    const reveal = () => {
-      if (img.naturalWidth > 0) slot.classList.add("loaded");
-    };
-    img.addEventListener("load", reveal);
-    if (img.complete) reveal();
+    const imgs = slot.querySelectorAll("img");
+    imgs.forEach((img) => {
+      const fig = img.closest(".case-figure") || img;
+      const reveal = () => {
+        if (img.naturalWidth > 0) {
+          slot.classList.add("loaded");
+          fig.style.display = "";
+          img.addEventListener("click", () => {
+            lbImg.src = img.src;
+            lbImg.alt = img.alt || "";
+            lightbox.classList.add("open");
+          });
+        } else {
+          fig.style.display = "none";
+        }
+      };
+      img.addEventListener("load", reveal);
+      img.addEventListener("error", () => {
+        fig.style.display = "none";
+      });
+      if (img.complete) reveal();
+    });
   });
 });
