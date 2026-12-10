@@ -1,6 +1,6 @@
 @page {
   size: A4 portrait;
-  margin: 10.5mm 14mm;
+  margin: 12mm 15mm;
 }
 
 *, *::before, *::after {
@@ -22,8 +22,8 @@ body {
   background: #dde1e6;
   color: var(--body);
   font-family: var(--font);
-  font-size: 9pt;
-  line-height: 1.42;
+  font-size: 9.2pt;
+  line-height: 1.46;
   -webkit-font-smoothing: antialiased;
   -webkit-print-color-adjust: exact;
   print-color-adjust: exact;
@@ -92,7 +92,7 @@ body {
   width: 210mm;
   min-height: 297mm;
   margin: 24px auto 48px;
-  padding: 11.5mm 14.5mm;
+  padding: 13mm 16mm;
   background: #ffffff;
   box-shadow: 0 18px 48px rgba(15, 23, 42, 0.16);
 }
@@ -100,8 +100,8 @@ body {
 /* Header */
 .cv-top {
   border-bottom: 1.5px solid var(--ink);
-  padding-bottom: 8pt;
-  margin-bottom: 8.5pt;
+  padding-bottom: 9pt;
+  margin-bottom: 11pt;
 }
 
 .header-main {
@@ -112,7 +112,7 @@ body {
 }
 
 .cv-name {
-  font-size: 19pt;
+  font-size: 20pt;
   font-weight: 800;
   color: var(--ink);
   letter-spacing: -0.025em;
@@ -120,18 +120,18 @@ body {
 }
 
 .cv-headline {
-  font-size: 9.4pt;
+  font-size: 9.6pt;
   font-weight: 600;
   color: var(--accent);
-  margin-top: 2.5pt;
+  margin-top: 3pt;
 }
 
 .cv-links {
   display: flex;
   flex-wrap: wrap;
   gap: 2pt 8pt;
-  margin-top: 5.5pt;
-  font-size: 8.2pt;
+  margin-top: 6pt;
+  font-size: 8.35pt;
   color: var(--muted);
 }
 
@@ -146,22 +146,9 @@ body {
   text-decoration: underline;
 }
 
-/* Summary */
-.cv-summary {
-  font-size: 8.9pt;
-  color: var(--body);
-  line-height: 1.44;
-  margin-bottom: 9.5pt;
-}
-
-.cv-summary strong {
-  color: var(--ink);
-  font-weight: 600;
-}
-
 /* Sections */
 .cv-sec {
-  margin-bottom: 9.5pt;
+  margin-bottom: 11.5pt;
 }
 
 .cv-sec:last-child {
@@ -169,19 +156,19 @@ body {
 }
 
 .sec-title {
-  font-size: 8.4pt;
+  font-size: 8.5pt;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--accent);
   border-bottom: 1px solid var(--rule);
   padding-bottom: 2.5pt;
-  margin-bottom: 6pt;
+  margin-bottom: 7pt;
 }
 
 /* Items */
 .item {
-  margin-bottom: 7pt;
+  margin-bottom: 8.5pt;
 }
 
 .item:last-child {
@@ -196,7 +183,7 @@ body {
 }
 
 .item-title {
-  font-size: 9.4pt;
+  font-size: 9.6pt;
   font-weight: 700;
   color: var(--ink);
 }
@@ -207,14 +194,14 @@ body {
 }
 
 .item-date {
-  font-size: 8.2pt;
+  font-size: 8.3pt;
   font-weight: 500;
   color: var(--muted);
   white-space: nowrap;
 }
 
 .item-stack {
-  font-size: 8.05pt;
+  font-size: 8.15pt;
   font-weight: 600;
   color: var(--accent);
   margin-top: 1pt;
@@ -223,23 +210,23 @@ body {
 
 .item-desc {
   margin-top: 1.5pt;
-  font-size: 8.8pt;
-  line-height: 1.42;
+  font-size: 9pt;
+  line-height: 1.45;
   color: var(--body);
 }
 
 .bullets {
   list-style: none;
-  margin-top: 1pt;
+  margin-top: 1.5pt;
   display: grid;
-  gap: 2pt;
+  gap: 2.5pt;
 }
 
 .bullets li {
   position: relative;
-  padding-left: 9.5pt;
-  font-size: 8.8pt;
-  line-height: 1.4;
+  padding-left: 10pt;
+  font-size: 9pt;
+  line-height: 1.44;
   color: var(--body);
 }
 
@@ -251,23 +238,18 @@ body {
   font-weight: 700;
 }
 
-.bullets strong {
-  color: var(--ink);
-  font-weight: 600;
-}
-
 /* Skills Clean Two-Column Grid */
 .skill-table {
   display: grid;
-  gap: 3.5pt;
+  gap: 4pt;
 }
 
 .skill-row {
   display: grid;
   grid-template-columns: 132pt 1fr;
   gap: 8pt;
-  font-size: 8.75pt;
-  line-height: 1.38;
+  font-size: 8.95pt;
+  line-height: 1.4;
 }
 
 .skill-cat {
@@ -279,7 +261,7 @@ body {
   color: var(--body);
 }
 
-/* Education Compact Footer Block */
+/* Education Block */
 .edu-row {
   display: flex;
   justify-content: space-between;
@@ -288,7 +270,7 @@ body {
 }
 
 .edu-sub {
-  font-size: 8.65pt;
+  font-size: 8.75pt;
   color: var(--muted);
   margin-top: 2pt;
 }

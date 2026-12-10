@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="cv.css?v=7" />
+  <link rel="stylesheet" href="cv.css?v=8" />
 </head>
 <body>
   <div class="screen-bar">
@@ -28,7 +28,7 @@
         <div class="header-main">
           <div>
             <h1 class="cv-name">Muhammet Ali Civelek</h1>
-            <p class="cv-headline">Computer Engineering Student &nbsp;·&nbsp; AI, Computer Vision, Simulation &amp; Computer Networks</p>
+            <p class="cv-headline">Artificial Intelligence, Computer Vision, Robotics Simulation &amp; Computer Networks</p>
           </div>
         </div>
         <div class="cv-links">
@@ -44,19 +44,14 @@
         </div>
       </header>
 
-      <!-- Summary -->
-      <p class="cv-summary">
-        4th-year Computer Engineering student at Karadeniz Technical University focused on computer vision, deep learning, autonomous vehicle simulations, and computer networks; served as Software Team Lead of a <strong>2026 TEKNOFEST Unmanned Surface Vehicle Finalist</strong> team.
-      </p>
-
       <!-- Education -->
       <section class="cv-sec">
         <h2 class="sec-title">Education</h2>
         <div class="edu-row">
-          <span class="item-title">Karadeniz Technical University (KTU) <span class="item-org">&mdash; B.Sc. in Computer Engineering (4th Year)</span></span>
+          <span class="item-title">Karadeniz Technical University <span class="item-org">&mdash; B.Sc. in Computer Engineering, 4th Year</span></span>
           <span class="item-date">Trabzon · Expected 2027</span>
         </div>
-        <p class="edu-sub"><strong>Focus Areas:</strong> Computer Vision, Artificial Intelligence, Robotics Simulation, Computer Networks &nbsp;·&nbsp; <strong>Languages:</strong> Turkish (Native), English (B1)</p>
+        <p class="edu-sub"><strong>Languages:</strong> Turkish — Native &nbsp;·&nbsp; English — Intermediate</p>
       </section>
 
       <!-- Team & Competition Experience -->
@@ -65,25 +60,25 @@
 
         <div class="item">
           <div class="item-head">
-            <span class="item-title">Software Team Lead <span class="item-org">&mdash; Creatiny Unmanned Surface Vehicle Team (2026 TEKNOFEST Finalist)</span></span>
+            <span class="item-title">Software Team Lead <span class="item-org">&mdash; Creatiny Unmanned Surface Vehicle Team · 2026 TEKNOFEST Finalist</span></span>
             <span class="item-date">2025 – 2026</span>
           </div>
-          <p class="item-stack">ROS 2 Humble · Gazebo VRX · Jetson Orin Nano · TensorRT · YOLO · ZED 2i · Raspberry Pi 5 · Cube Orange · LoRa</p>
+          <p class="item-stack">ROS 2 · Gazebo VRX · Jetson Orin Nano · TensorRT · ZED 2i · Raspberry Pi 5 · ArduPilot · LoRa</p>
           <ul class="bullets">
-            <li>Joined as a software member in 2025 and coordinated team software integration, Gazebo VRX simulation testing, and open-water trials in 2026 to compete as a <strong>TEKNOFEST Finalist</strong>.</li>
-            <li>Built real-time buoy/obstacle perception and autonomous waypoint navigation using TensorRT-accelerated YOLO models on Jetson Orin Nano alongside ZED 2i stereo depth.</li>
-            <li>Developed color-filtered target detection on Raspberry Pi 5 and an error-checked LoRa serial telemetry link for joint UAV–USV tasks.</li>
+            <li>Joined as a team member in the first season and led software task coordination, simulation validation, and open-water field trials in the following season.</li>
+            <li>Architected real-time buoy and obstacle perception, stereo depth estimation, and autopilot-coupled waypoint navigation on embedded hardware.</li>
+            <li>Designed visual target detection and an error-checked wireless telemetry link for cooperative aerial-surface vehicle missions.</li>
           </ul>
         </div>
 
         <div class="item">
           <div class="item-head">
-            <span class="item-title">Software Team Member <span class="item-org">&mdash; KTU AI &amp; Space Club (Combat UAV Team)</span></span>
+            <span class="item-title">Software Team Member <span class="item-org">&mdash; KTU AI &amp; Space Club · Combat UAV Team</span></span>
             <span class="item-date">2024</span>
           </div>
-          <ul class="bullets">
-            <li>Contributed to Python/OpenCV visual target tracking, autonomous flight control, and ground control station communication for TEKNOFEST Combat UAV.</li>
-          </ul>
+          <p class="item-desc">
+            Contributed to real-time visual aerial target tracking, autonomous attitude guidance, and ground control station data communication.
+          </p>
         </div>
       </section>
 
@@ -93,34 +88,34 @@
 
         <div class="item">
           <div class="item-head">
-            <span class="item-title">Autonomous UAV Search-and-Rescue Simulation &amp; Target Localization <span class="item-org">&mdash; Senior Capstone</span></span>
+            <span class="item-title">Autonomous UAV Search-and-Rescue Simulation &amp; Localization <span class="item-org">&mdash; Senior Capstone</span></span>
             <span class="item-date">2026</span>
           </div>
-          <p class="item-stack">Python · C++ · ROS 2 Jazzy · Gazebo Harmonic · PX4 · Micro-XRCE-DDS · YOLOv8-Pose · OpenCV</p>
+          <p class="item-stack">ROS 2 · Gazebo · PX4 · YOLOv8-Pose · OpenCV · C++ · Python</p>
           <p class="item-desc">
-            Built an autonomous UAV simulation system to eliminate continuous video streaming overhead and reduce target localization errors in post-disaster search-and-rescue missions. Detected victims onboard during autonomous area scanning by filtering out field personnel and shadows via deep learning and color analysis, and computed ground GPS coordinates using camera geometry and vehicle attitude angles.
+            Designed an autonomous search simulation to eliminate continuous video streaming overhead and reduce localization errors in post-disaster missions. Filtered out field personnel and shadows onboard during autonomous area scanning to isolate victims, computing ground GPS coordinates via camera geometry and vehicle attitude angles.
           </p>
         </div>
 
         <div class="item">
           <div class="item-head">
-            <span class="item-title">TurkPicQuery &mdash; On-Device AI Turkish Photo Search</span>
+            <span class="item-title">TurkPicQuery &mdash; Semantic Photo Search Application</span>
             <span class="item-date">2026</span>
           </div>
           <p class="item-stack">PyTorch · ONNX Runtime · Kotlin · Jetpack Compose · SQLite</p>
           <p class="item-desc">
-            Deployed PyTorch-trained image and Turkish text encoders on Android via ONNX Runtime, enabling offline natural-language semantic photo search backed by SQLite vector indexing.
+            Adapted image and Turkish text encoder models for mobile execution, enabling natural-language photo gallery search completely offline on the device.
           </p>
         </div>
 
         <div class="item">
           <div class="item-head">
-            <span class="item-title">C/C++ Image Processing Engine &amp; Stereo Camera Calibration</span>
+            <span class="item-title">Core Image Processing Engine &amp; Stereo Camera Calibration</span>
             <span class="item-date">2025</span>
           </div>
-          <p class="item-stack">C · C++17 · OpenCV · CMake · Python</p>
+          <p class="item-stack">C · C++17 · OpenCV · CMake</p>
           <p class="item-desc">
-            Implemented library-free BMP parsing, Canny edge detection, and Hough line/circle transforms in C/C++, alongside OpenCV chessboard camera calibration and stereo 3D distance measurement.
+            Coded raw image parsing, edge detection, and line/circle transforms from scratch without external libraries; performed real-world dimension and depth measurements using chessboard calibration and stereo camera geometry.
           </p>
         </div>
 
@@ -131,7 +126,7 @@
           </div>
           <p class="item-stack">Python · TCP/UDP Sockets · Multithreading · DNS · SMTP/POP3/IMAP · SQLite</p>
           <p class="item-desc">
-            Built a multithreaded TCP client-server application, a cached iterative DNS resolver querying from root servers over UDP, and an SMTP/POP3/IMAP email client with local SQLite storage.
+            Built a concurrent multi-client server application, a cached domain resolver querying step-by-step from root servers, and a local database-backed email client.
           </p>
         </div>
       </section>
@@ -146,15 +141,15 @@
           </div>
           <div class="skill-row">
             <span class="skill-cat">AI &amp; Computer Vision</span>
-            <span class="skill-val">PyTorch, YOLOv8 / YOLO-Pose, TensorRT, ONNX Runtime, OpenCV, Camera Calibration &amp; Stereo 3D</span>
+            <span class="skill-val">PyTorch, YOLO, TensorRT, ONNX Runtime, OpenCV</span>
           </div>
           <div class="skill-row">
-            <span class="skill-cat">Simulation &amp; Autonomy</span>
-            <span class="skill-val">ROS 2 (Humble, Jazzy), Gazebo (Harmonic, VRX), PX4, ArduPilot, Jetson Orin Nano, ZED 2i, Raspberry Pi 5</span>
+            <span class="skill-cat">Simulation &amp; Robotics</span>
+            <span class="skill-val">ROS 2, Gazebo, PX4, ArduPilot, Jetson Orin Nano, ZED 2i, Raspberry Pi</span>
           </div>
           <div class="skill-row">
-            <span class="skill-cat">Computer Networks &amp; Tools</span>
-            <span class="skill-val">TCP/UDP Socket Programming, Client-Server Architecture, DDS, DNS, SMTP/POP3/IMAP, LoRa · Linux (Ubuntu), Git, CMake</span>
+            <span class="skill-cat">Networks &amp; Tools</span>
+            <span class="skill-val">TCP/UDP Sockets, DDS, DNS, SMTP/POP3/IMAP, LoRa · Linux, Git, CMake</span>
           </div>
         </div>
       </section>
