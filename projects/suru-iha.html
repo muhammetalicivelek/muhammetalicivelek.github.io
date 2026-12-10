@@ -48,22 +48,22 @@
       </a>
 
       <header class="case-header">
-        <span class="case-kicker">TÜBİTAK 2209-A &amp; <span data-lang="tr">Lisans Bitirme Projesi</span><span data-lang="en">Senior Capstone</span></span>
+        <span class="case-kicker"><span data-lang="tr">Lisans Bitirme Projesi</span><span data-lang="en">Senior Capstone Project</span></span>
         <h1 class="case-h1">
           <span data-lang="tr">Çoklu İHA Arama-Kurtarma Simülasyonu ve Hedef Konumlandırma</span>
           <span data-lang="en">Multi-UAV Search-and-Rescue Simulation &amp; Target Localization</span>
         </h1>
         <p class="case-lead" data-lang="tr">
-          Afet bölgelerinde birden fazla İHA'nın arama alanını paylaşarak taramasını, kamera görüntüsünden insan tespiti yapmasını ve bulunan konumları harita üzerinde işaretlemesini sağlayan simülasyon projesi.
+          Afet bölgelerinde İHA'ların arama sahasını otonom şeritlerle taramasını, görevli ve gölgeleri eleyerek kazazede tespiti yapmasını ve zemin GPS (WGS84) koordinatlarını çıkarmasını sağlayan simülasyon projesi.
         </p>
         <p class="case-lead" data-lang="en">
-          A simulation project where multiple drones divide a search area, detect victims from onboard camera feeds, and mark their locations on a ground station map.
+          A simulation project for autonomous disaster-zone sweeping, onboard victim detection with rescuer/shadow filtering, and ground-level WGS84 coordinate estimation.
         </p>
 
         <div class="case-meta-strip">
           <div>
-            <span class="meta-label"><span data-lang="tr">Rol</span><span data-lang="en">Role</span></span>
-            <span><span data-lang="tr">Proje Yürütücüsü</span><span data-lang="en">Project Lead</span></span>
+            <span class="meta-label"><span data-lang="tr">Kapsam</span><span data-lang="en">Scope</span></span>
+            <span><span data-lang="tr">Lisans Bitirme Projesi</span><span data-lang="en">Senior Capstone</span></span>
           </div>
           <div>
             <span class="meta-label"><span data-lang="tr">Kurum</span><span data-lang="en">University</span></span>
@@ -97,23 +97,23 @@
       <article class="case-body">
         <h2><span data-lang="tr">Projenin Amacı</span><span data-lang="en">Goal of the Project</span></h2>
         <p data-lang="tr">
-          Arama-kurtarma çalışmalarında tek bir drone ile geniş alanları taramak uzun sürerken, birden fazla drone'dan yer istasyonuna sürekli video yayını yapmak bağlantıyı zorlamaktadır. Bu projede görüntü işlemeyi doğrudan araç tarafında çalıştırıp, yer istasyonuna sürekli video yerine sadece tespit edilen hedefin koordinat bilgisini gönderen bir yapı kurguladım.
+          Arama-kurtarma çalışmalarında geniş alanları tek bir araçla taramak uzun sürerken, birden fazla İHA'dan yer istasyonuna sürekli ham video aktarmak bağlantıyı zorlamakta; ayrıca kazazede görüldüğünde doğrudan İHA'nın kendi GPS konumunu kaydetmek metrelerce sapmaya yol açmaktadır. Bu projede görüntü işlemeyi doğrudan araç üzerinde çalıştırıp, mavi üniformalı görevlileri ve gölgeleri eleyerek yalnızca gerçek kazazedelerin hesaplanmış zemin GPS (WGS84) koordinatlarını aktaran bir simülasyon yapısı geliştiriyoruz.
         </p>
         <p data-lang="en">
-          Scanning wide disaster zones with a single drone takes too long, while streaming continuous video from multiple drones strains wireless links. This project runs object detection onboard each simulated drone and sends only compact coordinate messages when a person is spotted.
+          Scanning wide disaster zones with a single drone takes too long, streaming raw video from multiple drones strains wireless links, and logging the drone's own GPS on sight introduces large position errors. This project runs pose-based detection onboard, filters out shadows and uniformed rescue workers, and computes ground-level WGS84 coordinates for each victim.
         </p>
 
-        <h2><span data-lang="tr">Sistem Yapısı ve Kullanılan Teknolojiler</span><span data-lang="en">How It Works &amp; Technologies</span></h2>
+        <h2><span data-lang="tr">Sistem Yapısı ve Geliştirilen Modüller</span><span data-lang="en">System Architecture &amp; Implemented Modules</span></h2>
         <ul data-lang="tr">
-          <li><strong>Simülasyon ve Uçuş Kontrolü (ROS 2 Jazzy, Gazebo Harmonic, PX4):</strong> Her İHA kendi ad alanında bağımsız çalışır ve DDS köprüsü üzerinden PX4 otopilotuyla haberleşir.</li>
-          <li><strong>Alan Paylaşımı ve Tarama (Python &amp; C++):</strong> Belirlenen arama sahası İHA'lar arasında alt bölgelere ayrılır ve her araç kendi bölgesini paralel şeritler (Boustrophedon düzeni) halinde otonom olarak tarar.</li>
-          <li><strong>İnsan Tespiti ve Harita Konumlandırma (YOLOv8, OpenCV):</strong> Kamera görüntüleri YOLOv8 modeliyle işlenir; bir kişi tespit edildiğinde aracın o anki irtifası, yönü ve kamera açısı kullanılarak hedefin harita koordinatı hesaplanır ve Yer Kontrol İstasyonu arayüzünde işaretlenir.</li>
+          <li><strong>Gerçekçi Afet Sahası ve Otonom Tarama (ROS 2 Jazzy, Gazebo Harmonic, PX4):</strong> Enkaz binalar, dere yatağı, köprü, sabit/yürüyen insanlar ve fiziksel rüzgâr etkisi içeren arama sahası paralel şeritler (Boustrophedon) halinde taranır; yeni bir kazazede algılandığında İHA görüş açısını koruyarak 2 saniye havada bekler (hover), konum ortalaması alır ve tekilleştirme hafızasına kaydederek taramaya devam eder.</li>
+          <li><strong>Kazazede / Görevli Ayrımı ve Gölge Filtresi (YOLOv8-Pose, OpenCV HSV):</strong> Dikey kameradan alınan görüntülerde iskelet eklem kontrolü ve çevre parlaklık analiziyle bina/İHA gölgeleri elenir; HSV renk filtrelemesiyle sahadaki mavi üniformalı arama-kurtarma görevlileri otomatik olarak atlanır.</li>
+          <li><strong>Ayak Temas Noktası ile Zemin Konumlandırma (WGS84):</strong> Yerde yatan kazazedelerde gövde merkezi, ayakta yürüyen kazazedelerde ise zemine basan ayak bileği noktası seçilip İHA'nın anlık eğim (<code>Roll/Pitch/Yaw</code>) açılarıyla düzeltilerek metre altı (<code>~0,34 m</code>) ortalama hatayla WGS84 GPS koordinatına dönüştürülür; devam eden aşamada çoklu İHA alan paylaşımı ve Yer Kontrol İstasyonu harita arayüzü entegre edilmektedir.</li>
         </ul>
 
         <ul data-lang="en">
-          <li><strong>Simulation &amp; Flight Control (ROS 2 Jazzy, Gazebo Harmonic, PX4):</strong> Each drone runs in its own ROS 2 namespace and communicates with PX4 SITL via Micro-XRCE-DDS.</li>
-          <li><strong>Area Splitting &amp; Scanning (Python &amp; C++):</strong> The search zone is divided into sub-sectors so each drone sweeps its assigned area in parallel lanes.</li>
-          <li><strong>Detection &amp; Map Localization (YOLOv8, OpenCV):</strong> Camera frames are processed with YOLOv8; upon detection, vehicle altitude, heading, and camera geometry are used to estimate map coordinates on the Ground Control Station.</li>
+          <li><strong>Disaster World &amp; Autonomous Sweeping (ROS 2 Jazzy, Gazebo Harmonic, PX4):</strong> Sweeps a wind-enabled 3D urban/rural disaster scene in parallel Boustrophedon lanes, performing a 2-second verification hover with deduplication memory whenever a new victim is detected.</li>
+          <li><strong>Victim vs. Rescuer Filtering (YOLOv8-Pose, OpenCV HSV):</strong> Rejects building/drone shadows via skeletal keypoint and brightness checks, and automatically skips blue-uniformed rescue workers using HSV color analysis.</li>
+          <li><strong>Ground-Contact WGS84 Localization:</strong> Projects ankle ground-contact points (for walking victims) or body centers (for lying victims) with full <code>Roll/Pitch/Yaw</code> compensation into WGS84 GPS coordinates (<code>~0.34 m</code> mean error), feeding into multi-UAV sector sharing and GCS mapping.</li>
         </ul>
 
         <div class="section" style="margin-top: 40px; padding-top: 24px;">
@@ -121,7 +121,7 @@
             <span class="sec-label"><span data-lang="tr">Kullanılan Teknolojiler</span><span data-lang="en">Technologies</span></span>
           </div>
           <div class="tech-line">
-            <span>Python</span><span>C++</span><span>ROS 2 Jazzy</span><span>PX4 Autopilot</span><span>Gazebo Harmonic</span><span>Micro-XRCE-DDS</span><span>YOLOv8</span><span>PyTorch</span><span>OpenCV</span><span>Linux</span>
+            <span>Python</span><span>C++</span><span>ROS 2 Jazzy</span><span>PX4 Autopilot</span><span>Gazebo Harmonic</span><span>Micro-XRCE-DDS</span><span>YOLOv8-Pose</span><span>OpenCV (HSV)</span><span>WGS84 Geodesy</span><span>Linux</span>
           </div>
           <div class="quick-links" style="margin-top: 20px;">
             <a href="https://github.com/muhammetalicivelek/suru-iha-arama-kurtarma" target="_blank" rel="noopener" class="text-link">

@@ -50,24 +50,24 @@
       <header class="case-header">
         <span class="case-kicker"><span data-lang="tr">Ağ Programlama Dersi Çalışmaları</span><span data-lang="en">Network Programming Coursework</span></span>
         <h1 class="case-h1">
-          <span data-lang="tr">Çok Oyunculu TCP Sayı Tahmin Oyunu &amp; İteratif DNS Çözümleyici</span>
-          <span data-lang="en">Multiplayer TCP Number Guessing Game &amp; Iterative DNS Resolver</span>
+          <span data-lang="tr">Ağ Programlama Projeleri: Çok Oyunculu TCP Oyun, İteratif DNS &amp; E-Posta İstemcisi</span>
+          <span data-lang="en">Network Programming Projects: Multiplayer TCP Game, Iterative DNS &amp; Email Client</span>
         </h1>
         <p class="case-lead" data-lang="tr">
-          TCP/UDP soket programlama, çoklu iş parçacığı (multithreading) yönetimi ve uygulama katmanı protokol mantığını uygulamak amacıyla geliştirdiğim iki ağ projesi.
+          TCP/UDP soket programlama, eşzamanlı istemci yönetimi (multithreading) ve uygulama katmanı protokollerini (DNS, SMTP, POP3, IMAP) doğrudan uyguladığım üç ağ projesi.
         </p>
         <p class="case-lead" data-lang="en">
-          Two Python networking projects exploring multithreaded TCP client-server synchronization and UDP iterative DNS resolution.
+          Three Python networking projects covering multithreaded TCP client-server synchronization, UDP iterative DNS resolution, and standard email protocols with local SQLite storage.
         </p>
 
         <div class="case-meta-strip">
           <div>
             <span class="meta-label"><span data-lang="tr">Dil</span><span data-lang="en">Language</span></span>
-            <span>Python</span>
+            <span>Python, SQLite</span>
           </div>
           <div>
             <span class="meta-label"><span data-lang="tr">Protokoller</span><span data-lang="en">Protocols</span></span>
-            <span>TCP, UDP, DNS, JSON</span>
+            <span>TCP, UDP, DNS, SMTP, POP3, IMAP</span>
           </div>
           <div>
             <span class="meta-label"><span data-lang="tr">Konular</span><span data-lang="en">Topics</span></span>
@@ -120,12 +120,30 @@
           <li>Caches resolved records in memory according to their <code>TTL</code> values and checks local <code>hosts</code> entries first.</li>
         </ul>
 
+        <h2><span data-lang="tr">3. Proje: E-Posta İstemcisi (SMTP + POP3 + SQLite + IMAP)</span><span data-lang="en">Part 3: Email Client (SMTP + POP3 + SQLite + IMAP)</span></h2>
+        <p data-lang="tr">
+          Yalnızca Python standart kütüphanelerini kullanarak üç temel e-posta protokolünü ve yerel ilişkisel veritabanı depolamasını birleştiren konsol uygulaması:
+        </p>
+        <p data-lang="en">
+          A standard-library Python console client combining three core email protocols with local relational SQLite storage:
+        </p>
+        <ul data-lang="tr">
+          <li><strong>SMTP (<code>Port 587 / STARTTLS</code>):</strong> Alıcı listesine metin gövdesi ve farklı türlerde dosya eklerini (<code>PDF</code>, <code>PNG</code>, <code>TXT</code>) <code>MIME</code> ve <code>Base64</code> kodlamasıyla gönderir.</li>
+          <li><strong>POP3 (<code>Port 995 / SSL</code>) &amp; SQLite:</strong> Gelen iletileri ve ek dosyalarını indirip ilişkisel <code>emails</code> ve <code>attachments</code> SQLite tablolarına yerel olarak kaydeder.</li>
+          <li><strong>IMAP (<code>Port 993 / SSL</code>):</strong> <code>RFC822.HEADER</code> sorgusuyla gövde ve ekleri tekrar indirmeden sunucudaki toplam ileti sayısını ve üstveri (konu, gönderen, tarih) bilgilerini listeler.</li>
+        </ul>
+        <ul data-lang="en">
+          <li><strong>SMTP (<code>Port 587 / STARTTLS</code>):</strong> Sends multi-recipient emails with mixed file attachments (<code>PDF</code>, <code>PNG</code>, <code>TXT</code>) via <code>MIME</code> and <code>Base64</code>.</li>
+          <li><strong>POP3 (<code>Port 995 / SSL</code>) &amp; SQLite:</strong> Downloads messages and attachments into local relational <code>emails</code> and <code>attachments</code> SQLite tables.</li>
+          <li><strong>IMAP (<code>Port 993 / SSL</code>):</strong> Queries mailbox counts and header metadata (<code>RFC822.HEADER</code>) without re-downloading full message bodies.</li>
+        </ul>
+
         <div class="section" style="margin-top: 40px; padding-top: 24px;">
           <div class="sec-header" style="margin-bottom: 12px;">
             <span class="sec-label"><span data-lang="tr">Kullanılan Teknolojiler</span><span data-lang="en">Technologies</span></span>
           </div>
           <div class="tech-line">
-            <span>Python</span><span>TCP Sockets</span><span>UDP</span><span>Multithreading</span><span>DNS</span><span>Client-Server</span>
+            <span>Python</span><span>TCP / UDP Sockets</span><span>Multithreading</span><span>DNS</span><span>SMTP / POP3 / IMAP</span><span>SSL / STARTTLS</span><span>SQLite</span>
           </div>
           <div class="quick-links" style="margin-top: 20px;">
             <a href="https://github.com/muhammetalicivelek/network-programming" target="_blank" rel="noopener" class="text-link">

@@ -101,16 +101,16 @@
               <span data-lang="en">Multi-UAV Search-and-Rescue Simulation</span>
               <span class="arrow">&rarr;</span>
             </h2>
-            <span class="row-meta">TÜBİTAK 2209-A · 2026</span>
+            <span class="row-meta"><span data-lang="tr">Bitirme Projesi</span><span data-lang="en">Capstone</span> · 2026</span>
           </div>
           <p class="row-desc" data-lang="tr">
-            Afet sahasını iki İHA arasında bölüştürerek tarayan, araç üzerinde insan tespiti yapıp hedef konumunu Yer Kontrol İstasyonu haritasına aktaran bitirme projesi.
+            Afet sahasını otonom şeritlerle tarayan, YOLOv8-Pose ve HSV renk filtresiyle görevli/gölgeleri ayıklayıp kazazedelerin zemin GPS (WGS84) koordinatlarını hesaplayan bitirme projesi.
           </p>
           <p class="row-desc" data-lang="en">
-            Senior capstone simulation splitting a disaster search zone across two drones, detecting humans onboard, and mapping coordinates on a Ground Control Station.
+            Senior capstone simulation sweeping a 3D disaster zone, filtering out rescue workers and shadows via YOLOv8-Pose &amp; HSV, and computing ground-level WGS84 victim coordinates.
           </p>
           <div class="tech-line">
-            <span>ROS 2</span><span>Gazebo</span><span>PX4</span><span>DDS</span><span>YOLOv8</span><span>OpenCV</span><span>Python</span><span>C++</span>
+            <span>ROS 2</span><span>Gazebo Harmonic</span><span>PX4</span><span>DDS</span><span>YOLOv8-Pose</span><span>OpenCV</span><span>Python</span><span>C++</span>
           </div>
         </a>
 
@@ -219,24 +219,24 @@
           </div>
         </a>
 
-        <!-- 8. Network Programming: Multiplayer TCP Game & Iterative DNS -->
+        <!-- 8. Network Programming: Multiplayer TCP Game, Iterative DNS & Email Client -->
         <a href="projects/network-programming.html" class="project-row" data-cat="systems">
           <div class="row-top">
             <h2 class="row-title">
-              <span data-lang="tr">Çok Oyunculu TCP Sayı Tahmin Oyunu &amp; İteratif DNS Çözümleyici</span>
-              <span data-lang="en">Multiplayer TCP Number Guessing Game &amp; Iterative DNS Resolver</span>
+              <span data-lang="tr">Ağ Programlama: Çok Oyunculu TCP Oyun, İteratif DNS &amp; E-Posta İstemcisi</span>
+              <span data-lang="en">Network Programming: Multiplayer TCP Game, Iterative DNS &amp; Email Client</span>
               <span class="arrow">&rarr;</span>
             </h2>
             <span class="row-meta"><span data-lang="tr">Ağ Programlama</span><span data-lang="en">Network Programming</span></span>
           </div>
           <p class="row-desc" data-lang="tr">
-            Ağ programlama dersinde geliştirdiğim lobi/skor yönetimli çok oyunculu istemci-sunucu sayı tahmin oyunu (Bulls &amp; Cows) ve kök sunucudan sorgu yapan önbellekli iteratif DNS çözümleyici.
+            Çok oyunculu istemci-sunucu sayı tahmin oyunu (Bulls &amp; Cows), kök sunucudan sorgu yapan önbellekli iteratif DNS çözümleyici ve SQLite depolamalı SMTP/POP3/IMAP e-posta istemcisi.
           </p>
           <p class="row-desc" data-lang="en">
-            Multithreaded TCP client-server multiplayer Bulls &amp; Cows game with lobby/score synchronization, paired with a cached iterative DNS resolver querying from root servers.
+            Multithreaded TCP multiplayer Bulls &amp; Cows game, cached iterative DNS resolver querying from root servers, and an SMTP/POP3/IMAP email client with local SQLite storage.
           </p>
           <div class="tech-line">
-            <span>Python</span><span>TCP / UDP Sockets</span><span>Multithreading</span><span>Client-Server</span><span>DNS</span>
+            <span>Python</span><span>TCP / UDP Sockets</span><span>Multithreading</span><span>DNS</span><span>SMTP / POP3 / IMAP</span><span>SQLite</span>
           </div>
         </a>
 
