@@ -1,6 +1,6 @@
 @page {
   size: A4 portrait;
-  margin: 9mm 13mm;
+  margin: 10.5mm 14mm;
 }
 
 *, *::before, *::after {
@@ -14,7 +14,7 @@
   --body: #334155;
   --muted: #64748b;
   --accent: #1e3a5f;
-  --rule: #e2e8f0;
+  --rule: #cbd5e1;
   --font: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }
 
@@ -22,8 +22,8 @@ body {
   background: #dde1e6;
   color: var(--body);
   font-family: var(--font);
-  font-size: 8.65pt;
-  line-height: 1.35;
+  font-size: 9pt;
+  line-height: 1.42;
   -webkit-font-smoothing: antialiased;
   -webkit-print-color-adjust: exact;
   print-color-adjust: exact;
@@ -92,16 +92,16 @@ body {
   width: 210mm;
   min-height: 297mm;
   margin: 24px auto 48px;
-  padding: 10mm 13.5mm;
+  padding: 11.5mm 14.5mm;
   background: #ffffff;
   box-shadow: 0 18px 48px rgba(15, 23, 42, 0.16);
 }
 
 /* Header */
 .cv-top {
-  border-bottom: 1.25px solid var(--ink);
-  padding-bottom: 6.5pt;
-  margin-bottom: 6.5pt;
+  border-bottom: 1.5px solid var(--ink);
+  padding-bottom: 8pt;
+  margin-bottom: 8.5pt;
 }
 
 .header-main {
@@ -112,26 +112,26 @@ body {
 }
 
 .cv-name {
-  font-size: 18pt;
+  font-size: 19pt;
   font-weight: 800;
   color: var(--ink);
   letter-spacing: -0.025em;
-  line-height: 1.05;
+  line-height: 1.08;
 }
 
 .cv-headline {
-  font-size: 9pt;
+  font-size: 9.4pt;
   font-weight: 600;
   color: var(--accent);
-  margin-top: 2pt;
+  margin-top: 2.5pt;
 }
 
 .cv-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 2pt 7.5pt;
-  margin-top: 4.5pt;
-  font-size: 7.95pt;
+  gap: 2pt 8pt;
+  margin-top: 5.5pt;
+  font-size: 8.2pt;
   color: var(--muted);
 }
 
@@ -148,10 +148,10 @@ body {
 
 /* Summary */
 .cv-summary {
-  font-size: 8.55pt;
+  font-size: 8.9pt;
   color: var(--body);
-  line-height: 1.38;
-  margin-bottom: 7pt;
+  line-height: 1.44;
+  margin-bottom: 9.5pt;
 }
 
 .cv-summary strong {
@@ -161,7 +161,7 @@ body {
 
 /* Sections */
 .cv-sec {
-  margin-bottom: 7pt;
+  margin-bottom: 9.5pt;
 }
 
 .cv-sec:last-child {
@@ -169,19 +169,19 @@ body {
 }
 
 .sec-title {
-  font-size: 8.1pt;
+  font-size: 8.4pt;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--accent);
   border-bottom: 1px solid var(--rule);
-  padding-bottom: 2pt;
-  margin-bottom: 4.5pt;
+  padding-bottom: 2.5pt;
+  margin-bottom: 6pt;
 }
 
 /* Items */
 .item {
-  margin-bottom: 5pt;
+  margin-bottom: 7pt;
 }
 
 .item:last-child {
@@ -196,7 +196,7 @@ body {
 }
 
 .item-title {
-  font-size: 9.05pt;
+  font-size: 9.4pt;
   font-weight: 700;
   color: var(--ink);
 }
@@ -207,32 +207,32 @@ body {
 }
 
 .item-date {
-  font-size: 8pt;
+  font-size: 8.2pt;
   font-weight: 500;
   color: var(--muted);
   white-space: nowrap;
 }
 
 .item-stack {
-  font-size: 7.8pt;
+  font-size: 8.05pt;
   font-weight: 600;
   color: var(--accent);
-  margin-top: 0.5pt;
-  margin-bottom: 1.5pt;
+  margin-top: 1pt;
+  margin-bottom: 2.5pt;
 }
 
 .bullets {
   list-style: none;
   margin-top: 1pt;
   display: grid;
-  gap: 1.4pt;
+  gap: 2pt;
 }
 
 .bullets li {
   position: relative;
-  padding-left: 9pt;
-  font-size: 8.45pt;
-  line-height: 1.34;
+  padding-left: 9.5pt;
+  font-size: 8.8pt;
+  line-height: 1.4;
   color: var(--body);
 }
 
@@ -252,15 +252,15 @@ body {
 /* Skills Clean Two-Column Grid */
 .skill-table {
   display: grid;
-  gap: 2.4pt;
+  gap: 3.5pt;
 }
 
 .skill-row {
   display: grid;
-  grid-template-columns: 118pt 1fr;
+  grid-template-columns: 132pt 1fr;
   gap: 8pt;
-  font-size: 8.4pt;
-  line-height: 1.32;
+  font-size: 8.75pt;
+  line-height: 1.38;
 }
 
 .skill-cat {
@@ -281,9 +281,9 @@ body {
 }
 
 .edu-sub {
-  font-size: 8.3pt;
+  font-size: 8.65pt;
   color: var(--muted);
-  margin-top: 1pt;
+  margin-top: 2pt;
 }
 
 @media print {
