@@ -221,6 +221,13 @@ body {
   margin-bottom: 2.5pt;
 }
 
+.item-desc {
+  margin-top: 1.5pt;
+  font-size: 8.8pt;
+  line-height: 1.42;
+  color: var(--body);
+}
+
 .bullets {
   list-style: none;
   margin-top: 1pt;
