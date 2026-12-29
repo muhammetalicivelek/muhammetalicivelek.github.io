@@ -80,15 +80,9 @@
       <div class="case-photo-slot" data-auto-photo>
         <div class="case-gallery">
           <figure class="case-figure">
-            <img src="../assets/images/turkpicquery-1.jpg" alt="TurkPicQuery Arama Ekranı" />
+            <img src="../assets/images/turkpicquery-arch.png" alt="TurkPicQuery Yazılım Bileşen Mimarisi" />
             <figcaption class="case-figcaption">
-              <span data-lang="tr">Türkçe sorgu ile galeri arama ekranı</span><span data-lang="en">Gallery search screen with Turkish queries</span>
-            </figcaption>
-          </figure>
-          <figure class="case-figure">
-            <img src="../assets/images/turkpicquery-2.jpg" alt="TurkPicQuery İndeksleme" />
-            <figcaption class="case-figcaption">
-              <span data-lang="tr">Cihaz içi indeksleme ve sonuç görünümü</span><span data-lang="en">On-device indexing and results view</span>
+              <span data-lang="tr">Cihaz içi açık-dünya CLIP + SQLite FTS4 yazılım bileşen mimarisi</span><span data-lang="en">On-device open-world CLIP + SQLite FTS4 component architecture</span>
             </figcaption>
           </figure>
         </div>
@@ -97,23 +91,23 @@
       <article class="case-body">
         <h2><span data-lang="tr">Ne İşe Yarıyor?</span><span data-lang="en">What It Does</span></h2>
         <p data-lang="tr">
-          Telefon galerilerinde eski bir fotoğrafı bulmak zor olabiliyor; bulut tabanlı servisler ise fotoğrafları sunucuya yüklemeyi gerektiriyor. <strong>TurkPicQuery</strong>, fotoğrafları önceden telefonun kendi içinde analiz edip kaydediyor ve <em>"deniz kenarında gün batımı"</em> veya <em>"masadaki dizüstü bilgisayar"</em> gibi Türkçe aramalarla eşleşen fotoğrafları saniyeler içinde listeliyor.
+          Telefon galerilerinde aranan bir fotoğrafı bulmak zorlaşırken, bulut tabanlı çözümler kişisel fotoğrafların dış sunuculara yüklenmesini gerektiriyor. <strong>TurkPicQuery</strong>, <code>INTERNET</code> izni veya Google ML Kit kullanmadan galerideki fotoğrafları arka planda cihaz üzerinde ön-indeksler; <em>"sarı koltuk"</em>, <em>"gözlüklü kız"</em> veya <em>"çiçek"</em> gibi tek ya da çok kelimelik Türkçe ifadelerle milisaniyeler içinde çevrimdışı arama yapmayı sağlar.
         </p>
         <p data-lang="en">
-          Finding specific photos in large phone galleries is tedious, while cloud services require uploading personal photos externally. <strong>TurkPicQuery</strong> analyzes photos locally on the phone ahead of time and returns matching images for natural Turkish queries offline.
+          Finding specific moments in large phone galleries is tedious, while cloud solutions require uploading personal photos externally. <strong>TurkPicQuery</strong> pre-indexes local galleries directly on the phone with zero internet permission and no Google ML Kit dependency, returning matches for natural Turkish queries in milliseconds completely offline.
         </p>
 
-        <h2><span data-lang="tr">Kullandığım Teknolojiler</span><span data-lang="en">Technologies Used</span></h2>
+        <h2><span data-lang="tr">Mimari ve Kullanılan Teknolojiler</span><span data-lang="en">Architecture &amp; Technologies</span></h2>
         <ul data-lang="tr">
-          <li><strong>PyTorch &amp; ONNX Runtime:</strong> Görsel ve Türkçe metin modellerini telefonda hızlı çalışacak şekilde ONNX formatına dönüştürerek Android uygulamasına entegre ettim.</li>
-          <li><strong>Türkçe Metin İşleme &amp; SQLite:</strong> Türkçe ekleri temizleyen basit bir metin işleyici (tokenizer) yazdım; fotoğrafların vektör karşılıklarını ve Türkçe etiketlerini SQLite veritabanında indeksledim.</li>
-          <li><strong>Kotlin &amp; Jetpack Compose:</strong> Arama ekranını, arka plan galeri tarama yapısını ve sonuç listesini Jetpack Compose ile geliştirdim.</li>
+          <li><strong>Açık-Dünya Çok Dilli Model Hattı (PyTorch &amp; ONNX Runtime INT8):</strong> <code>CLIP ViT-B/32</code> görsel kodlayıcısı ile 6 katmanlı çok dilli <code>DistilBERT</code> (57.205 WordPiece sözlüğü + artık Türkçe semantik adaptör) modellerini <code>INT8</code> ONNX formatına aktarıp C++ dosya akışıyla sıfır JVM bellek taşmasıyla Android içine gömdüm.</li>
+          <li><strong>Hibrit Arama, CSLS &amp; HSV Renk Kalibrasyonu (SQLite FTS4):</strong> 512 boyutlu görsel vektör aramasını CSLS merkezilik düzeltmesi, SQLite FTS4 Türkçe ek-soyucu ters indeksi ve merkez ağırlıklı HSV baskın renk kalibrasyonuyla birleştirerek cihaz içi doğrulama testlerinde <code>%100 R@1</code> ve <code>%93,5 mAP</code> (<code>~21,8 ms/sorgu</code>) elde ettim.</li>
+          <li><strong>Android Native Arayüz (Kotlin &amp; Jetpack Compose):</strong> <em>Fotoğraflar</em> ve <em>Keşfet (Akıllı Kategoriler)</em> sekmeleri, <code>LruCache</code> destekli 60 FPS galeri görünümü, tam ekran fotoğraf görüntüleyici ve PIN korumalı geliştirici benchmark panelini geliştirdim.</li>
         </ul>
 
         <ul data-lang="en">
-          <li><strong>PyTorch &amp; ONNX Runtime:</strong> Exported lightweight image and Turkish text encoders to ONNX format to run directly inside the Android app.</li>
-          <li><strong>Turkish Text Processing &amp; SQLite:</strong> Wrote a custom Kotlin tokenizer for Turkish suffixes and stored image vectors alongside searchable tags in SQLite.</li>
-          <li><strong>Kotlin &amp; Jetpack Compose:</strong> Built the search interface, background MediaStore scanner, and result views with Jetpack Compose.</li>
+          <li><strong>Open-World Multimodal Pipeline (PyTorch &amp; ONNX Runtime INT8):</strong> Exported <code>CLIP ViT-B/32</code> vision and multilingual <code>DistilBERT</code> (57,205 WordPiece vocab + residual Turkish adapter) models to <code>INT8</code> ONNX and loaded them via C++ file streaming with zero JVM heap OOM.</li>
+          <li><strong>Hybrid Retrieval, CSLS &amp; HSV Color Calibration (SQLite FTS4):</strong> Combined CSLS hubness-corrected 512-d cosine search, SQLite FTS4 Turkish stemmed inverted indexing, and HSV dominant-color calibration, reaching <code>100% R@1</code> and <code>93.5% mAP</code> at <code>~21.8 ms/query</code> on device.</li>
+          <li><strong>Native Android UI (Kotlin &amp; Jetpack Compose):</strong> Built <em>Photos</em> and <em>Explore (Smart Categories)</em> tabs, 60 FPS <code>LruCache</code> gallery scrolling, full-screen viewer, and a PIN-gated developer benchmark suite.</li>
         </ul>
 
         <div class="section" style="margin-top: 40px; padding-top: 24px;">
@@ -121,7 +115,7 @@
             <span class="sec-label"><span data-lang="tr">Kullanılan Teknolojiler</span><span data-lang="en">Technologies</span></span>
           </div>
           <div class="tech-line">
-            <span>Kotlin</span><span>Jetpack Compose</span><span>ONNX Runtime</span><span>PyTorch</span><span>SQLite</span><span>MediaStore</span><span>Android Studio</span>
+            <span>Kotlin</span><span>Jetpack Compose</span><span>PyTorch</span><span>CLIP ViT-B/32</span><span>ONNX Runtime (INT8)</span><span>SQLite FTS4</span><span>HSV Color</span>
           </div>
           <div class="quick-links" style="margin-top: 20px;">
             <a href="https://github.com/muhammetalicivelek/TurkPicQuery" target="_blank" rel="noopener" class="text-link">
@@ -136,8 +130,8 @@
       <a href="suru-iha.html" class="text-link">
         &larr; <span data-lang="tr">Önceki: Çoklu İHA Simülasyonu</span><span data-lang="en">Prev: Multi-UAV Simulation</span>
       </a>
-      <a href="computer-vision.html" class="text-link">
-        <span data-lang="tr">Sonraki: C/C++ Görüntü İşleme &rarr;</span><span data-lang="en">Next: C/C++ Computer Vision &rarr;</span>
+      <a href="omnet-simulation.html" class="text-link">
+        <span data-lang="tr">Sonraki: OMNeT++ Ağ Simülasyonu &rarr;</span><span data-lang="en">Next: OMNeT++ Network Simulation &rarr;</span>
       </a>
     </footer>
   </div>

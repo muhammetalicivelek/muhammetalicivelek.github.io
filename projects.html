@@ -122,16 +122,37 @@
               <span data-lang="en">TurkPicQuery &mdash; Offline Turkish Photo Search App</span>
               <span class="arrow">&rarr;</span>
             </h2>
-            <span class="row-meta">Android</span>
+            <span class="row-meta">Android · AI</span>
           </div>
           <p class="row-desc" data-lang="tr">
-            İnternet bağlantısı gerekmeden, cihaz üzerinde çalışan görsel-metin modelleriyle telefon galerisinde Türkçe arama yapmayı sağlayan Android uygulaması.
+            Açık-dünya CLIP ViT-B/32 ve çok dilli DistilBERT INT8 modelleri, CSLS merkezilik düzeltmesi ve SQLite FTS4 hibrit indeksiyle sıfır internet izniyle çevrimdışı Türkçe fotoğraf araması yapan Android uygulaması.
           </p>
           <p class="row-desc" data-lang="en">
-            Android application for searching local photo galleries with natural Turkish queries completely offline using on-device ONNX models.
+            Offline Android photo search powered by open-world CLIP ViT-B/32 and multilingual DistilBERT INT8 models, CSLS hubness correction, and hybrid SQLite FTS4 indexing with zero internet permission.
           </p>
           <div class="tech-line">
-            <span>Kotlin</span><span>Jetpack Compose</span><span>ONNX Runtime</span><span>PyTorch</span><span>SQLite</span>
+            <span>Kotlin</span><span>Jetpack Compose</span><span>PyTorch</span><span>CLIP ViT-B/32</span><span>ONNX Runtime</span><span>SQLite FTS4</span>
+          </div>
+        </a>
+
+        <!-- 4. OMNeT++ / INET BGP & OSPF Hybrid Video Simulation -->
+        <a href="projects/omnet-simulation.html" class="project-row" data-cat="systems autonomy">
+          <div class="row-top">
+            <h2 class="row-title">
+              <span data-lang="tr">OMNeT++ / INET ile BGP &amp; OSPF Hibrit Video İletim Simülasyonu</span>
+              <span data-lang="en">OMNeT++ / INET Hybrid Real-Time Video Streaming over BGP &amp; OSPF</span>
+              <span class="arrow">&rarr;</span>
+            </h2>
+            <span class="row-meta"><span data-lang="tr">Ağ Benzetimi</span><span data-lang="en">Network Sim</span> · C++</span>
+          </div>
+          <p class="row-desc" data-lang="tr">
+            Gerçek FFmpeg canlı video akışını Linux TAP arayüzleriyle OMNeT++ / INET ağına bağlayarak 8 ve 20 yönlendiricili OSPF/eBGP topolojilerinde otomatik arıza kurtarma, C++ 4 katmanlı metrikler ve canlı VLC deneyimini ölçen proje.
+          </p>
+          <p class="row-desc" data-lang="en">
+            Hardware-in-the-loop OMNeT++ / INET simulation routing live FFmpeg video to VLC over Linux TAP interfaces across 8- and 20-router OSPF/eBGP topologies with a passive 4-layer C++ metrics engine.
+          </p>
+          <div class="tech-line">
+            <span>C++</span><span>OMNeT++</span><span>INET</span><span>OSPFv2</span><span>eBGP</span><span>Linux TAP &amp; NAT</span><span>FFmpeg / VLC</span>
           </div>
         </a>
 
@@ -219,24 +240,24 @@
           </div>
         </a>
 
-        <!-- 8. Network Programming: Multiplayer TCP Game, Iterative DNS & Email Client -->
+        <!-- 9. Network Programming: TCP Game, Iterative DNS, Email Client & WebSocket Mastermind -->
         <a href="projects/network-programming.html" class="project-row" data-cat="systems">
           <div class="row-top">
             <h2 class="row-title">
-              <span data-lang="tr">Ağ Programlama: Çok Oyunculu TCP Oyun, İteratif DNS &amp; E-Posta İstemcisi</span>
-              <span data-lang="en">Network Programming: Multiplayer TCP Game, Iterative DNS &amp; Email Client</span>
+              <span data-lang="tr">Ağ Programlama: TCP Oyun, İteratif DNS, E-Posta &amp; WebSocket Mastermind</span>
+              <span data-lang="en">Network Programming: TCP Game, Iterative DNS, Email &amp; WebSocket Mastermind</span>
               <span class="arrow">&rarr;</span>
             </h2>
             <span class="row-meta"><span data-lang="tr">Ağ Programlama</span><span data-lang="en">Network Programming</span></span>
           </div>
           <p class="row-desc" data-lang="tr">
-            Çok oyunculu istemci-sunucu sayı tahmin oyunu (Bulls &amp; Cows), kök sunucudan sorgu yapan önbellekli iteratif DNS çözümleyici ve SQLite depolamalı SMTP/POP3/IMAP e-posta istemcisi.
+            Çok oyunculu TCP istemci-sunucu oyunu, kök sunucudan sorgu yapan önbellekli iteratif DNS çözümleyici, SQLite depolamalı SMTP/POP3/IMAP e-posta istemcisi ve HTTP + WebSocket tarayıcı tabanlı Mastermind uygulaması.
           </p>
           <p class="row-desc" data-lang="en">
-            Multithreaded TCP multiplayer Bulls &amp; Cows game, cached iterative DNS resolver querying from root servers, and an SMTP/POP3/IMAP email client with local SQLite storage.
+            Multithreaded TCP multiplayer game, cached root-to-authoritative iterative DNS resolver, SMTP/POP3/IMAP + SQLite email client, and a real-time HTTP + WebSocket browser Mastermind app.
           </p>
           <div class="tech-line">
-            <span>Python</span><span>TCP / UDP Sockets</span><span>Multithreading</span><span>DNS</span><span>SMTP / POP3 / IMAP</span><span>SQLite</span>
+            <span>Python</span><span>TCP / UDP Sockets</span><span>DNS</span><span>SMTP / POP3 / IMAP</span><span>HTTP &amp; WebSocket</span><span>SQLite</span>
           </div>
         </a>
 

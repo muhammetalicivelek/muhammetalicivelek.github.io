@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OMNeT++ / INET BGP &amp; OSPF Hibrit Ağ Simülasyonu — Muhammet Ali Civelek</title>
+  <script>
+    (function () {
+      const t = localStorage.getItem("mac_theme") || "light";
+      const l = localStorage.getItem("mac_lang") || "tr";
+      document.documentElement.setAttribute("data-theme", t);
+      document.documentElement.setAttribute("lang", l);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="site-nav">
+      <div class="nav-inner">
+        <a href="../index.html" class="site-brand">Muhammet Ali Civelek</a>
+        <nav class="nav-links">
+          <a href="../index.html">
+            <span data-lang="tr">Ana Sayfa</span><span data-lang="en">Home</span>
+          </a>
+          <a href="../projects.html" class="active">
+            <span data-lang="tr">Projeler</span><span data-lang="en">Projects</span>
+          </a>
+          <a href="../about.html">
+            <span data-lang="tr">Hakkımda</span><span data-lang="en">About</span>
+          </a>
+          <a href="../cv/cv_tr.html">CV</a>
+          <a href="https://github.com/muhammetalicivelek" target="_blank" rel="noopener">GitHub &nearr;</a>
+          <span class="nav-controls">
+            <button class="ctrl-btn" id="langToggle" type="button">EN</button>
+            <button class="ctrl-btn" id="themeToggle" type="button">☾</button>
+          </span>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <a href="../projects.html" class="back-link">
+        &larr; <span data-lang="tr">Projelere Dön</span><span data-lang="en">Back to Projects</span>
+      </a>
+
+      <header class="case-header">
+        <span class="case-kicker"><span data-lang="tr">Ağ Benzetimi Projesi · OMNeT++ / INET</span><span data-lang="en">Network Simulation Project · OMNeT++ / INET</span></span>
+        <h1 class="case-h1">
+          <span data-lang="tr">OMNeT++ / INET ile BGP &amp; OSPF Destekli Hibrit Video İletim Simülasyonu</span>
+          <span data-lang="en">OMNeT++ / INET Hybrid Real-Time Video Streaming over BGP &amp; OSPF</span>
+        </h1>
+        <p class="case-lead" data-lang="tr">
+          Gerçek zamanlı canlı H.264/MPEG-TS video akışını Linux TAP arayüzleri üzerinden OMNeT++ / INET simülasyonuna bağlayarak, 8 ve 20 yönlendiricili OSPF/eBGP topolojilerinde hat ve düğüm arızalarının canlı video deneyimine etkisini ölçen hibrit ağ benzetimi projesi.
+        </p>
+        <p class="case-lead" data-lang="en">
+          A hardware/software-in-the-loop network simulation streaming live H.264/MPEG-TS video between FFmpeg and VLC through OMNeT++ / INET over Linux TAP interfaces, measuring dynamic OSPF/eBGP failover and live video QoE across 8-router and 20-router topologies.
+        </p>
+
+        <div class="case-meta-strip">
+          <div>
+            <span class="meta-label"><span data-lang="tr">Motor</span><span data-lang="en">Simulator</span></span>
+            <span>OMNeT++ 6.5 · INET 4.7</span>
+          </div>
+          <div>
+            <span class="meta-label"><span data-lang="tr">Yönlendirme</span><span data-lang="en">Routing</span></span>
+            <span>OSPFv2 &amp; eBGP / iBGP</span>
+          </div>
+          <div>
+            <span class="meta-label"><span data-lang="tr">Ölçek</span><span data-lang="en">Scale</span></span>
+            <span>8 &amp; 20 <span data-lang="tr">Yönlendirici (2 AS)</span><span data-lang="en">Routers (2 AS)</span></span>
+          </div>
+        </div>
+      </header>
+
+      <div class="case-photo-slot" data-auto-photo>
+        <div class="case-gallery">
+          <figure class="case-figure">
+            <img src="../assets/images/omnet-small.png" alt="Küçük Ölçekli 8 Yönlendiricili BGP ve OSPF Topolojisi" />
+            <figcaption class="case-figcaption">
+              <span data-lang="tr">Küçük ölçekli simetrik topoloji (8 yönlendirici, 2 AS)</span><span data-lang="en">Small symmetric topology (8 routers, 2 AS)</span>
+            </figcaption>
+          </figure>
+          <figure class="case-figure">
+            <img src="../assets/images/omnet-large.png" alt="Büyük Ölçekli 20 Yönlendiricili 3 Katmanlı İSS Topolojisi" />
+            <figcaption class="case-figcaption">
+              <span data-lang="tr">Büyük ölçekli 3 katmanlı İSS omurgası (20 yönlendirici, 34 hat)</span><span data-lang="en">Large 3-tier ISP backbone topology (20 routers, 34 links)</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <article class="case-body">
+        <h2><span data-lang="tr">Projenin Amacı ve Hibrit Mimari</span><span data-lang="en">Goal &amp; Hybrid Architecture</span></h2>
+        <p data-lang="tr">
+          Klasik sentetik paket simülasyonlarından farklı olarak bu çalışmada gerçek <strong>FFmpeg</strong> video vericisi ve <strong>VLC Media Player</strong> alıcısı, Linux sanal Ethernet arayüzleri (<code>tapa</code> ve <code>tapb</code>) ile <code>RealTimeScheduler</code> üzerinden doğrudan OMNeT++ ağına bağlandı. Aynı makinede çekirdek içi kısa devreyi engellemek için çıkış yönlendiricisinde hedef adres dönüşümü (<code>Ipv4NatTable</code>) kurgulandı; tüm yönlendiriciler statik rota olmadan yalnızca <strong>OSPFv2 Area 0</strong> ve yedekli <strong>eBGP</strong> protokolleriyle dinamik yönlendirme yaptı.
+        </p>
+        <p data-lang="en">
+          Instead of synthetic traffic generators, real <strong>FFmpeg</strong> and <strong>VLC</strong> endpoints are bridged into OMNeT++ / INET using Linux virtual Ethernet (<code>tapa</code>/<code>tapb</code>) interfaces and <code>RealTimeScheduler</code>, with egress <code>Ipv4NatTable</code> translation preventing host loopback bypass. All routes are learned dynamically via <strong>OSPFv2 Area 0</strong> and redundant <strong>eBGP</strong> with zero static router entries.
+        </p>
+
+        <h2><span data-lang="tr">C++ Ölçüm Modülü ve Deneysel Sonuçlar</span><span data-lang="en">C++ Metrics Module &amp; Experimental Findings</span></h2>
+        <ul data-lang="tr">
+          <li><strong>4 Katmanlı Pasif C++ Ölçüm Motoru (<code>HybridMetricsRecorder</code>):</strong> Veri yoluna gecikme bindirmeden çekirdek sinyallerini dinleyerek motor kayması (<em>Real-Time Drift</em>), OSPF/BGP kontrol yükü, yakınsama süresi, paket kaybı, uçtan uca gecikme, <code>RFC 3550</code> jitter ve 400 ms VLC tamponuna dayalı video donma süresini kaydetti.</li>
+          <li><strong>Arıza ve Yakınsama Analizi:</strong> <code>t = 20 sn</code> anında tetiklenen OSPF hat/düğüm ve eBGP hat/ASBR arızalarında yedek yola otomatik geçiş doğrulandı; OSPF hat kesintisinde kesintisiz geçiş (<code>%0</code> kayıp), OSPF düğüm çökmesinde <code>~3,1 sn</code>, eBGP hat kesintisinde ise <code>~5,3 sn</code> yakınsama ve video kurtulma süresi ölçüldü.</li>
+          <li><strong>Ölçek Karşılaştırması (8 vs. 20 Yönlendirici):</strong> Küçük topolojide yedek yola geçildiğinde gecikme düşerken (<code>0,68 &rarr; 0,54 ms</code>), 3 katmanlı büyük İSS topolojisinde bölgesel yedek yol daha fazla atlama içerdiği için gecikmenin yükseldiği (<code>0,88 &rarr; 1,21–1,32 ms</code>) ve tüm donmaların <em>Real-Time Drift</em> değil ağ yakınsama kaynaklı olduğu doğrulandı.</li>
+        </ul>
+        <ul data-lang="en">
+          <li><strong>4-Layer Passive C++ Metrics (<code>HybridMetricsRecorder</code>):</strong> Subscribes to OMNeT++ kernel signals without injecting forwarding delay to record real-time drift, OSPF/BGP control overhead, FIB convergence, packet loss, end-to-end delay, RFC 3550 jitter, and 400 ms VLC playout buffer stall duration.</li>
+          <li><strong>Failure &amp; Failover Benchmarks:</strong> Verified automated failover on link and node faults triggered at <code>t = 20 s</code>, measuring <code>0%</code> loss on OSPF link failure, <code>~3.1 s</code> recovery on OSPF node failure, and <code>~5.3 s</code> on eBGP link failure across repeated runs.</li>
+          <li><strong>Topology Scale Comparison (8 vs. 20 Routers):</strong> Demonstrated how OSPF cost policy operates independently of hop count and isolated network-induced stalls from scheduler drift across both small and 3-tier ISP topologies.</li>
+        </ul>
+
+        <div class="section" style="margin-top: 40px; padding-top: 24px;">
+          <div class="sec-header" style="margin-bottom: 12px;">
+            <span class="sec-label"><span data-lang="tr">Kullanılan Teknolojiler</span><span data-lang="en">Technologies</span></span>
+          </div>
+          <div class="tech-line">
+            <span>C++</span><span>OMNeT++ 6.5</span><span>INET 4.7</span><span>OSPFv2</span><span>eBGP / iBGP</span><span>Linux TAP &amp; NAT</span><span>FFmpeg</span><span>VLC</span><span>Python</span>
+          </div>
+          <div class="quick-links" style="margin-top: 20px;">
+            <a href="https://github.com/muhammetalicivelek/omnet-video-simulation" target="_blank" rel="noopener" class="text-link">
+              <span data-lang="tr">GitHub'da Kaynak Kodu İncele &nearr;</span><span data-lang="en">View Source Code on GitHub &nearr;</span>
+            </a>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <a href="turkpicquery.html" class="text-link">
+        &larr; <span data-lang="tr">Önceki: TurkPicQuery</span><span data-lang="en">Prev: TurkPicQuery</span>
+      </a>
+      <a href="computer-vision.html" class="text-link">
+        <span data-lang="tr">Sonraki: C/C++ Görüntü İşleme &rarr;</span><span data-lang="en">Next: C/C++ Computer Vision &rarr;</span>
+      </a>
+    </footer>
+  </div>
+
+  <script src="../js/site.js"></script>
+</body>
+</html>

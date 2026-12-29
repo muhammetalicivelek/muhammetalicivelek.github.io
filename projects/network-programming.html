@@ -50,28 +50,28 @@
       <header class="case-header">
         <span class="case-kicker"><span data-lang="tr">Ağ Programlama Dersi Çalışmaları</span><span data-lang="en">Network Programming Coursework</span></span>
         <h1 class="case-h1">
-          <span data-lang="tr">Ağ Programlama Projeleri: Çok Oyunculu TCP Oyun, İteratif DNS &amp; E-Posta İstemcisi</span>
-          <span data-lang="en">Network Programming Projects: Multiplayer TCP Game, Iterative DNS &amp; Email Client</span>
+          <span data-lang="tr">Ağ Programlama Projeleri: TCP Oyun, İteratif DNS, E-Posta İstemcisi &amp; WebSocket Mastermind</span>
+          <span data-lang="en">Network Programming: TCP Game, Iterative DNS, Email Client &amp; WebSocket Mastermind</span>
         </h1>
         <p class="case-lead" data-lang="tr">
-          TCP/UDP soket programlama, eşzamanlı istemci yönetimi (multithreading) ve uygulama katmanı protokollerini (DNS, SMTP, POP3, IMAP) doğrudan uyguladığım üç ağ projesi.
+          TCP/UDP soket programlama, eşzamanlı istemci yönetimi, uygulama katmanı protokolleri (DNS, SMTP, POP3, IMAP) ve HTTP + WebSocket tabanlı gerçek zamanlı web iletişimini doğrudan uyguladığım dört ağ projesi.
         </p>
         <p class="case-lead" data-lang="en">
-          Three Python networking projects covering multithreaded TCP client-server synchronization, UDP iterative DNS resolution, and standard email protocols with local SQLite storage.
+          Four Python networking projects covering multithreaded TCP synchronization, UDP iterative DNS resolution, standard email protocols with SQLite, and real-time HTTP + WebSocket browser gameplay.
         </p>
 
         <div class="case-meta-strip">
           <div>
-            <span class="meta-label"><span data-lang="tr">Dil</span><span data-lang="en">Language</span></span>
-            <span>Python, SQLite</span>
+            <span class="meta-label"><span data-lang="tr">Diller</span><span data-lang="en">Languages</span></span>
+            <span>Python, JavaScript, SQLite</span>
           </div>
           <div>
             <span class="meta-label"><span data-lang="tr">Protokoller</span><span data-lang="en">Protocols</span></span>
-            <span>TCP, UDP, DNS, SMTP, POP3, IMAP</span>
+            <span>TCP, UDP, DNS, SMTP/POP3/IMAP, HTTP, WebSocket</span>
           </div>
           <div>
             <span class="meta-label"><span data-lang="tr">Konular</span><span data-lang="en">Topics</span></span>
-            <span>Sockets &amp; Multithreading</span>
+            <span>Sockets &amp; Real-Time Protocols</span>
           </div>
         </div>
       </header>
@@ -138,12 +138,28 @@
           <li><strong>IMAP (<code>Port 993 / SSL</code>):</strong> Queries mailbox counts and header metadata (<code>RFC822.HEADER</code>) without re-downloading full message bodies.</li>
         </ul>
 
+        <h2><span data-lang="tr">4. Proje: Çok Oyunculu Mastermind Web Sürümü (HTTP + WebSocket)</span><span data-lang="en">Part 4: Multiplayer Mastermind Web Edition (HTTP + WebSocket)</span></h2>
+        <p data-lang="tr">
+          İlk projedeki ham TCP soket oyununun, tarayıcıdan kurulumsuz oynanabilecek şekilde <strong>Python HTTP Sunucusu</strong>, <strong>Python WebSocket Sunucusu</strong> ve <strong>JavaScript Web İstemcisi</strong> mimarisine dönüştürülmüş sürümü:
+        </p>
+        <p data-lang="en">
+          Re-architected the raw TCP game into a browser-based multiplayer app powered by a Python HTTP file server, a full-duplex Python WebSocket server, and a JavaScript web client:
+        </p>
+        <ul data-lang="tr">
+          <li><strong>HTTP + WebSocket Ayrımı:</strong> Statik web arayüzü (<code>index.html</code>, <code>style.css</code>, <code>client.js</code>) <code>Port 8000</code> üzerinden sunulurken; tüm canlı lobi, Host başlatma, tahmin ve rakip yayın (<code>BROADCAST</code>) paketleri <code>Port 8765</code> üzerindeki kalıcı <code>ws://</code> tünelinden aktarılır.</li>
+          <li><strong>Çift Sütunlu Canlı Arayüz:</strong> Oyuncular karanlık temalı tarayıcı ekranında kendi tahmin geçmişlerini ve rakiplerin anlık ilerleyişini eşzamanlı izler.</li>
+        </ul>
+        <ul data-lang="en">
+          <li><strong>HTTP + WebSocket Split:</strong> Serves static browser assets over <code>HTTP :8000</code> while exchanging live lobby, host controls, guess feedback, and rival <code>BROADCAST</code> JSON events over a persistent <code>WebSocket :8765</code> tunnel.</li>
+          <li><strong>Two-Column Live Web UI:</strong> Displays personal guess history alongside real-time opponent progress in a clean dark-themed browser interface.</li>
+        </ul>
+
         <div class="section" style="margin-top: 40px; padding-top: 24px;">
           <div class="sec-header" style="margin-bottom: 12px;">
             <span class="sec-label"><span data-lang="tr">Kullanılan Teknolojiler</span><span data-lang="en">Technologies</span></span>
           </div>
           <div class="tech-line">
-            <span>Python</span><span>TCP / UDP Sockets</span><span>Multithreading</span><span>DNS</span><span>SMTP / POP3 / IMAP</span><span>SSL / STARTTLS</span><span>SQLite</span>
+            <span>Python</span><span>TCP / UDP Sockets</span><span>Multithreading</span><span>DNS</span><span>SMTP / POP3 / IMAP</span><span>HTTP &amp; WebSocket</span><span>JavaScript</span><span>SQLite</span>
           </div>
           <div class="quick-links" style="margin-top: 20px;">
             <a href="https://github.com/muhammetalicivelek/network-programming" target="_blank" rel="noopener" class="text-link">
