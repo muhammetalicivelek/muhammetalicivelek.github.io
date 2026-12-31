@@ -320,15 +320,21 @@ a {
   letter-spacing: -0.025em;
   line-height: 1.12;
   color: var(--fg);
-  margin-bottom: 12px;
+  margin-bottom: 10px;
 }
 
 .page-lead {
-  font-family: var(--font-sans);
-  font-size: 1.02rem;
-  line-height: 1.62;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.18rem;
+  line-height: 1.5;
   color: var(--muted);
-  max-width: 60ch;
+  max-width: 58ch;
+  margin-bottom: 20px;
+}
+
+.page-lead:last-child {
+  margin-bottom: 0;
 }
 
 .section-block {
@@ -352,8 +358,8 @@ a {
 
 .section-title {
   font-family: var(--font-serif);
-  font-size: 1.8rem;
-  font-size: clamp(1.5rem, 2.8vw, 1.8rem);
+  font-size: 1.75rem;
+  font-size: clamp(1.48rem, 2.7vw, 1.75rem);
   font-weight: 500;
   letter-spacing: -0.015em;
   line-height: 1.2;
@@ -362,7 +368,7 @@ a {
 
 .section-count {
   font-family: var(--font-mono);
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   font-weight: 400;
   color: var(--subtle);
   margin-left: 8px;
@@ -377,12 +383,12 @@ a {
 }
 
 .item-title-clean {
-  font-family: var(--font-sans);
-  font-size: 1.08rem;
-  font-weight: 600;
+  font-family: var(--font-serif);
+  font-size: 1.22rem;
+  font-weight: 500;
   letter-spacing: -0.01em;
   color: var(--fg);
-  line-height: 1.38;
+  line-height: 1.32;
 }
 
 .item-title-clean .arrow {
@@ -391,9 +397,9 @@ a {
 
 .item-desc-clean {
   color: var(--muted);
-  font-size: 0.93rem;
+  font-size: 0.94rem;
   line-height: 1.62;
-  margin-top: 4px;
+  margin-top: 5px;
   max-width: 66ch;
 }
 
@@ -432,17 +438,19 @@ a {
   gap: 18px;
 }
 
+.stack-group h3,
 .stack-group h4 {
-  font-size: 0.88rem;
-  font-weight: 600;
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  font-weight: 500;
   color: var(--fg);
-  margin-bottom: 3px;
+  margin-bottom: 4px;
 }
 
 .stack-group p {
-  font-size: 0.88rem;
+  font-size: 0.92rem;
   color: var(--muted);
-  line-height: 1.55;
+  line-height: 1.58;
 }
 
 /* Filter Tabs on Projects Page (Minimal Text Underlines, No Buttons) */
@@ -514,15 +522,20 @@ a {
 
 .case-h1 {
   font-family: var(--font-serif);
-  font-size: clamp(1.85rem, 3.8vw, 2.45rem);
+  font-size: 2.65rem;
+  font-size: clamp(2.1rem, 4.4vw, 2.75rem);
   font-weight: 500;
-  line-height: 1.2;
-  letter-spacing: -0.02em;
-  margin-bottom: 16px;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  color: var(--fg);
+  margin-bottom: 14px;
 }
 
 .case-lead {
-  font-size: 1.06rem;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.16rem;
+  line-height: 1.52;
   color: var(--muted);
   margin-bottom: 24px;
 }
@@ -646,13 +659,18 @@ a {
 
 .case-body h2 {
   font-family: var(--font-serif);
-  font-size: 1.42rem;
+  font-size: 1.65rem;
+  font-size: clamp(1.42rem, 2.6vw, 1.68rem);
   font-weight: 500;
+  letter-spacing: -0.015em;
+  color: var(--fg);
   margin: 40px 0 12px;
 }
 
 .case-body p {
   color: var(--muted);
+  font-size: 0.96rem;
+  line-height: 1.68;
   margin-bottom: 16px;
 }
 
@@ -667,6 +685,8 @@ a {
   padding-left: 18px;
   position: relative;
   color: var(--muted);
+  font-size: 0.96rem;
+  line-height: 1.65;
 }
 
 .case-body li::before {
