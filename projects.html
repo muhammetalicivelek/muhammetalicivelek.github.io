@@ -43,186 +43,25 @@
     </header>
 
     <main>
-      <section class="prose" style="margin-bottom: 36px;">
+      <section class="prose" style="margin-bottom: 32px;">
         <h1 class="hero-title">
-          <span data-lang="tr">Projeler</span><span data-lang="en">Projects</span>
+          <span data-lang="tr">Projeler &amp; Takım Deneyimleri</span><span data-lang="en">Projects &amp; Team Experience</span>
         </h1>
-        <p class="hero-sub">
-          <span data-lang="tr">Lisans bitirme projem, ders çalışmaları ve bireysel projeler; aşağıda ise TEKNOFEST takım deneyimlerim yer almaktadır.</span>
-          <span data-lang="en">My senior capstone, coursework, and personal projects, followed by my TEKNOFEST competition team experience below.</span>
+        <p class="hero-sub" style="margin-bottom: 0;">
+          <span data-lang="tr">TEKNOFEST yarışma takımlarındaki çalışmalarım ile bireysel ve akademik projelerim.</span>
+          <span data-lang="en">My TEKNOFEST competition team work alongside academic and personal engineering projects.</span>
         </p>
       </section>
 
-      <div class="filter-tabs" role="tablist">
-        <button class="tab-link active" data-filter-btn="all" type="button">
-          <span data-lang="tr">Tümü (8)</span><span data-lang="en">All (8)</span>
-        </button>
-        <button class="tab-link" data-filter-btn="autonomy" type="button">
-          <span data-lang="tr">Simülasyon &amp; Otonom</span><span data-lang="en">Simulation &amp; Autonomy</span>
-        </button>
-        <button class="tab-link" data-filter-btn="vision" type="button">
-          <span data-lang="tr">Görüntü İşleme &amp; AI</span><span data-lang="en">Vision &amp; AI</span>
-        </button>
-        <button class="tab-link" data-filter-btn="systems" type="button">
-          <span data-lang="tr">Ağ &amp; Güvenlik</span><span data-lang="en">Networking &amp; Security</span>
-        </button>
-        <button class="tab-link" data-filter-btn="apps" type="button">
-          <span data-lang="tr">Mobil</span><span data-lang="en">Mobile</span>
-        </button>
-      </div>
-
-      <div class="spotlight-list">
-        <!-- 1. Swarm UAV -->
-        <a href="projects/suru-iha.html" class="project-row" data-cat="autonomy vision">
-          <div class="row-top">
-            <h2 class="row-title">
-              <span data-lang="tr">Çoklu İHA Arama-Kurtarma Simülasyonu</span>
-              <span data-lang="en">Multi-UAV Search-and-Rescue Simulation</span>
-              <span class="arrow">&rarr;</span>
-            </h2>
-            <span class="row-meta"><span data-lang="tr">Bitirme Projesi</span><span data-lang="en">Capstone</span> · 2026</span>
-          </div>
-          <p class="row-desc" data-lang="tr">
-            Afet sahasını otonom şeritlerle tarayan, YOLOv8-Pose ve HSV renk filtresiyle görevli/gölgeleri ayıklayıp kazazedelerin zemin GPS (WGS84) koordinatlarını hesaplayan bitirme projesi.
-          </p>
-          <p class="row-desc" data-lang="en">
-            Senior capstone simulation sweeping a 3D disaster zone, filtering out rescue workers and shadows via YOLOv8-Pose &amp; HSV, and computing ground-level WGS84 victim coordinates.
-          </p>
-        </a>
-
-        <!-- 2. OMNeT++ / INET BGP & OSPF Hybrid Video Simulation -->
-        <a href="projects/omnet-simulation.html" class="project-row" data-cat="systems autonomy">
-          <div class="row-top">
-            <h2 class="row-title">
-              <span data-lang="tr">OMNeT++ / INET ile BGP &amp; OSPF Hibrit Video İletim Simülasyonu</span>
-              <span data-lang="en">OMNeT++ / INET Hybrid Real-Time Video Streaming over BGP &amp; OSPF</span>
-              <span class="arrow">&rarr;</span>
-            </h2>
-            <span class="row-meta"><span data-lang="tr">Ağ Benzetimi</span><span data-lang="en">Network Sim</span> · 2026</span>
-          </div>
-          <p class="row-desc" data-lang="tr">
-            Gerçek FFmpeg canlı video akışını Linux TAP arayüzleriyle OMNeT++ / INET ağına bağlayarak 8 ve 20 yönlendiricili OSPF/eBGP topolojilerinde otomatik arıza kurtarma, C++ 4 katmanlı metrikler ve canlı VLC deneyimini ölçen proje.
-          </p>
-          <p class="row-desc" data-lang="en">
-            Hardware-in-the-loop OMNeT++ / INET simulation routing live FFmpeg video to VLC over Linux TAP interfaces across 8- and 20-router OSPF/eBGP topologies with a passive 4-layer C++ metrics engine.
-          </p>
-        </a>
-
-        <!-- 3. TurkPicQuery -->
-        <a href="projects/turkpicquery.html" class="project-row" data-cat="vision apps">
-          <div class="row-top">
-            <h2 class="row-title">
-              <span data-lang="tr">TurkPicQuery &mdash; Türkçe Fotoğraf Arama Uygulaması</span>
-              <span data-lang="en">TurkPicQuery &mdash; Offline Turkish Photo Search App</span>
-              <span class="arrow">&rarr;</span>
-            </h2>
-            <span class="row-meta">Android · AI · 2026</span>
-          </div>
-          <p class="row-desc" data-lang="tr">
-            Açık-dünya CLIP ViT-B/32 ve çok dilli DistilBERT INT8 modelleri, CSLS merkezilik düzeltmesi ve SQLite FTS4 hibrit indeksiyle sıfır internet izniyle çevrimdışı Türkçe fotoğraf araması yapan Android uygulaması.
-          </p>
-          <p class="row-desc" data-lang="en">
-            Offline Android photo search powered by open-world CLIP ViT-B/32 and multilingual DistilBERT INT8 models, CSLS hubness correction, and hybrid SQLite FTS4 indexing with zero internet permission.
-          </p>
-        </a>
-
-        <!-- 4. Computer Vision -->
-        <a href="projects/computer-vision.html" class="project-row" id="low-level-vision" data-cat="vision">
-          <div class="row-top">
-            <h2 class="row-title">
-              <span data-lang="tr">C/C++ Görüntü İşleme ve Kamera Kalibrasyonu</span>
-              <span data-lang="en">C/C++ Image Processing &amp; Camera Calibration</span>
-              <span class="arrow">&rarr;</span>
-            </h2>
-            <span class="row-meta">C &amp; C++ · 2025</span>
-          </div>
-          <p class="row-desc" data-lang="tr">
-            Harici kütüphane kullanmadan yazılmış kenar ve doğru/çember tespit motoru (Tkinter arayüzlü) ile dama tahtası üzerinden kamera kalibrasyonu ve stereo mesafe ölçüm çalışması.
-          </p>
-          <p class="row-desc" data-lang="en">
-            Library-free Canny edge and Hough line/circle detector with a Tkinter UI, paired with chessboard camera calibration and stereo distance measurement.
-          </p>
-        </a>
-
-        <!-- 5. Network Programming -->
-        <a href="projects/network-programming.html" class="project-row" data-cat="systems">
-          <div class="row-top">
-            <h2 class="row-title">
-              <span data-lang="tr">Ağ Programlama: TCP Oyun, İteratif DNS, E-Posta &amp; WebSocket Mastermind</span>
-              <span data-lang="en">Network Programming: TCP Game, Iterative DNS, Email &amp; WebSocket Mastermind</span>
-              <span class="arrow">&rarr;</span>
-            </h2>
-            <span class="row-meta"><span data-lang="tr">Ağ Programlama</span><span data-lang="en">Network Programming</span></span>
-          </div>
-          <p class="row-desc" data-lang="tr">
-            Çok oyunculu TCP istemci-sunucu oyunu, kök sunucudan sorgu yapan önbellekli iteratif DNS çözümleyici, SQLite depolamalı SMTP/POP3/IMAP e-posta istemcisi ve HTTP + WebSocket tarayıcı tabanlı Mastermind uygulaması.
-          </p>
-          <p class="row-desc" data-lang="en">
-            Multithreaded TCP multiplayer game, cached root-to-authoritative iterative DNS resolver, SMTP/POP3/IMAP + SQLite email client, and a real-time HTTP + WebSocket browser Mastermind app.
-          </p>
-        </a>
-
-        <!-- 6. Microprocessors: AES-128 Assembly + C++ -->
-        <a href="projects/aes128-assembly.html" class="project-row" data-cat="systems">
-          <div class="row-top">
-            <h2 class="row-title">
-              <span data-lang="tr">x86-64 Assembly &amp; C++ ile AES-128 Şifreleme</span>
-              <span data-lang="en">AES-128 Encryption in x86-64 Assembly &amp; C++</span>
-              <span class="arrow">&rarr;</span>
-            </h2>
-            <span class="row-meta"><span data-lang="tr">Mikroişlemciler</span><span data-lang="en">Microprocessors</span></span>
-          </div>
-          <p class="row-desc" data-lang="tr">
-            Mikroişlemciler dersi kapsamında temel dönüşüm adımlarını (SubBytes, MixColumns, AddRoundKey) x86-64 NASM Assembly ile yazıp saf C++ sürümüyle hız açısından karşılaştırdığım şifreleme projesi.
-          </p>
-          <p class="row-desc" data-lang="en">
-            Microprocessors project implementing core AES-128 round transformations in x86-64 NASM Assembly alongside a pure C++ baseline for performance comparison.
-          </p>
-        </a>
-
-        <!-- 7. Information Security: Encrypted & Steganography Chat -->
-        <a href="projects/encrypted-chat.html" class="project-row" data-cat="systems">
-          <div class="row-top">
-            <h2 class="row-title">
-              <span data-lang="tr">Şifreli ve Steganografi Destekli Mesajlaşma Uygulaması</span>
-              <span data-lang="en">Encrypted &amp; Steganography Chat Application</span>
-              <span class="arrow">&rarr;</span>
-            </h2>
-            <span class="row-meta"><span data-lang="tr">Bilgi Güvenliği</span><span data-lang="en">Info Security</span></span>
-          </div>
-          <p class="row-desc" data-lang="tr">
-            Bilgi güvenliği dersi kapsamında metinlerin istemcide DES ile şifrelenip karşı tarafta çözüldüğü, ayrıca resim pikselleri içine gizli mesaj gömebilen (steganografi) istemci-sunucu sohbet uygulaması.
-          </p>
-          <p class="row-desc" data-lang="en">
-            Client-server desktop chat app where messages are encrypted with DES before transmission and decrypted on the receiver, with support for hiding secret text inside images (steganography).
-          </p>
-        </a>
-
-        <!-- 8. RecycleApp -->
-        <a href="projects/recycleapp.html" class="project-row" data-cat="apps">
-          <div class="row-top">
-            <h2 class="row-title">
-              <span data-lang="tr">RecycleApp &mdash; Geri Dönüşüm Mobil Uygulaması</span>
-              <span data-lang="en">RecycleApp &mdash; Recycling Mobile App</span>
-              <span class="arrow">&rarr;</span>
-            </h2>
-            <span class="row-meta">React Native</span>
-          </div>
-          <p class="row-desc" data-lang="tr">
-            Yazılım Mühendisliği dersi ekip projesinde mobil arayüzünü geliştirdiğim; en yakın geri dönüşüm noktalarını haritada gösteren ve belediye yönetim ekranları içeren uygulama.
-          </p>
-          <p class="row-desc" data-lang="en">
-            Built the mobile UI for a team project showing nearby recycling bins on Google Maps along with user and municipality screens.
-          </p>
-        </a>
-      </div>
-
-      <!-- Separate Section: Team & Competition Experience -->
-      <section class="section" id="teams">
+      <!-- Section 1: Team & Competition Experience (Prominent at Top) -->
+      <section id="teams" style="padding-top: 24px; border-top: 1px solid var(--line);">
         <div class="sec-header">
           <span class="sec-label">
-            <span data-lang="tr">Takım &amp; Yarışma Deneyimleri</span><span data-lang="en">Team &amp; Competition Experience</span>
+            <span data-lang="tr">Takım &amp; Yarışma Deneyimleri (2)</span><span data-lang="en">Team &amp; Competition Experience (2)</span>
           </span>
+          <a href="#projects" class="sec-more">
+            <span data-lang="tr">Projelere geç &darr;</span><span data-lang="en">Jump to projects &darr;</span>
+          </a>
         </div>
 
         <div class="spotlight-list">
@@ -234,7 +73,7 @@
                 <span data-lang="en">Creatiny Unmanned Surface Vehicle (USV) Software</span>
                 <span class="arrow">&rarr;</span>
               </h2>
-              <span class="row-meta">TEKNOFEST Finalist · 2025–2026</span>
+              <span class="row-meta"><span data-lang="tr">Yazılım Birim Sorumlusu</span><span data-lang="en">Software Team Lead</span> · TEKNOFEST Finalist · 2025–2026</span>
             </div>
             <p class="row-desc" data-lang="tr">
               Yazılım Birim Sorumlusu olarak görev aldığım; kamera ile şamandıra/engel algılama, stereo derinlik hesabı, otonom seyrüsefer ve İHA–İDA arası kablosuz haberleşme görevlerini yürüten sistem.
@@ -252,13 +91,186 @@
                 <span data-lang="en">TEKNOFEST Combat UAV Team Software</span>
                 <span class="arrow">&rarr;</span>
               </h2>
-              <span class="row-meta">KTÜ Uzay · 2024</span>
+              <span class="row-meta"><span data-lang="tr">Yazılım Ekibi Üyesi</span><span data-lang="en">Software Member</span> · KTÜ Uzay · 2024</span>
             </div>
             <p class="row-desc" data-lang="tr">
               KTÜ Yapay Zekâ ve Uzay Kulübü bünyesinde görüntü işleme ile hedef takibi, otonom uçuş ve yer istasyonu haberleşmesi üzerine yürüttüğümüz takım çalışması.
             </p>
             <p class="row-desc" data-lang="en">
               Team work at KTU AI &amp; Space Club focusing on visual target tracking, autonomous flight, and ground station communication.
+            </p>
+          </a>
+        </div>
+      </section>
+
+      <!-- Section 2: Projects -->
+      <section class="section" id="projects" style="margin-top: 44px; padding-top: 32px;">
+        <div class="sec-header" style="margin-bottom: 18px;">
+          <span class="sec-label">
+            <span data-lang="tr">Projeler (8)</span><span data-lang="en">Projects (8)</span>
+          </span>
+        </div>
+
+        <div class="filter-tabs" role="tablist">
+          <button class="tab-link active" data-filter-btn="all" type="button">
+            <span data-lang="tr">Tümü (8)</span><span data-lang="en">All (8)</span>
+          </button>
+          <button class="tab-link" data-filter-btn="autonomy" type="button">
+            <span data-lang="tr">Simülasyon &amp; Otonom</span><span data-lang="en">Simulation &amp; Autonomy</span>
+          </button>
+          <button class="tab-link" data-filter-btn="vision" type="button">
+            <span data-lang="tr">Görüntü İşleme &amp; AI</span><span data-lang="en">Vision &amp; AI</span>
+          </button>
+          <button class="tab-link" data-filter-btn="systems" type="button">
+            <span data-lang="tr">Ağ &amp; Güvenlik</span><span data-lang="en">Networking &amp; Security</span>
+          </button>
+          <button class="tab-link" data-filter-btn="apps" type="button">
+            <span data-lang="tr">Mobil</span><span data-lang="en">Mobile</span>
+          </button>
+        </div>
+
+        <div class="spotlight-list">
+          <!-- 1. Swarm UAV -->
+          <a href="projects/suru-iha.html" class="project-row" data-cat="autonomy vision">
+            <div class="row-top">
+              <h2 class="row-title">
+                <span data-lang="tr">Çoklu İHA Arama-Kurtarma Simülasyonu</span>
+                <span data-lang="en">Multi-UAV Search-and-Rescue Simulation</span>
+                <span class="arrow">&rarr;</span>
+              </h2>
+              <span class="row-meta"><span data-lang="tr">Bitirme Projesi</span><span data-lang="en">Capstone</span> · 2026</span>
+            </div>
+            <p class="row-desc" data-lang="tr">
+              Afet sahasını otonom şeritlerle tarayan, YOLOv8-Pose ve HSV renk filtresiyle görevli/gölgeleri ayıklayıp kazazedelerin zemin GPS (WGS84) koordinatlarını hesaplayan bitirme projesi.
+            </p>
+            <p class="row-desc" data-lang="en">
+              Senior capstone simulation sweeping a 3D disaster zone, filtering out rescue workers and shadows via YOLOv8-Pose &amp; HSV, and computing ground-level WGS84 victim coordinates.
+            </p>
+          </a>
+
+          <!-- 2. OMNeT++ / INET BGP & OSPF Hybrid Video Simulation -->
+          <a href="projects/omnet-simulation.html" class="project-row" data-cat="systems autonomy">
+            <div class="row-top">
+              <h2 class="row-title">
+                <span data-lang="tr">OMNeT++ / INET ile BGP &amp; OSPF Hibrit Video İletim Simülasyonu</span>
+                <span data-lang="en">OMNeT++ / INET Hybrid Real-Time Video Streaming over BGP &amp; OSPF</span>
+                <span class="arrow">&rarr;</span>
+              </h2>
+              <span class="row-meta"><span data-lang="tr">Ağ Benzetimi</span><span data-lang="en">Network Sim</span> · 2026</span>
+            </div>
+            <p class="row-desc" data-lang="tr">
+              Gerçek FFmpeg canlı video akışını Linux TAP arayüzleriyle OMNeT++ / INET ağına bağlayarak 8 ve 20 yönlendiricili OSPF/eBGP topolojilerinde otomatik arıza kurtarma, C++ 4 katmanlı metrikler ve canlı VLC deneyimini ölçen proje.
+            </p>
+            <p class="row-desc" data-lang="en">
+              Hardware-in-the-loop OMNeT++ / INET simulation routing live FFmpeg video to VLC over Linux TAP interfaces across 8- and 20-router OSPF/eBGP topologies with a passive 4-layer C++ metrics engine.
+            </p>
+          </a>
+
+          <!-- 3. TurkPicQuery -->
+          <a href="projects/turkpicquery.html" class="project-row" data-cat="vision apps">
+            <div class="row-top">
+              <h2 class="row-title">
+                <span data-lang="tr">TurkPicQuery &mdash; Türkçe Fotoğraf Arama Uygulaması</span>
+                <span data-lang="en">TurkPicQuery &mdash; Offline Turkish Photo Search App</span>
+                <span class="arrow">&rarr;</span>
+              </h2>
+              <span class="row-meta">Android · AI · 2026</span>
+            </div>
+            <p class="row-desc" data-lang="tr">
+              Açık-dünya CLIP ViT-B/32 ve çok dilli DistilBERT INT8 modelleri, CSLS merkezilik düzeltmesi ve SQLite FTS4 hibrit indeksiyle sıfır internet izniyle çevrimdışı Türkçe fotoğraf araması yapan Android uygulaması.
+            </p>
+            <p class="row-desc" data-lang="en">
+              Offline Android photo search powered by open-world CLIP ViT-B/32 and multilingual DistilBERT INT8 models, CSLS hubness correction, and hybrid SQLite FTS4 indexing with zero internet permission.
+            </p>
+          </a>
+
+          <!-- 4. Computer Vision -->
+          <a href="projects/computer-vision.html" class="project-row" id="low-level-vision" data-cat="vision">
+            <div class="row-top">
+              <h2 class="row-title">
+                <span data-lang="tr">C/C++ Görüntü İşleme ve Kamera Kalibrasyonu</span>
+                <span data-lang="en">C/C++ Image Processing &amp; Camera Calibration</span>
+                <span class="arrow">&rarr;</span>
+              </h2>
+              <span class="row-meta">C &amp; C++ · 2025</span>
+            </div>
+            <p class="row-desc" data-lang="tr">
+              Harici kütüphane kullanmadan yazılmış kenar ve doğru/çember tespit motoru (Tkinter arayüzlü) ile dama tahtası üzerinden kamera kalibrasyonu ve stereo mesafe ölçüm çalışması.
+            </p>
+            <p class="row-desc" data-lang="en">
+              Library-free Canny edge and Hough line/circle detector with a Tkinter UI, paired with chessboard camera calibration and stereo distance measurement.
+            </p>
+          </a>
+
+          <!-- 5. Network Programming -->
+          <a href="projects/network-programming.html" class="project-row" data-cat="systems">
+            <div class="row-top">
+              <h2 class="row-title">
+                <span data-lang="tr">Ağ Programlama: TCP Oyun, İteratif DNS, E-Posta &amp; WebSocket Mastermind</span>
+                <span data-lang="en">Network Programming: TCP Game, Iterative DNS, Email &amp; WebSocket Mastermind</span>
+                <span class="arrow">&rarr;</span>
+              </h2>
+              <span class="row-meta"><span data-lang="tr">Ağ Programlama</span><span data-lang="en">Network Programming</span></span>
+            </div>
+            <p class="row-desc" data-lang="tr">
+              Çok oyunculu TCP istemci-sunucu oyunu, kök sunucudan sorgu yapan önbellekli iteratif DNS çözümleyici, SQLite depolamalı SMTP/POP3/IMAP e-posta istemcisi ve HTTP + WebSocket tarayıcı tabanlı Mastermind uygulaması.
+            </p>
+            <p class="row-desc" data-lang="en">
+              Multithreaded TCP multiplayer game, cached root-to-authoritative iterative DNS resolver, SMTP/POP3/IMAP + SQLite email client, and a real-time HTTP + WebSocket browser Mastermind app.
+            </p>
+          </a>
+
+          <!-- 6. Microprocessors: AES-128 Assembly + C++ -->
+          <a href="projects/aes128-assembly.html" class="project-row" data-cat="systems">
+            <div class="row-top">
+              <h2 class="row-title">
+                <span data-lang="tr">x86-64 Assembly &amp; C++ ile AES-128 Şifreleme</span>
+                <span data-lang="en">AES-128 Encryption in x86-64 Assembly &amp; C++</span>
+                <span class="arrow">&rarr;</span>
+              </h2>
+              <span class="row-meta"><span data-lang="tr">Mikroişlemciler</span><span data-lang="en">Microprocessors</span></span>
+            </div>
+            <p class="row-desc" data-lang="tr">
+              Mikroişlemciler dersi kapsamında temel dönüşüm adımlarını (SubBytes, MixColumns, AddRoundKey) x86-64 NASM Assembly ile yazıp saf C++ sürümüyle hız açısından karşılaştırdığım şifreleme projesi.
+            </p>
+            <p class="row-desc" data-lang="en">
+              Microprocessors project implementing core AES-128 round transformations in x86-64 NASM Assembly alongside a pure C++ baseline for performance comparison.
+            </p>
+          </a>
+
+          <!-- 7. Information Security: Encrypted & Steganography Chat -->
+          <a href="projects/encrypted-chat.html" class="project-row" data-cat="systems">
+            <div class="row-top">
+              <h2 class="row-title">
+                <span data-lang="tr">Şifreli ve Steganografi Destekli Mesajlaşma Uygulaması</span>
+                <span data-lang="en">Encrypted &amp; Steganography Chat Application</span>
+                <span class="arrow">&rarr;</span>
+              </h2>
+              <span class="row-meta"><span data-lang="tr">Bilgi Güvenliği</span><span data-lang="en">Info Security</span></span>
+            </div>
+            <p class="row-desc" data-lang="tr">
+              Bilgi güvenliği dersi kapsamında metinlerin istemcide DES ile şifrelenip karşı tarafta çözüldüğü, ayrıca resim pikselleri içine gizli mesaj gömebilen (steganografi) istemci-sunucu sohbet uygulaması.
+            </p>
+            <p class="row-desc" data-lang="en">
+              Client-server desktop chat app where messages are encrypted with DES before transmission and decrypted on the receiver, with support for hiding secret text inside images (steganography).
+            </p>
+          </a>
+
+          <!-- 8. RecycleApp -->
+          <a href="projects/recycleapp.html" class="project-row" data-cat="apps">
+            <div class="row-top">
+              <h2 class="row-title">
+                <span data-lang="tr">RecycleApp &mdash; Geri Dönüşüm Mobil Uygulaması</span>
+                <span data-lang="en">RecycleApp &mdash; Recycling Mobile App</span>
+                <span class="arrow">&rarr;</span>
+              </h2>
+              <span class="row-meta">React Native</span>
+            </div>
+            <p class="row-desc" data-lang="tr">
+              Yazılım Mühendisliği dersi ekip projesinde mobil arayüzünü geliştirdiğim; en yakın geri dönüşüm noktalarını haritada gösteren ve belediye yönetim ekranları içeren uygulama.
+            </p>
+            <p class="row-desc" data-lang="en">
+              Built the mobile UI for a team project showing nearby recycling bins on Google Maps along with user and municipality screens.
             </p>
           </a>
         </div>
